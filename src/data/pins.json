@@ -1,0 +1,249 @@
+[
+  {
+    "slug": "birch-sugar-is-xylitol",
+    "publishAt": "2026-12-22T09:00:00Z",
+    "template": "names",
+    "animal": "dog",
+    "headline": "Birch sugar is xylitol, and it can kill dogs",
+    "items": [
+      "Xylitol",
+      "Birch sugar",
+      "Wood sugar"
+    ],
+    "note": "Blood sugar can crash 10 to 60 minutes after a dog eats it.",
+    "source": "FDA",
+    "title": "Birch Sugar Is Xylitol: Label Names Dog Owners Should Know",
+    "description": "Xylitol is dangerous for dogs, and labels may call it birch sugar or wood sugar. Check peanut butter, gum and sugar-free treats before sharing. If your dog eats any, call your vet right away.",
+    "path": "/guides/xylitol-birch-sugar-hidden-names-dogs/",
+    "bytes": 150103
+  },
+  {
+    "slug": "essential-oils-that-can-poison-cats",
+    "publishAt": "2026-12-23T15:00:00Z",
+    "template": "list",
+    "animal": "cat",
+    "headline": "11 essential oils that can poison cats",
+    "items": [
+      "Tea tree",
+      "Peppermint",
+      "Eucalyptus",
+      "Citrus",
+      "Pine",
+      "Cinnamon",
+      "Clove",
+      "Wintergreen",
+      "Sweet birch",
+      "Pennyroyal",
+      "Ylang ylang"
+    ],
+    "note": "Cats lack a liver enzyme needed to clear these oils. The stronger the oil, the greater the risk.",
+    "source": "Pet Poison Helpline",
+    "title": "11 Essential Oils That Can Poison Cats",
+    "description": "Tea tree, peppermint, eucalyptus, citrus and seven more oils are known to cause poisoning in cats. Save this list and check your diffuser, cleaner and candles. Source: Pet Poison Helpline.",
+    "path": "/guides/cat-safe-vs-toxic-essential-oils-guide/",
+    "bytes": 150728
+  },
+  {
+    "slug": "minoxidil-at-home-with-cats",
+    "publishAt": "2026-12-24T15:00:00Z",
+    "template": "do",
+    "animal": "cat",
+    "headline": "Use minoxidil? How to protect your cat",
+    "items": [
+      "Lock the bottle away",
+      "Apply it in a closed room",
+      "Wash your hands right after",
+      "Let it dry before touching pets",
+      "Keep pets off your pillow and bedding",
+      "Bin applicators where pets can’t reach"
+    ],
+    "note": "Cats have been poisoned after lying on pillows with residue, then grooming.",
+    "source": "ASPCA",
+    "title": "Minoxidil and Cats: 6 Ways to Protect Your Pet",
+    "description": "Even a very small exposure to minoxidil (Rogaine) can be life-threatening for cats. Six precautions from the ASPCA for homes with pets. If your cat may have been exposed, call a vet right away.",
+    "path": "/guides/minoxidil-cat-safety-skincare-guide/",
+    "bytes": 179319
+  },
+  {
+    "slug": "lilies-are-toxic-to-cats",
+    "publishAt": "2026-12-25T15:00:00Z",
+    "template": "list",
+    "animal": "cat",
+    "headline": "Every part of a true lily is toxic to cats",
+    "items": [
+      "Flower",
+      "Pollen",
+      "Leaves",
+      "Stem",
+      "Root",
+      "Vase water"
+    ],
+    "note": "Lilies can cause acute kidney failure. Early treatment is vital after any exposure.",
+    "source": "Pet Poison Helpline",
+    "title": "Lilies and Cats: Every Part of the Plant Is Toxic",
+    "description": "Flowers, pollen, leaves, stem, root and even the vase water of true lilies are toxic to cats. Check bouquets before you bring them home. After any exposure, call a vet right away.",
+    "path": "/ingredients/true-lily-lilium/",
+    "bytes": 136791
+  },
+  {
+    "slug": "dog-flea-drops-and-cats",
+    "publishAt": "2026-12-27T15:00:00Z",
+    "template": "names",
+    "animal": "cat",
+    "headline": "Never put dog flea drops on a cat",
+    "items": [
+      "Permethrin",
+      "Cypermethrin",
+      "Pyrethrins"
+    ],
+    "note": "Cats do not tolerate concentrated forms of these insecticides. They can cause shaking and seizures.",
+    "source": "Pet Poison Helpline",
+    "title": "Why Dog Flea Drops Are Dangerous for Cats",
+    "description": "Permethrin and similar insecticides in dog flea products can cause seizures in cats. Learn the names to look for on the label, and ask your vet for a cat-safe product.",
+    "path": "/ingredients/permethrin/",
+    "bytes": 149085
+  },
+  {
+    "slug": "products-that-may-contain-xylitol",
+    "publishAt": "2026-12-29T15:00:00Z",
+    "template": "list",
+    "animal": "dog",
+    "headline": "10 products that may contain xylitol",
+    "items": [
+      "Sugar-free gum",
+      "Breath mints",
+      "Toothpaste",
+      "Mouthwash",
+      "Cough syrup",
+      "Chewable vitamins",
+      "Some nut butters",
+      "Baked goods",
+      "“Skinny” ice cream",
+      "Supplements"
+    ],
+    "note": "Xylitol is dangerous for dogs. Labels may also say birch sugar or wood sugar.",
+    "source": "FDA",
+    "title": "10 Everyday Products That May Contain Xylitol",
+    "description": "Gum, toothpaste, chewable vitamins, some nut butters and more can contain xylitol, which is dangerous for dogs. Save this list for your next label check. Source: FDA.",
+    "path": "/ingredients/xylitol-birch-sugar/",
+    "bytes": 173653
+  },
+  {
+    "slug": "foods-dogs-should-not-eat",
+    "publishAt": "2026-12-31T15:00:00Z",
+    "template": "list",
+    "animal": "dog",
+    "headline": "Foods dogs should never eat",
+    "items": [
+      "Grapes",
+      "Raisins",
+      "Currants",
+      "Chocolate",
+      "Macadamia nuts",
+      "Onion",
+      "Garlic",
+      "Chives",
+      "Leeks",
+      "Birch sugar"
+    ],
+    "note": "If your dog eats any of these, call your vet or a pet poison helpline right away.",
+    "source": "Pet Poison Helpline, FDA",
+    "title": "10 Foods Dogs Should Never Eat",
+    "description": "Grapes, raisins, chocolate, macadamia nuts, onion, garlic and more can poison dogs. Save this list for the kitchen. If your dog eats any of them, call your vet right away.",
+    "path": "/ingredients/",
+    "bytes": 150414
+  },
+  {
+    "slug": "tylenol-is-dangerous-for-cats",
+    "publishAt": "2027-01-02T15:00:00Z",
+    "template": "names",
+    "animal": "cat",
+    "headline": "Never give a cat Tylenol",
+    "items": [
+      "Acetaminophen",
+      "Paracetamol",
+      "APAP"
+    ],
+    "note": "It is also in some cold, flu, allergy and fever medicines, and it can harm dogs too.",
+    "source": "Pet Poison Helpline",
+    "title": "Why Tylenol Is Dangerous for Cats",
+    "description": "Acetaminophen (paracetamol, Tylenol) is especially dangerous for cats and can harm dogs too. Learn the other names on the label. Never give it unless your vet tells you to.",
+    "path": "/ingredients/acetaminophen-paracetamol/",
+    "bytes": 132746
+  },
+  {
+    "slug": "skin-cream-5-fu-and-pets",
+    "publishAt": "2027-01-04T15:00:00Z",
+    "template": "names",
+    "animal": "dog",
+    "headline": "This skin cream can be deadly to pets",
+    "items": [
+      "Fluorouracil",
+      "5-FU",
+      "Efudex",
+      "Carac"
+    ],
+    "note": "For some pets, even a lick is highly toxic. Signs can start within 30 minutes, so call a vet immediately.",
+    "source": "Pet Poison Helpline",
+    "title": "5-Fluorouracil Cream (Efudex, Carac) and Pets",
+    "description": "This prescription skin cream is highly toxic to dogs and cats. For some pets, even a lick is dangerous. Learn the label names and keep pets away from treated skin and the tube.",
+    "path": "/ingredients/5-fluorouracil/",
+    "bytes": 150461
+  },
+  {
+    "slug": "tea-tree-oil-and-pets",
+    "publishAt": "2027-01-06T15:00:00Z",
+    "template": "do",
+    "animal": "dog",
+    "headline": "Tea tree oil and pets: what to know",
+    "items": [
+      "Pet shampoo with under 1–2% is generally considered non-toxic, used as directed",
+      "A few concentrated drops can cause severe poisoning",
+      "Watch for drooling, stumbling, weakness or tremors"
+    ],
+    "note": "On a label, look for Melaleuca Alternifolia.",
+    "source": "Pet Poison Helpline",
+    "title": "Is Tea Tree Oil Safe for Cats and Dogs?",
+    "description": "Concentrated tea tree oil can cause severe poisoning in cats and dogs, even a few drops. Learn the signs, the label name, and why low-strength pet shampoos are different.",
+    "path": "/ingredients/tea-tree-oil-melaleuca/",
+    "bytes": 174296
+  },
+  {
+    "slug": "grape-names-on-food-labels",
+    "publishAt": "2027-01-08T15:00:00Z",
+    "template": "names",
+    "animal": "dog",
+    "headline": "Grapes hide under other names",
+    "items": [
+      "Raisins",
+      "Sultanas",
+      "Zante currants",
+      "Muscadine"
+    ],
+    "note": "All of these are toxic to dogs. An upset stomach can be followed by kidney injury.",
+    "source": "Pet Poison Helpline",
+    "title": "Raisins, Sultanas, Currants: Grape Names Dog Owners Should Know",
+    "description": "Raisins, sultanas, Zante currants and muscadines are all grapes, and all are toxic to dogs. Check trail mix, cereal and baked goods. If your dog eats any, call your vet right away.",
+    "path": "/ingredients/grapes-raisins-vitis-vinifera/",
+    "bytes": 149550
+  },
+  {
+    "slug": "onion-family-and-pets",
+    "publishAt": "2027-01-10T15:00:00Z",
+    "template": "list",
+    "animal": "cat",
+    "headline": "The onion family is toxic to cats and dogs",
+    "items": [
+      "Onion",
+      "Garlic",
+      "Chives",
+      "Leeks"
+    ],
+    "note": "They damage red blood cells and can cause anemia. Cats are among the most sensitive.",
+    "source": "Pet Poison Helpline",
+    "title": "Onion, Garlic, Chives and Leeks: Toxic to Cats and Dogs",
+    "description": "Onion, garlic, chives and leeks can damage red blood cells in cats and dogs and cause anemia. Check food labels for onion or garlic powder before sharing any.",
+    "path": "/ingredients/allium-onion-garlic/",
+    "bytes": 135986
+  }
+]

@@ -83,7 +83,7 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Applying dog flea treatments to cats", "Direct contact with recently treated dogs", "Insecticide sprays & treated clothing"],
     "flags": ["feline_fatal_trace", "species_mismatch_trap", "veterinary_emergency"],
-    "summary": "Highly toxic to cats—the #1 cause of fatal pet poisoning from accidentally applying dog-only spot-on flea drops or insect sprays around cats.",
+    "summary": "Highly toxic to cats. Poisoning often happens when a flea product made for dogs is put on a cat.",
     "whyItMatters": "While dogs tolerate controlled veterinary doses of permethrin in flea/tick preventatives, cats cannot glucuronidate pyrethroids. Exposure causes violent muscle tremors, hyperthermia, seizures, and death without immediate emergency vet care.",
     "saferAlternatives": ["Vet-prescribed cat-specific preventatives (selamectin, fluralaner, sarolaner)", "Keep cats physically separated from permethrin-treated dogs until fully dry—or use cat-safe dog products"],
     "faq": [
