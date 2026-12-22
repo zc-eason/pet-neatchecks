@@ -1,0 +1,787 @@
+[
+  {
+    "slug": "minoxidil",
+    "commonName": "Minoxidil",
+    "inciOrChemicalName": "Minoxidil",
+    "casNumbers": ["38304-91-5"],
+    "aliases": ["rogaine", "minoxidil topical", "minoxidil 5%", "minoxidil 2%", "aminexil", "nanoxidil"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Licking pillowcase/hair/skin", "Direct dermal transfer", "Accidental drops"],
+    "flags": ["feline_fatal_trace", "veterinary_emergency"],
+    "summary": "Extremely toxic to cats and dogs—even microscopic drops licked from a pillowcase or scalp can cause fatal heart failure and pulmonary edema in cats.",
+    "whyItMatters": "Cats lack the metabolic pathway to clear minoxidil. Veterinary toxicology reports document severe hypotension, fluid accumulation in the lungs, and high fatality rates even from minimal secondhand transfer off hair, hands, or bedding.",
+    "saferAlternatives": ["Switch to oral minoxidil kept locked away (under physician guidance)", "Peptide-based scalp serums without minoxidil or essential oils", "Redensyl / Capixyl serums (keep pets off wet hair)"],
+    "faq": [
+      {
+        "q": "Can a tiny drop of topical minoxidil really kill a cat?",
+        "a": "Yes. Veterinary poison control data shows that even licking a treated scalp, pillowcase, or a single drop on the bathroom counter can trigger severe pulmonary edema and heart failure in cats."
+      },
+      {
+        "q": "How long after applying minoxidil is it safe around cats?",
+        "a": "Even dried residue on hair and pillowcases remains hazardous if groomed by a cat. Many vets recommend avoiding topical minoxidil completely in cat households or wearing a bonnet, washing hands thoroughly, and barring cats from the bedroom."
+      }
+    ]
+  },
+  {
+    "slug": "xylitol-birch-sugar",
+    "commonName": "Xylitol (Birch Sugar)",
+    "inciOrChemicalName": "Xylitol",
+    "casNumbers": ["87-99-0"],
+    "aliases": ["birch sugar", "birch bark extract", "wood sugar", "e967", "pentane-1,2,3,4,5-pentol", "sucre de bouleau"],
+    "excludeIfMatches": ["erythritol", "stevia", "monk fruit"],
+    "category": "Food / Sweetener",
+    "catRisk": "caution",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Ingestion (peanut butter, gum, toothpaste, baked goods, nasal sprays)"],
+    "flags": ["canine_fatal_trace", "hidden_alias_risk", "veterinary_emergency"],
+    "summary": "Rapidly life-threatening to dogs—frequently hidden under the label 'Birch Sugar' or 'Wood Sugar' in peanut butter, sugar-free gum, human toothpaste, and protein snacks.",
+    "whyItMatters": "In dogs, xylitol triggers a massive, sudden insulin surge within 10 to 60 minutes, causing severe hypoglycemia (seizures, collapse) and potentially acute hepatic necrosis (liver failure). Cats do not show the same insulin spike, though ingestion should still be avoided.",
+    "saferAlternatives": ["Single-ingredient peanuts-only peanut butter", "Dog-specific enzymatic toothpaste", "Erythritol or plain unsweetened treats (still keep human sweets away)"],
+    "faq": [
+      {
+        "q": "Is Birch Sugar the same thing as Xylitol?",
+        "a": "Yes. 'Birch sugar' and 'wood sugar' are marketing aliases for xylitol and are equally deadly to dogs."
+      },
+      {
+        "q": "Is Xylitol toxic to cats too?",
+        "a": "Current veterinary studies indicate cats do not suffer the acute insulin-mediated hypoglycemia seen in dogs, but xylitol products often contain other unsafe additives and should still be kept away from cats."
+      }
+    ]
+  },
+  {
+    "slug": "permethrin",
+    "commonName": "Permethrin",
+    "inciOrChemicalName": "Permethrin",
+    "casNumbers": ["52645-53-1"],
+    "aliases": ["pyrethroid", "pyrethrins", "cypermethrin", "deltamethrin", "bifenthrin", "esfenvalerate", "phenothrin", "d-phenothrin"],
+    "category": "Pest Control / Chemical",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Applying dog flea treatments to cats", "Direct contact with recently treated dogs", "Insecticide sprays & treated clothing"],
+    "flags": ["feline_fatal_trace", "species_mismatch_trap", "veterinary_emergency"],
+    "summary": "Highly toxic to cats—the #1 cause of fatal pet poisoning from accidentally applying dog-only spot-on flea drops or insect sprays around cats.",
+    "whyItMatters": "While dogs tolerate controlled veterinary doses of permethrin in flea/tick preventatives, cats cannot glucuronidate pyrethroids. Exposure causes violent muscle tremors, hyperthermia, seizures, and death without immediate emergency vet care.",
+    "saferAlternatives": ["Vet-prescribed cat-specific preventatives (selamectin, fluralaner, sarolaner)", "Keep cats physically separated from permethrin-treated dogs until fully dry—or use cat-safe dog products"],
+    "faq": [
+      {
+        "q": "Can my cat get poisoned just by cuddling a dog treated with permethrin?",
+        "a": "Yes. Secondary contact transfer from sleeping next to or grooming a dog treated with permethrin spot-on drops (such as K9 Advantix II) can cause life-threatening feline toxicity."
+      }
+    ]
+  },
+  {
+    "slug": "tea-tree-oil-melaleuca",
+    "commonName": "Tea Tree Oil (Melaleuca)",
+    "inciOrChemicalName": "Melaleuca Alternifolia Leaf Oil",
+    "casNumbers": ["68647-73-4", "85085-48-9"],
+    "aliases": ["tea tree oil", "melaleuca oil", "melaleuca alternifolia", "terpinen-4-ol", "ti tree oil", "melaleuca leaf oil"],
+    "excludeIfMatches": ["camellia sinensis", "green tea", "white tea", "black tea"],
+    "category": "Essential Oil / Terpene",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Topical acne/scalp products", "Diffusers & aerosols", "Grooming contaminated fur", "DIY pet shampoos"],
+    "flags": ["terpene_rich", "feline_liver_hazard"],
+    "summary": "Toxic to both cats and dogs—concentrated tea tree oil in acne treatments, dandruff shampoos, cleaners, and diffusers causes neurological depression, ataxia, and liver injury.",
+    "whyItMatters": "As little as 7–8 drops of concentrated tea tree oil on skin or fur can poison a cat or small dog. Terpenes absorb rapidly through both skin and inhalation, triggering weakness, tremors, hypothermia, and elevated liver enzymes.",
+    "saferAlternatives": ["Fragrance-free colloidal oatmeal pet shampoos", "Veterinary chlorhexidine wipes", "Salicylic-free & oil-free cleansers when pets lick your face"],
+    "faq": [
+      {
+        "q": "Is Green Tea Extract (Camellia Sinensis) the same as Tea Tree Oil?",
+        "a": "No. Green tea extract comes from Camellia sinensis and is not tea tree oil (Melaleuca alternifolia). PetCheck separates them automatically so you avoid false alarms."
+      }
+    ]
+  },
+  {
+    "slug": "eucalyptus-oil-cineole",
+    "commonName": "Eucalyptus Oil (1,8-Cineole)",
+    "inciOrChemicalName": "Eucalyptus Globulus Leaf Oil",
+    "casNumbers": ["8000-48-4", "470-82-6"],
+    "aliases": ["eucalyptus oil", "eucalyptus radiata", "eucalyptol", "1,8-cineole", "cineole", "eucalyptus leaf extract"],
+    "category": "Essential Oil / Terpene",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Diffusers & shower steamers", "Chest rubs (Vicks)", "Household sprays & room mists"],
+    "flags": ["terpene_rich", "feline_liver_hazard"],
+    "summary": "Toxic to cats and dogs—common in shower steamers, vapor rubs, cleaners, and cold-relief diffusers; triggers excessive drooling, vomiting, weakness, and central nervous system depression.",
+    "whyItMatters": "1,8-Cineole (eucalyptol) is rapidly absorbed through mucous membranes and skin. Cats cannot effectively break down cyclic terpenes, leading to cumulative toxicity and respiratory irritation.",
+    "saferAlternatives": ["Plain warm steam without essential oils", "HEPA air purifier for odor removal", "Unscented saline nasal sprays"],
+    "faq": [
+      {
+        "q": "Are eucalyptus shower steamers safe if I have a cat?",
+        "a": "Avoid using eucalyptus steamers in bathrooms your cat enters; concentrated aerosolized oils settle on floors and fur, where cats ingest them during grooming."
+      }
+    ]
+  },
+  {
+    "slug": "peppermint-oil-menthol",
+    "commonName": "Peppermint Oil & Menthol",
+    "inciOrChemicalName": "Mentha Piperita Oil",
+    "casNumbers": ["8006-90-4", "89-78-1"],
+    "aliases": ["peppermint oil", "menthol", "mentha piperita", "mentha arvensis", "spearmint oil", "mentha spicata", "pulegone", "pennyroyal oil"],
+    "category": "Essential Oil / Terpene",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Rodent/ant repellent sprays", "Lip balms & scalp serums", "Diffusers & candles"],
+    "flags": ["terpene_rich", "feline_liver_hazard"],
+    "summary": "Toxic to cats and risky for dogs—frequently marketed as 'natural pest repellent' sprays or cooling hair/lip products, yet unsafe for feline livers and airways.",
+    "whyItMatters": "Many 'natural' peppermint pest sprays claim to be pet-safe on the front label while containing high percentages of Mentha piperita oil and phenols that cause cat respiratory distress, drooling, vomiting, and liver strain.",
+    "saferAlternatives": ["Mechanical pest traps placed out of pet reach", "Food-grade diatomaceous earth (kept away from inhalation)", "Unscented beeswax/shea lip balms"],
+    "faq": [
+      {
+        "q": "Why do some peppermint pest sprays say 'pet safe'?",
+        "a": "Marketing terms like 'pet-friendly' are loosely regulated. Concentrated peppermint oil in sprays can still irritate or poison cats who walk through treated baseboards and lick their paws."
+      }
+    ]
+  },
+  {
+    "slug": "citrus-oils-limonene",
+    "commonName": "Citrus Essential Oils (d-Limonene)",
+    "inciOrChemicalName": "Citrus Limon Peel Oil",
+    "casNumbers": ["5989-27-5", "8008-56-8", "8008-57-9"],
+    "aliases": ["limonene", "d-limonene", "orange oil", "lemon oil", "citrus aurantium dulcis peel oil", "citrus paradisi peel oil", "grapefruit oil", "bergamot oil", "citrus reticulata", "lime oil", "citral"],
+    "category": "Essential Oil / Terpene",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Citrus cleaners & degreasers", "Scented candles & plug-ins", "Botanical skincare & hand soaps"],
+    "flags": ["terpene_rich", "feline_liver_hazard"],
+    "summary": "Toxic to cats in concentrated cleaners, candles, and diffusers—d-limonene is a monoterpene that overwhelms feline liver enzymes and irritates skin and airways.",
+    "whyItMatters": "Citrus degreasers and orange-oil floor cleaners are among the most common hidden hazards for cats. Cats walk across freshly mopped floors and lick d-limonene directly off their paw pads.",
+    "saferAlternatives": ["Unscented hypochlorous acid cleaners", "Fragrance-free plant surfactants (e.g., Seventh Generation Free & Clear)", "Plain diluted white vinegar (rinsed well)"],
+    "faq": [
+      {
+        "q": "Is limonene in tiny amounts in my hand soap going to hurt my cat?",
+        "a": "Brief rinsed hand soap is lower risk than diffusers or floor cleaners, but avoid letting cats lick freshly applied citrus lotions and never mop floors with citrus oil concentrates."
+      }
+    ]
+  },
+  {
+    "slug": "lavender-oil-linalool",
+    "commonName": "Lavender Oil & Linalool",
+    "inciOrChemicalName": "Lavandula Angustifolia Oil",
+    "casNumbers": ["8000-28-0", "78-70-6"],
+    "aliases": ["lavender oil", "lavandula angustifolia", "lavandula hybrida", "linalool", "linalyl acetate"],
+    "category": "Essential Oil / Terpene",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Diffusers & pillow mists", "Scented cleaners (Mrs. Meyer's, Method)", "Calming sprays & lotions"],
+    "flags": ["terpene_rich", "feline_liver_hazard"],
+    "summary": "Unsafe for cats in diffusers, pillow mists, and heavy floor cleaners—linalool and linalyl acetate cannot be safely metabolized by feline livers.",
+    "whyItMatters": "Lavender is frequently mislabeled as 'calming for all pets.' While mild, heavily diluted exposure may be tolerated by some dogs, cats are sensitive to linalool and should never be exposed to lavender diffusers, linen sprays, or neat oils.",
+    "saferAlternatives": ["Feliway pheromone diffusers (species-specific, odorless)", "Unscented linen & surface sprays", "True fragrance-free laundry detergents"],
+    "faq": [
+      {
+        "q": "Is lavender safe to diffuse around cats?",
+        "a": "No. Veterinary poison helplines advise against diffusing lavender essential oil in homes with cats due to linalool and linalyl acetate toxicity."
+      }
+    ]
+  },
+  {
+    "slug": "pine-oil-alpha-pinene",
+    "commonName": "Pine Oil & Pinene",
+    "inciOrChemicalName": "Pinus Sylvestris Leaf Oil",
+    "casNumbers": ["8002-09-3", "80-56-8"],
+    "aliases": ["pine oil", "alpha-pinene", "pinene", "pinus palustris oil", "pine needle oil", "cedarwood oil", "juniperus virginiana oil", "turpentine"],
+    "category": "Cleaner / Disinfectant",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Pine floor cleaners (Pine-Sol)", "Holiday candles & air fresheners", "Unkilned pine wood shavings"],
+    "flags": ["phenol_related", "feline_liver_hazard"],
+    "summary": "Toxic to cats—classic pine oil cleaners contain phenolic and terpene compounds that cause severe gastrointestinal irritation, CNS depression, and liver damage when licked from floors.",
+    "whyItMatters": "Even after a pine-scented floor cleaner dries, residue can transfer onto paws. Cats are uniquely vulnerable to both pine terpenes and synthetic phenolic pine disinfectants.",
+    "saferAlternatives": ["Force of Nature (hypochlorous acid)", "Rescue Veterinary Disinfectant (accelerated hydrogen peroxide)", "Steam mop with plain water"],
+    "faq": [
+      {
+        "q": "Is modern glycolic-acid Pine-Sol safe for cats?",
+        "a": "Some newer Pine-Sol formulas replaced natural pine oil with glycolic acid and fragrance, but strong fragrances and surfactants can still irritate paws and airways. Rinse thoroughly or switch to unscented pet-safe cleaners."
+      }
+    ]
+  },
+  {
+    "slug": "wintergreen-methyl-salicylate",
+    "commonName": "Wintergreen / Methyl Salicylate",
+    "inciOrChemicalName": "Methyl Salicylate",
+    "casNumbers": ["119-36-8", "68917-75-9"],
+    "aliases": ["wintergreen oil", "gaultheria procumbens", "sweet birch oil", "betula lenta", "oil of wintergreen"],
+    "category": "Essential Oil / Terpene",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Muscle rubs (Bengay, Icy Hot, Tiger Balm)", "Essential oil blends", "Mouthwashes"],
+    "flags": ["salicylate_hazard", "veterinary_emergency"],
+    "summary": "Highly toxic to cats and dogs—methyl salicylate is concentrated liquid aspirin found in muscle rubs and wintergreen oils, causing severe ulcers, metabolic acidosis, and liver failure.",
+    "whyItMatters": "Cats are notoriously sensitive to salicylates (aspirin). A pet licking a human's sore shoulder or knee after Bengay/Icy Hot application can suffer rapid systemic poisoning.",
+    "saferAlternatives": ["Warm/cold compress packs", "Wash hands thoroughly and cover treated skin completely before touching pets"],
+    "faq": [
+      {
+        "q": "Can my cat or dog get sick from licking muscle rub off my skin?",
+        "a": "Yes. Muscle rubs containing methyl salicylate, camphor, or menthol are common causes of emergency vet visits."
+      }
+    ]
+  },
+  {
+    "slug": "salicylic-acid",
+    "commonName": "Salicylic Acid (BHA)",
+    "inciOrChemicalName": "Salicylic Acid",
+    "casNumbers": ["69-72-7"],
+    "aliases": ["bha", "beta hydroxy acid", "willow bark extract", "salix alba bark extract", "sodium salicylate"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Acne cleansers, toners, and spot treatments", "Wart removers", "Dandruff shampoos"],
+    "flags": ["salicylate_hazard", "feline_liver_hazard"],
+    "summary": "High caution / toxic for cats—salicylic acid is closely related to aspirin; cats cannot efficiently metabolize salicylates if they lick leave-on acne treatments or wart creams.",
+    "whyItMatters": "Rinsed face washes carry low incidental risk, but leave-on 2% BHA toners, body lotions, and high-percentage wart removers can poison cats if licked directly off skin or bedding.",
+    "saferAlternatives": ["Azelaic acid or niacinamide serums (still avoid direct pet licking)", "Keep cats away from face/pillows until skincare fully absorbs"],
+    "faq": [
+      {
+        "q": "Can I use a 2% salicylic acid face wash if I own a cat?",
+        "a": "Rinsed cleansers are generally fine if you wash your hands and dry your face well. Avoid letting cats lick leave-on BHA lotions, spot gels, or salicylic acid foot peels."
+      }
+    ]
+  },
+  {
+    "slug": "phenols-and-cresols",
+    "commonName": "Phenols & Cresols",
+    "inciOrChemicalName": "Phenol",
+    "casNumbers": ["108-95-2", "90-43-7", "88-04-0"],
+    "aliases": ["o-phenylphenol", "ortho-phenylphenol", "chloroxylenol", "pcmx", "cresol", "triclosan", "carbolic acid", "dettol", "thymol", "eugenol", "clove oil", "cinnamon oil", "cinnamomum zeylanicum"],
+    "excludeIfMatches": ["polyphenol", "tocopherol", "panthenol", "bisabolol", "butylated"],
+    "category": "Cleaner / Disinfectant",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Disinfectant sprays & wipes (Dettol, classic Lysol)", "Clove/cinnamon/thyme oils", "Floor washes"],
+    "flags": ["phenol_related", "feline_liver_hazard", "oral_burn_risk"],
+    "summary": "Severely toxic to cats—phenolic disinfectants and phenol-rich spice oils (clove, cinnamon, thyme) cause painful chemical tongue burns and liver toxicity in cats.",
+    "whyItMatters": "Phenols (including chloroxylenol/PCMX in Dettol and o-phenylphenol in disinfectants) turn milky in water and stick to paws. Cats lack the glucuronidation enzyme needed to detoxify phenols.",
+    "saferAlternatives": ["Accelerated hydrogen peroxide (Rescue Disinfectant)", "Hypochlorous acid (Force of Nature)", "Unscented dish soap and hot water"],
+    "faq": [
+      {
+        "q": "Are Polyphenols or Tocopherol (Vitamin E) toxic phenols?",
+        "a": "No. Antioxidant polyphenols and tocopherol are completely different from corrosive disinfectant phenols like o-phenylphenol or chloroxylenol. PetCheck excludes them to prevent false alarms."
+      }
+    ]
+  },
+  {
+    "slug": "benzalkonium-chloride-quats",
+    "commonName": "Benzalkonium Chloride (Quats)",
+    "inciOrChemicalName": "Benzalkonium Chloride",
+    "casNumbers": ["8001-54-5", "68424-85-1"],
+    "aliases": ["alkyl dimethyl benzyl ammonium chloride", "didecyl dimethyl ammonium chloride", "quaternary ammonium", "quats", "ddac", "benzethonium chloride", "cetalkonium chloride"],
+    "category": "Cleaner / Disinfectant",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Disinfecting wipes (Lysol, Clorox wipes)", "Antibacterial floor cleaners", "Fabric refresher sprays"],
+    "flags": ["oral_burn_risk", "paw_transfer_hazard"],
+    "summary": "Major cause of painful tongue/mouth ulcers in cats—quaternary ammonium disinfectants ('quats') leave residue on floors and counters that pets lick off their paws.",
+    "whyItMatters": "Even 'bleach-free' disinfecting wipes usually rely on benzalkonium chloride or DDAC. When cats walk on damp treated surfaces and groom, quats cause corrosive oral ulceration, hypersalivation, fever, and refusal to eat.",
+    "saferAlternatives": ["Rescue (accelerated hydrogen peroxide)", "Force of Nature (hypochlorous acid)", "If using quats, rinse surface with plain water and dry completely before pet access"],
+    "faq": [
+      {
+        "q": "Are bleach-free disinfecting wipes safe for cats?",
+        "a": "Usually not without rinsing. Most bleach-free wipes use quaternary ammonium compounds (benzalkonium chloride), which are notorious for burning cats' tongues if they walk on damp surfaces and groom."
+      }
+    ]
+  },
+  {
+    "slug": "sodium-hypochlorite-bleach",
+    "commonName": "Chlorine Bleach (Sodium Hypochlorite)",
+    "inciOrChemicalName": "Sodium Hypochlorite",
+    "casNumbers": ["7681-52-9"],
+    "aliases": ["bleach", "chlorine bleach", "hypochlorite", "clorox regular bleach"],
+    "category": "Cleaner / Disinfectant",
+    "catRisk": "caution",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Undiluted spills & fumes", "Freshly mopped floors", "Litter box cleaning (NEVER mix with cat urine ammonia!)"],
+    "flags": ["fume_hazard", "ammonia_reaction_risk"],
+    "summary": "Caution: Corrosive when undiluted and releases toxic chloramine gas if mixed with cat urine (ammonia). Properly diluted bleach (1:32) is usable only if thoroughly rinsed and ventilated.",
+    "whyItMatters": "Cats are oddly attracted to the scent of bleach and may roll on or lick recently bleached floors. Worse, pouring bleach into a soiled litter box reacts with ammonia in urine to create dangerous chloramine fumes.",
+    "saferAlternatives": ["Unscented enzymatic cleaner for urine/litter boxes", "Accelerated hydrogen peroxide (Rescue)", "Plain hot soapy water for litter trays"],
+    "faq": [
+      {
+        "q": "Why should you never use bleach to clean a cat litter box?",
+        "a": "Cat urine contains ammonia; mixing bleach with ammonia generates toxic chloramine gas that damages both human and feline lungs."
+      }
+    ]
+  },
+  {
+    "slug": "propylene-glycol",
+    "commonName": "Propylene Glycol",
+    "inciOrChemicalName": "Propylene Glycol",
+    "casNumbers": ["57-55-6"],
+    "aliases": ["1,2-propanediol", "pg", "e1520"],
+    "excludeIfMatches": ["dipropylene glycol", "butylene glycol", "pentylene glycol", "caprylyl glycol", "polypropylene glycol"],
+    "category": "Food / Sweetener",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Semi-moist human/dog snacks", "Vape liquids", "Leave-on topical foams (like minoxidil carrier)", "Pet-unsafe antifreeze"],
+    "flags": ["fda_banned_in_cat_food", "heinz_body_anemia"],
+    "summary": "Banned by the FDA in cat food—propylene glycol damages feline red blood cells (Heinz body anemia) when ingested, though tolerated in small amounts by dogs.",
+    "whyItMatters": "Even though propylene glycol is marketed as 'safer antifreeze' compared to deadly ethylene glycol, it still causes oxidative red blood cell damage in cats and should never be ingested via semi-moist treats, flavored syrups, or licked topical foams.",
+    "saferAlternatives": ["Vegetable glycerin (Glycerin) in treats", "Propylene-glycol-free cat treats", "Keep vape juice and semi-moist dog chews away from cats"],
+    "faq": [
+      {
+        "q": "Is Butylene Glycol or Caprylyl Glycol the same as Propylene Glycol?",
+        "a": "No. Butylene glycol and caprylyl glycol are common cosmetic humectants with different safety profiles. PetCheck separates them so you don't get false positives."
+      }
+    ]
+  },
+  {
+    "slug": "ethylene-glycol",
+    "commonName": "Ethylene Glycol (Antifreeze)",
+    "inciOrChemicalName": "Ethylene Glycol",
+    "casNumbers": ["107-21-1"],
+    "aliases": ["1,2-ethanediol", "antifreeze", "monoethylene glycol"],
+    "excludeIfMatches": ["polyethylene glycol", "peg-", "propylene glycol"],
+    "category": "Pest Control / Chemical",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Garage leaks", "Snow globes", "Brake & radiator fluids"],
+    "flags": ["veterinary_emergency", "feline_fatal_trace", "canine_fatal_trace"],
+    "summary": "Lethal veterinary emergency for both cats and dogs—just a single teaspoon can cause irreversible acute kidney failure in a cat.",
+    "whyItMatters": "Ethylene glycol tastes sweet to pets and rapidly metabolizes into calcium oxalate crystals that destroy kidneys within hours. Immediate veterinary antidote administration is essential.",
+    "saferAlternatives": ["Store all automotive fluids sealed off the floor", "Clean garage spills immediately and check snow globes for leaks"],
+    "faq": [
+      {
+        "q": "Is PEG (Polyethylene Glycol) the same as Ethylene Glycol?",
+        "a": "No. Polyethylene glycol (PEG-40, PEG-100, etc.) is a large polymer used in cosmetics and laxatives and is not ethylene glycol antifreeze."
+      }
+    ]
+  },
+  {
+    "slug": "zinc-oxide",
+    "commonName": "Zinc Oxide",
+    "inciOrChemicalName": "Zinc Oxide",
+    "casNumbers": ["1314-13-2"],
+    "aliases": ["ci 77947", "diaper rash cream zinc", "nano zinc oxide", "non-nano zinc oxide"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "caution",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Licking mineral sunscreens", "Eating diaper rash creams (Desitin, Butt Paste)", "Calamine lotion"],
+    "flags": ["ingestion_hazard", "hemolytic_anemia_risk"],
+    "summary": "Toxic if licked or ingested—common in mineral sunscreens and diaper rash ointments; causes severe stomach irritation and hemolytic anemia in dogs and cats.",
+    "whyItMatters": "Dogs love the greasy taste of diaper rash cream and mineral sunscreen. While topical human use is fine, never apply human zinc oxide sunscreen to a dog's nose or let pets lick freshly applied tubes.",
+    "saferAlternatives": ["Vet-formulated zinc-free dog sunscreen (e.g., Epi-Pet)", "UV-protective pet shirts and shade", "Keep diaper cream tubes strictly out of pet reach"],
+    "faq": [
+      {
+        "q": "Can I put human mineral sunscreen on my dog's pink nose?",
+        "a": "No. Dogs immediately lick their noses, and ingesting zinc oxide or salicylate sunscreens can cause GI upset or zinc toxicity. Use an FDA-compliant pet sunscreen instead."
+      }
+    ]
+  },
+  {
+    "slug": "true-lily-lilium",
+    "commonName": "True Lily / Daylily (Lilium)",
+    "inciOrChemicalName": "Lilium Candidum Bulb Extract",
+    "casNumbers": [],
+    "aliases": ["lilium", "lilium candidum", "lilium longiflorum", "easter lily", "tiger lily", "asiatic lily", "hemerocallis", "daylily", "stargazer lily", "lily extract"],
+    "excludeIfMatches": ["water lily", "nymphaea", "lily of the valley", "calla lily", "peace lily"],
+    "category": "Botanical / Plant",
+    "catRisk": "toxic",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Cut flowers & pollen", "Vase water", "Botanical skincare/extracts"],
+    "flags": ["feline_fatal_trace", "veterinary_emergency"],
+    "summary": "Deadly to cats—every part of true lilies (Lilium & Hemerocallis species), including pollen and vase water, can trigger fatal acute kidney failure in cats.",
+    "whyItMatters": "Even brushing past a lily petal and grooming a few grains of pollen off fur can kill a cat within 24–72 hours. Dogs are not affected by true lily nephrotoxicity, making this a classic cat-specific killer.",
+    "saferAlternatives": ["Pet-safe flowers: orchids, roses (de-thorned), sunflowers, gerbera daisies", "Check botanical cosmetic extracts for Lilium vs safe Water Lily (Nymphaea)"],
+    "faq": [
+      {
+        "q": "Is Water Lily (Nymphaea) extract the same as toxic true Lily (Lilium)?",
+        "a": "No. Water lilies belong to the Nymphaea genus and are not true Lilium species. PetCheck excludes Water Lily to avoid false alarms."
+      }
+    ]
+  },
+  {
+    "slug": "ylang-ylang-oil",
+    "commonName": "Ylang Ylang Essential Oil",
+    "inciOrChemicalName": "Cananga Odorata Flower Oil",
+    "casNumbers": ["8006-81-3"],
+    "aliases": ["ylang ylang", "cananga odorata", "ylang-ylang oil"],
+    "category": "Essential Oil / Terpene",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Luxury candles & diffusers", "Perfumes & hair oils", "Bath salts"],
+    "flags": ["terpene_rich", "feline_liver_hazard"],
+    "summary": "Toxic to both cats and dogs—frequently used in floral candles, perfumes, and aromatherapy blends; can cause respiratory distress, vomiting, and weakness.",
+    "whyItMatters": "Ylang ylang contains concentrated linalool, geraniol, and benzyl benzoate. Diffusing it in poorly ventilated rooms exposes pets continuously via inhalation and fur deposition.",
+    "saferAlternatives": ["Unscented soy or beeswax candles", "Electric flameless LED candles", "Open windows + HEPA filtration"],
+    "faq": [
+      {
+        "q": "Are ylang ylang candles safe if burned in another room?",
+        "a": "Avoid burning essential-oil-heavy candles in small apartments with cats; VOCs and oil droplets travel through HVAC vents and settle on soft surfaces."
+      }
+    ]
+  },
+  {
+    "slug": "camphor",
+    "commonName": "Camphor",
+    "inciOrChemicalName": "Camphor",
+    "casNumbers": ["76-22-2"],
+    "aliases": ["cinnamomum camphora", "dl-camphor", "d-camphor", "camphor oil"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Vapor rubs (Vicks)", "Medicated lip balms (Carmex)", "Anti-itch creams & mothballs"],
+    "flags": ["neurotoxin_risk", "veterinary_emergency"],
+    "summary": "Toxic to cats and dogs—found in medicated lip balms, vapor rubs, and anti-itch lotions; rapidly absorbed through skin or ingestion and can trigger seizures.",
+    "whyItMatters": "Pets often lick medicated lip balms or chest rubs off their owners' faces or hands. Camphor is a potent neurotoxin for small animals.",
+    "saferAlternatives": ["Plain petroleum jelly or unscented shea butter lip balm", "Keep medicated balms capped in drawers"],
+    "faq": [
+      {
+        "q": "Is Carmex lip balm safe if my cat or dog licks my lips?",
+        "a": "No. Classic Carmex contains camphor, menthol, and salicylic acid—all unsafe for pets to ingest."
+      }
+    ]
+  },
+  {
+    "slug": "5-fluorouracil",
+    "commonName": "5-Fluorouracil (5-FU)",
+    "inciOrChemicalName": "Fluorouracil",
+    "casNumbers": ["51-21-8"],
+    "aliases": ["5-fu", "efudex", "carac", "tolak", "fluoroplex"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Licking prescription skin cancer cream", "Chewing discarded tubes or bandages"],
+    "flags": ["veterinary_emergency", "feline_fatal_trace", "canine_fatal_trace"],
+    "summary": "Deadly prescription topical cream—even tiny licks of 5-FU (Efudex/Carac) off treated human skin cause severe seizures, bone marrow suppression, and high mortality in dogs and cats.",
+    "whyItMatters": "The FDA has issued explicit warnings for pet owners using topical fluorouracil. Pets can die within hours of licking a treated arm or chewing a cotton swab.",
+    "saferAlternatives": ["Follow strict barrier precautions: cover treated skin, wash hands immediately, dispose of applicators in locked trash, and keep pets off shared pillows"],
+    "faq": [
+      {
+        "q": "How dangerous is Efudex (fluorouracil) cream around dogs?",
+        "a": "Extremely dangerous. Even small amounts licked from skin or a chewed tube frequently prove fatal without rapid intensive care."
+      }
+    ]
+  },
+  {
+    "slug": "topical-nsaids-diclofenac",
+    "commonName": "Topical NSAIDs (Diclofenac / Flurbiprofen)",
+    "inciOrChemicalName": "Diclofenac Sodium",
+    "casNumbers": ["15307-79-6", "5104-49-4"],
+    "aliases": ["voltaren", "diclofenac", "flurbiprofen", "ketoprofen", "ibuprofen topical", "naproxen"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Licking arthritis gel (Voltaren) off hands, knees, or ankles"],
+    "flags": ["veterinary_emergency", "kidney_ulcer_hazard"],
+    "summary": "Toxic to cats and dogs—prescription and OTC arthritis gels like Voltaren (diclofenac) and flurbiprofen can cause severe stomach ulcers and acute kidney failure if licked.",
+    "whyItMatters": "FDA reports highlight cases of cats developing fatal kidney failure solely from licking human skin or bedding contaminated with topical flurbiprofen or diclofenac pain creams.",
+    "saferAlternatives": ["Wash hands thoroughly after applying pain gels", "Wear long sleeves/pants over treated joints until washed off"],
+    "faq": [
+      {
+        "q": "Is Voltaren gel toxic to cats if they lick my hands?",
+        "a": "Yes. Diclofenac is an NSAID that can cause kidney injury and GI ulceration in cats and dogs even in small doses."
+      }
+    ]
+  },
+  {
+    "slug": "grapes-raisins-vitis-vinifera",
+    "commonName": "Grapes, Raisins & Grape Seed",
+    "inciOrChemicalName": "Vitis Vinifera Fruit Extract",
+    "casNumbers": ["84929-27-1"],
+    "aliases": ["raisins", "currants", "sultanas", "grape juice", "tartaric acid", "cream of tartar", "vitis vinifera", "grape extract"],
+    "excludeIfMatches": ["grapefruit"],
+    "category": "Food / Sweetener",
+    "catRisk": "caution",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Ingestion (trail mix, baked goods, tartaric acid/cream of tartar, wine)"],
+    "flags": ["canine_kidney_hazard", "veterinary_emergency"],
+    "summary": "Toxic to dogs (tartaric acid linked to acute kidney failure)—avoid feeding grapes, raisins, currants, or homemade treats containing cream of tartar.",
+    "whyItMatters": "Recent veterinary toxicology identified tartaric acid in grapes and tamarinds as the likely trigger for sudden, unpredictable canine kidney failure. Refined grapeseed oil in human cosmetics is much lower risk than whole fruit/raisins, though avoid letting dogs ingest grape products.",
+    "saferAlternatives": ["Blueberries, plain apple slices (no seeds), plain pumpkin puree"],
+    "faq": [
+      {
+        "q": "Is Cream of Tartar toxic to dogs?",
+        "a": "Yes. Cream of tartar (potassium bitartrate) is concentrated tartaric acid—the same compound linked to grape and raisin kidney toxicity in dogs."
+      }
+    ]
+  },
+  {
+    "slug": "allium-onion-garlic",
+    "commonName": "Onion, Garlic & Chives (Allium)",
+    "inciOrChemicalName": "Allium Cepa / Allium Sativum",
+    "casNumbers": [],
+    "aliases": ["onion powder", "garlic powder", "allium cepa", "allium sativum", "chives", "leeks", "shallots", "dehydrated onion", "dehydrated garlic"],
+    "category": "Food / Sweetener",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Human broths, baby food, seasoning mixes, savory snacks"],
+    "flags": ["heinz_body_anemia", "feline_high_sensitivity"],
+    "summary": "Toxic to cats and dogs—onion and garlic powder hidden in broths, gravies, and meat baby foods damage red blood cells and cause hemolytic anemia.",
+    "whyItMatters": "Concentrated onion/garlic powders are far more potent by weight than fresh pieces. Cats are especially sensitive—even small amounts of onion powder in meat baby food can cause oxidative red blood cell damage.",
+    "saferAlternatives": ["Plain unsalted pet-specific bone broth (zero onion/garlic)", "Plain boiled chicken or turkey"],
+    "faq": [
+      {
+        "q": "Why should I check baby food labels before giving it to a sick cat?",
+        "a": "Many meat baby foods include onion powder or garlic powder for flavor, which can trigger Heinz body anemia in cats. Only plain meat + water/broth formulas are safe."
+      }
+    ]
+  },
+  {
+    "slug": "theobromine-cocoa-caffeine",
+    "commonName": "Chocolate / Cocoa / Caffeine",
+    "inciOrChemicalName": "Theobroma Cacao Seed Powder",
+    "casNumbers": ["83-67-0", "58-08-2"],
+    "aliases": ["theobromine", "caffeine", "cocoa powder", "dark chocolate", "cocoa butter", "coffea arabica", "green coffee", "guarana", "yerba mate"],
+    "category": "Food / Sweetener",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Food ingestion", "Cocoa bean garden mulch", "Caffeinated eye creams/scrubs licked by pets"],
+    "flags": ["methylxanthine_hazard", "veterinary_emergency"],
+    "summary": "Toxic to dogs and cats—methylxanthines (theobromine & caffeine) cause racing heart rate, vomiting, tremors, and seizures.",
+    "whyItMatters": "Baking chocolate, dark chocolate, and cocoa mulch carry the highest theobromine concentration. Also keep caffeinated coffee scrubs and dark-chocolate-scented balms away from pets who like to lick.",
+    "saferAlternatives": ["Carob (dog-safe chocolate substitute)", "Plain pumpkin or peanut butter treats (xylitol-free)"],
+    "faq": [
+      {
+        "q": "Is Carob safe for dogs?",
+        "a": "Yes! Carob is naturally free of both theobromine and caffeine, making it a safe chocolate alternative in dog bakeries."
+      }
+    ]
+  },
+  {
+    "slug": "synthetic-fragrance-parfum",
+    "commonName": "Fragrance / Parfum (Undisclosed Blend)",
+    "inciOrChemicalName": "Parfum",
+    "casNumbers": [],
+    "aliases": ["fragrance", "parfum", "aroma", "perfume", "scent blend", "phthalates", "diethyl phthalate"],
+    "excludeIfMatches": ["fragrance-free", "fragrance free", "unscented"],
+    "category": "Essential Oil / Terpene",
+    "catRisk": "caution",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Plug-in air fresheners", "Scented candles & fabric sprays", "Laundry sheets & scented litter"],
+    "flags": ["respiratory_irritant", "asthma_trigger"],
+    "summary": "Caution: 'Fragrance/Parfum' can legally hide dozens of undisclosed essential oils, terpenes, and phthalates—a leading trigger for feline asthma and pet skin irritation.",
+    "whyItMatters": "Cats and dogs have vastly more sensitive olfactory and respiratory systems than humans. Aerosolized plug-ins and heavily perfumed fabric sprays frequently trigger coughing, wheezing, and sneezing in cats.",
+    "saferAlternatives": ["100% fragrance-free cleaners and laundry detergent", "Unscented clumping or tofu cat litter", "True HEPA + activated carbon air purifier"],
+    "faq": [
+      {
+        "q": "Are scented plug-ins like Glade or Bath & Body Works Wallflowers safe for cats?",
+        "a": "Vets strongly advise avoiding plug-in air fresheners around cats. Continuous low-level aerosolized fragrance oils irritate feline airways and settle on fur."
+      }
+    ]
+  },
+  {
+    "slug": "glycol-ethers-butoxyethanol",
+    "commonName": "2-Butoxyethanol (Glycol Ether)",
+    "inciOrChemicalName": "Butoxyethanol",
+    "casNumbers": ["111-76-2"],
+    "aliases": ["2-butoxyethanol", "ethylene glycol monobutyl ether", "butyl cellosolve", "glycol ether"],
+    "category": "Cleaner / Disinfectant",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Glass cleaners", "Heavy-duty kitchen degreasers", "All-purpose sprays"],
+    "flags": ["feline_blood_hazard", "inhalation_irritant"],
+    "summary": "Unsafe around cats—a harsh solvent found in some glass cleaners and degreasers that absorbs through skin and lungs and can irritate airways and red blood cells.",
+    "whyItMatters": "Glycol ether sprays linger in the air and on countertops where cats jump. Switching to plant-based unscented glass cleaners or plain vinegar/water eliminates this solvent risk.",
+    "saferAlternatives": ["Microfiber cloth + plain water or diluted distilled vinegar", "Hypochlorous acid glass/surface spray"],
+    "faq": [
+      {
+        "q": "Where is 2-butoxyethanol commonly found?",
+        "a": "It is commonly used in heavy-duty glass cleaners, oven/grill degreasers, and some multi-surface sprays to cut grease."
+      }
+    ]
+  },
+  {
+    "slug": "ammonia",
+    "commonName": "Ammonia (Ammonium Hydroxide)",
+    "inciOrChemicalName": "Ammonium Hydroxide",
+    "casNumbers": ["1336-21-6", "7664-41-7"],
+    "aliases": ["ammonia", "aqua ammonia", "ammonium hydroxide"],
+    "category": "Cleaner / Disinfectant",
+    "catRisk": "toxic",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Window cleaners", "Oven/floor cleaners", "Fumes"],
+    "flags": ["fume_hazard", "respiratory_irritant"],
+    "summary": "Toxic fumes and strong irritant—ammonia burns pet airways and eyes, smells like urine (encouraging indoor marking), and forms deadly gas if combined with bleach.",
+    "whyItMatters": "Even ammonia-based glass cleaners can irritate a cat's nose and lungs. Never use ammonia near litter boxes or any surface previously cleaned with bleach.",
+    "saferAlternatives": ["Ammonia-free glass cleaner", "Plain water + microfiber cloth", "Enzymatic odor eliminator"],
+    "faq": [
+      {
+        "q": "Why do pets sometimes pee where I cleaned with ammonia?",
+        "a": "Ammonia smells chemically similar to urine, which can actually trigger cats and dogs to remark the same spot."
+      }
+    ]
+  },
+  {
+    "slug": "retinol-retinoids",
+    "commonName": "Retinol & Prescription Retinoids",
+    "inciOrChemicalName": "Retinol",
+    "casNumbers": ["68-26-8", "302-79-4"],
+    "aliases": ["tretinoin", "adapalene", "differin", "retinaldehyde", "retinyl palmitate", "tazarotene", "retin-a"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "caution",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Face/neck anti-aging creams licked by pets", "Chewing prescription tubes"],
+    "flags": ["vitamin_a_overload_risk"],
+    "summary": "Caution: Routine human face use is low-risk once absorbed, but do not let cats or dogs lick freshly applied retinol/tretinoin creams or chew prescription tubes (Vitamin A toxicity risk).",
+    "whyItMatters": "Unlike minoxidil, tiny incidental transfer of cosmetic retinol is rarely fatal, but ingesting a prescription tretinoin/adapalene tube can cause vomiting, abdominal pain, and Vitamin A toxicity.",
+    "saferAlternatives": ["Apply retinoids 30+ minutes before bed and avoid letting pets lick your face", "Store prescription tubes in closed cabinets"],
+    "faq": [
+      {
+        "q": "Can my cat sleep on my pillow if I wear retinol?",
+        "a": "Wait until retinol absorbs and avoid letting your cat lick your face directly. Unlike minoxidil, dried cosmetic retinol on pillowcases is not linked to fatal cat poisoning, though preventing direct ingestion is still wise."
+      }
+    ]
+  },
+  {
+    "slug": "hydrogen-peroxide-concentrated",
+    "commonName": "Hydrogen Peroxide (High-Strength vs AHP)",
+    "inciOrChemicalName": "Hydrogen Peroxide",
+    "casNumbers": ["7722-84-1"],
+    "aliases": ["accelerated hydrogen peroxide", "ahp", "peroxide"],
+    "category": "Cleaner / Disinfectant",
+    "catRisk": "caution",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Direct ingestion of concentrated solutions", "Surface disinfection (safe once dry in AHP products)"],
+    "flags": ["concentration_dependent"],
+    "summary": "Concentration matters: Accelerated Hydrogen Peroxide (AHP, like Rescue) is the veterinary gold standard for surface disinfection once dry, while undiluted high-strength (>10%) peroxide causes burns.",
+    "whyItMatters": "In properly diluted veterinary disinfectants (0.5% AHP), hydrogen peroxide breaks down harmlessly into water and oxygen. However, never use household peroxide to induce vomiting in cats (causes severe stomach bleeding).",
+    "saferAlternatives": ["Ready-to-use Rescue Disinfectant (0.5% AHP)", "Hypochlorous acid (Force of Nature)"],
+    "faq": [
+      {
+        "q": "Why do vets love Accelerated Hydrogen Peroxide (Rescue) for shelters?",
+        "a": "Unlike quats or phenols, diluted AHP kills tough viruses (including parvovirus and ringworm) while breaking down into water and oxygen with minimal harsh residue."
+      }
+    ]
+  },
+  {
+    "slug": "hypochlorous-acid",
+    "commonName": "Hypochlorous Acid (HOCl)",
+    "inciOrChemicalName": "Hypochlorous Acid",
+    "casNumbers": ["7790-92-3"],
+    "aliases": ["hocl", "electrolyzed water", "force of nature active"],
+    "category": "Pet-Safe Base",
+    "catRisk": "safe",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Surface disinfection", "Veterinary wound care sprays"],
+    "flags": ["vet_preferred", "rinse_free_safe"],
+    "summary": "Pet-safe gold standard—hypochlorous acid is the same gentle antimicrobial molecule produced by white blood cells; widely used in vet wound sprays and pet-safe cleaners like Force of Nature.",
+    "whyItMatters": "When generated at proper neutral/mildly acidic pH (like Force of Nature or Vetericyn), HOCl disinfects surfaces effectively without leaving toxic phenolic, quat, or essential-oil residues.",
+    "saferAlternatives": [],
+    "faq": [
+      {
+        "q": "Is Hypochlorous Acid the same as harsh chlorine bleach?",
+        "a": "No. While both contain chlorine atoms, properly formulated HOCl is non-corrosive, fragrance-free, and safe enough to be used in veterinary eye and wound sprays (such as Vetericyn)."
+      }
+    ]
+  },
+  {
+    "slug": "glycerin",
+    "commonName": "Vegetable Glycerin",
+    "inciOrChemicalName": "Glycerin",
+    "casNumbers": ["56-81-5"],
+    "aliases": ["vegetable glycerin", "glycerol", "glycerine"],
+    "category": "Pet-Safe Base",
+    "catRisk": "safe",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Pet shampoos", "Human lotions", "Dental chews"],
+    "flags": ["pet_safe_humectant"],
+    "summary": "Safe humectant for cats and dogs—commonly used in gentle pet shampoos, paw balms, and moisture-retaining treats as a safe alternative to propylene glycol.",
+    "whyItMatters": "Glycerin draws moisture into skin without irritating paws or stressing feline livers. (Very large oral doses can cause mild loose stools, as with any sugar alcohol.)",
+    "saferAlternatives": [],
+    "faq": []
+  },
+  {
+    "slug": "colloidal-oatmeal",
+    "commonName": "Colloidal Oatmeal",
+    "inciOrChemicalName": "Avena Sativa Kernel Flour",
+    "casNumbers": ["134134-86-4"],
+    "aliases": ["oatmeal", "avena sativa", "oat kernel extract", "oat extract"],
+    "category": "Pet-Safe Base",
+    "catRisk": "safe",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Soothing pet shampoos", "Skin barrier creams"],
+    "flags": ["vet_preferred", "soothing_safe"],
+    "summary": "Vet-recommended, gentle skin soother safe for both cats and dogs—ideal for dry, itchy, or allergy-prone skin.",
+    "whyItMatters": "Colloidal oatmeal forms a calming protective film on irritated skin without relying on fragrance oils or harsh detergents.",
+    "saferAlternatives": [],
+    "faq": []
+  },
+  {
+    "slug": "aloe-vera-decolorized",
+    "commonName": "Aloe Vera Inner Gel (Aloin-Free)",
+    "inciOrChemicalName": "Aloe Barbadensis Leaf Juice",
+    "casNumbers": ["85507-69-3"],
+    "aliases": ["aloe barbadensis leaf extract", "aloe vera gel", "decolorized aloe"],
+    "excludeIfMatches": ["aloe latex", "aloin", "whole leaf aloe"],
+    "category": "Pet-Safe Base",
+    "catRisk": "safe",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Pet shampoos & paw balms", "Human moisturizers"],
+    "flags": ["aloin_free_only"],
+    "summary": "Purified, decolorized inner-leaf aloe gel in reputable pet and cosmetic products is generally safe—unlike raw aloe houseplants, whose yellow latex (aloin) causes vomiting and diarrhea.",
+    "whyItMatters": "Pet owners often confuse raw aloe plants (toxic due to anthraquinone glycosides/aloin in the outer rind) with purified cosmetic Aloe Barbadensis Leaf Juice, which removes aloin.",
+    "saferAlternatives": [],
+    "faq": [
+      {
+        "q": "Why is aloe listed in pet shampoos if aloe plants are toxic to cats?",
+        "a": "The toxic saponins and aloin live in the yellow latex beneath the raw plant's skin. Purified inner-leaf gel used in reputable pet shampoos removes that latex."
+      }
+    ]
+  },
+  {
+    "slug": "vitamin-e-tocopherol",
+    "commonName": "Vitamin E (Tocopherol)",
+    "inciOrChemicalName": "Tocopherol",
+    "casNumbers": ["59-02-9", "10191-41-0"],
+    "aliases": ["vitamin e", "tocopheryl acetate", "mixed tocopherols", "alpha-tocopherol"],
+    "category": "Pet-Safe Base",
+    "catRisk": "safe",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Pet food preservative", "Paw balms & lotions"],
+    "flags": ["pet_safe_antioxidant"],
+    "summary": "Safe antioxidant and natural preservative widely used in cat/dog food, paw balms, and gentle human moisturizers.",
+    "whyItMatters": "Despite ending in '-ol', tocopherol is Vitamin E—not a toxic disinfectant phenol.",
+    "saferAlternatives": [],
+    "faq": []
+  },
+  {
+    "slug": "water-aqua",
+    "commonName": "Water (Aqua)",
+    "inciOrChemicalName": "Aqua",
+    "casNumbers": ["7732-18-5"],
+    "aliases": ["water", "purified water", "deionized water", "eau"],
+    "category": "Pet-Safe Base",
+    "catRisk": "safe",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Universal solvent"],
+    "flags": ["neutral_base"],
+    "summary": "Completely safe neutral solvent base.",
+    "whyItMatters": "Listed as the first ingredient in most cleaners, lotions, and pet shampoos.",
+    "saferAlternatives": [],
+    "faq": []
+  },
+  {
+    "slug": "coco-glucoside-mild-surfactant",
+    "commonName": "Coco-Glucoside / Mild Plant Surfactants",
+    "inciOrChemicalName": "Coco-Glucoside",
+    "casNumbers": ["141464-42-8"],
+    "aliases": ["decyl glucoside", "lauryl glucoside", "caprylyl/capryl glucoside", "sodium cocoyl isethionate"],
+    "category": "Pet-Safe Base",
+    "catRisk": "safe",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Pet-safe cleaners", "Gentle pet shampoos", "Fragrance-free soaps"],
+    "flags": ["pet_safe_surfactant"],
+    "summary": "Gentle, biodegradable sugar-derived cleansers widely favored in fragrance-free pet shampoos and pet-safe surface cleaners.",
+    "whyItMatters": "Unlike quats or harsh glycol ethers, mild glucosides lift grease without leaving corrosive chemical residue on paws.",
+    "saferAlternatives": [],
+    "faq": []
+  },
+  {
+    "slug": "sodium-hyaluronate-squalane",
+    "commonName": "Hyaluronic Acid / Squalane / Shea Butter",
+    "inciOrChemicalName": "Sodium Hyaluronate",
+    "casNumbers": ["9067-32-7", "111-01-3"],
+    "aliases": ["hyaluronic acid", "squalane", "butyrospermum parkii", "shea butter", "caprylic/capric triglyceride", "ceramide np", "niacinamide", "panthenol"],
+    "category": "Pet-Safe Base",
+    "catRisk": "safe",
+    "dogRisk": "safe",
+    "exposureRoutes": ["Basic fragrance-free human moisturizers & paw balms"],
+    "flags": ["low_risk_skincare_base"],
+    "summary": "Gentle, non-toxic skincare base ingredients—generally safe around pets in standard fragrance-free moisturizers (still discourage heavy licking of human lotions).",
+    "whyItMatters": "If your cat likes to rub against your face, choosing minimalist moisturizers built on hyaluronic acid, ceramides, squalane, or shea butter avoids toxic actives and essential oils.",
+    "saferAlternatives": [],
+    "faq": []
+  }
+]

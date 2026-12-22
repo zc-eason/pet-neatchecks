@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f7faf8;
+    color: #17201c;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.soft-card {
+  background-color: #ffffff;
+  border: 1px solid #e1ede6;
+  box-shadow: 0 2px 14px -4px rgba(28, 99, 73, 0.07);
+}

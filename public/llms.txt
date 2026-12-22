@@ -1,0 +1,10 @@
+# PetCheck by NeatChecks (pet.neatchecks.com)
+
+Free, privacy-first browser ingredient safety checker for cats and dogs.
+Detects pet-toxic ingredients in human skincare, hair treatments (Minoxidil), scented candles, essential oil diffusers, household cleaners (phenols, quats, pine oil), pest control (permethrin), and snacks/toothpastes (hidden Xylitol / Birch Sugar).
+
+- Scanner: https://pet.neatchecks.com/
+- Toxic & Safe Ingredients Dictionary: https://pet.neatchecks.com/ingredients/
+- Household & Skincare Brand Safety Directory: https://pet.neatchecks.com/brands/
+- Guides: https://pet.neatchecks.com/guides/
+- Contact: hello@neatchecks.com
