@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { EmergencyNotice } from "@/components/EmergencyNotice";
+import { PoisonTimeline } from "@/components/PoisonTimeline";
 import { SourcesBlock } from "@/components/SourcesBlock";
 import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
@@ -77,6 +79,12 @@ export default async function GuideDetailPage({
         </h1>
         <p className="mt-3 text-base text-ink-700 leading-relaxed">{guide.description}</p>
 
+        {guide.emergency && (
+          <div className="mt-6">
+            <EmergencyNotice />
+          </div>
+        )}
+
         <div className="mt-8 space-y-8 border-t border-[#e8f2ec] pt-7">
           {guide.sections.map((section) => (
             <section key={section.heading}>
@@ -94,6 +102,18 @@ export default async function GuideDetailPage({
                     <li key={b}>{b}</li>
                   ))}
                 </ul>
+              )}
+              {section.timeline && <PoisonTimeline rows={section.timeline} />}
+              {section.image && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={section.image.src}
+                  alt={section.image.alt}
+                  width={1000}
+                  height={1500}
+                  loading="lazy"
+                  className="mx-auto mt-4 w-full max-w-sm rounded-2xl border border-sage-200"
+                />
               )}
             </section>
           ))}

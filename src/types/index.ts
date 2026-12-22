@@ -73,6 +73,9 @@ export interface GuideSection {
   heading: string;
   paragraphs: string[];
   bullets?: string[];
+  timeline?: { name: string; pet: string; time: string; then: string; path?: string }[];
+  /** A Pin from public/pins, shown for readers to save. */
+  image?: { src: string; alt: string };
 }
 
 export interface GuideRecord {
@@ -83,6 +86,8 @@ export interface GuideRecord {
   updatedAt: string;
   readTimeMinutes: number;
   tag: string;
+  /** Show the poison lines above the article text. */
+  emergency?: boolean;
   sections: GuideSection[];
   sources?: SourceLink[];
 }

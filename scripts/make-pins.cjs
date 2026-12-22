@@ -44,6 +44,14 @@ const templates = {
       .map((x) => `<p style="font-weight:700;font-size:${two ? 42 : 48}px;padding:${two ? 19 : 17}px 0;border-bottom:3px solid #D7EDE1">${x}</p>`)
       .join("")}</div><div><p class="note">${pin.note}</p>${source(pin, "#3C4B44")}</div></div>${foot("#1C6349")}</div>`;
   },
+  // How long each poison can take to show. Items are "name|time".
+  clock: (pin) => `<div class="pin" style="background:#7A1F2B;color:#fff">${pet(pin, "#F6D9DC", "#7A1F2B")}<h1>${pin.headline}</h1>
+<div class="main"><div><p style="font-size:34px;font-weight:700;color:#F6D9DC;margin-bottom:18px">When serious signs can show up</p><div style="background:#fff;color:#17201C;border-radius:20px;padding:12px 44px">${pin.items
+    .map((x, i) => {
+      const [name, time] = x.split("|");
+      return `<div style="display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:22px 0;${i ? "border-top:3px solid #F6D9DC" : ""}"><p style="font-weight:700;font-size:38px;line-height:1.2">${name}</p><p style="font:700 48px/1.1 S;color:#7A1F2B;white-space:nowrap">${time}</p></div>`;
+    })
+    .join("")}</div></div><div><p class="note">${pin.note}</p>${source(pin, "#F6D9DC")}</div></div>${foot("#fff")}</div>`,
   // Short points in full sentences.
   do: (pin) => `<div class="pin" style="background:#D7EDE1">${pet(pin, "#1C6349", "#D7EDE1")}<h1>${pin.headline}</h1>
 <div class="main"><div style="background:#fff;border-radius:20px;padding:20px 48px">${pin.items

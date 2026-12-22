@@ -1,5 +1,195 @@
 [
   {
+    "slug": "dog-ate-something-toxic-but-seems-fine",
+    "title": "Dog Ate Something Toxic but Seems Fine? That Can Be a Trap",
+    "description": "Rat poison can take 3 to 7 days to show. Antifreeze can even fake a recovery. See how long common poisons stay quiet, and what to do before signs start.",
+    "publishedAt": "2026-12-22",
+    "updatedAt": "2026-12-22",
+    "readTimeMinutes": 4,
+    "tag": "Emergency",
+    "emergency": true,
+    "sections": [
+      {
+        "heading": "“He Seems Fine” Tells You Very Little",
+        "paragraphs": [
+          "Your dog ate something off the floor an hour ago. Now he is wagging his tail and asking for dinner. It feels like good news.",
+          "With many poisons, it is not news at all. The damage can start long before you can see it, and the quiet hours are often the best time to treat it. By the time a pet looks sick, the easy options may be gone."
+        ]
+      },
+      {
+        "heading": "How Long Common Poisons Can Stay Quiet",
+        "paragraphs": [
+          "The big number shows when serious signs typically appear, according to the Merck Veterinary Manual and the FDA. Signs can come sooner or later, and the dose matters. Do not use this list to decide how long to wait."
+        ],
+        "timeline": [
+          {
+            "name": "Xylitol (birch sugar)",
+            "pet": "dogs",
+            "time": "10–60 minutes, then 1–2 days",
+            "then": "Low blood sugar can hit first, with weakness, collapse or seizures. Signs of liver injury may only appear 24–48 hours later or more.",
+            "path": "/ingredients/xylitol-birch-sugar/"
+          },
+          {
+            "name": "Chocolate",
+            "pet": "dogs",
+            "time": "6–12 hours",
+            "then": "Signs of poisoning usually start.",
+            "path": "/ingredients/theobromine-cocoa-caffeine/"
+          },
+          {
+            "name": "Lilies",
+            "pet": "cats",
+            "time": "24–72 hours",
+            "then": "Kidney failure. Early signs, such as drooling and vomiting, start within 12 hours.",
+            "path": "/ingredients/true-lily-lilium/"
+          },
+          {
+            "name": "Grapes and raisins",
+            "pet": "dogs",
+            "time": "24–48 hours",
+            "then": "Kidney failure can follow. Vomiting or diarrhea often comes first, within 6–12 hours.",
+            "path": "/ingredients/grapes-raisins-vitis-vinifera/"
+          },
+          {
+            "name": "Antifreeze (ethylene glycol)",
+            "pet": "dogs",
+            "time": "36–72 hours",
+            "then": "Kidney failure, after an earlier stage that looks like being drunk. In cats it takes only 12–24 hours.",
+            "path": "/ingredients/ethylene-glycol/"
+          },
+          {
+            "name": "Bromethalin rat poison",
+            "pet": "dogs",
+            "time": "1–5 days",
+            "then": "Weakness or paralysis after a lower toxic dose. A high dose can cause seizures within 4–36 hours."
+          },
+          {
+            "name": "Onion and garlic",
+            "pet": "dogs and cats",
+            "time": "3–5 days",
+            "then": "Red blood cells break down, and signs of anemia appear.",
+            "path": "/ingredients/allium-onion-garlic/"
+          },
+          {
+            "name": "Blood-thinning rat poison",
+            "pet": "dogs and cats",
+            "time": "3–7 days",
+            "then": "Bleeding becomes visible. It is often internal, so you may only see weakness or trouble breathing."
+          }
+        ]
+      },
+      {
+        "heading": "The Poison That Fakes a Recovery",
+        "paragraphs": [
+          "Antifreeze made with ethylene glycol is the cruelest one on the list. At first, a pet may stagger as if drunk. Then, about 12 hours after swallowing it, the pet may briefly seem to recover.",
+          "That is not the end of it. Kidney failure comes next. If your pet wobbled last night and looks better this morning, go to a vet now."
+        ]
+      },
+      {
+        "heading": "For Cats and Lilies, 18 Hours Can Decide It",
+        "paragraphs": [
+          "A cat can be poisoned by licking a few grains of lily pollen off its fur, or by drinking the vase water. The FDA says early treatment greatly improves a cat's chances. But if treatment starts 18 hours or more after exposure, the kidney failure is generally irreversible.",
+          "So if you find a chewed lily, do not wait to see how the cat feels in the morning."
+        ]
+      },
+      {
+        "heading": "Internet Tricks That Can Poison Your Dog Twice",
+        "paragraphs": [
+          "The next mistake is trying to make a pet vomit with whatever is in the kitchen."
+        ],
+        "bullets": [
+          "Salt: it can cause dangerously high salt levels in the blood. Pet Poison Helpline says many dogs given salt end up with salt poisoning too.",
+          "Mustard or dish soap: Pet Poison Helpline says not to use these either.",
+          "Hydrogen peroxide for dogs: use it only if a vet or poison line tells you to. They will also tell you how much.",
+          "Hydrogen peroxide for cats: never. The ASPCA says nothing you can give at home will safely make a cat vomit."
+        ]
+      },
+      {
+        "heading": "What to Do in the Next Five Minutes",
+        "paragraphs": [
+          "Not every bite is an emergency. A poison expert can tell you which ones are, and that is why the call is worth making while your pet still looks well."
+        ],
+        "bullets": [
+          "Take away what is left, and keep other pets away from it.",
+          "Call your vet, ASPCA Animal Poison Control or Pet Poison Helpline. The numbers are at the top of this page. Do not wait for signs.",
+          "Have the package ready. Read out the exact product name and active ingredient. This matters most for rat poison, because the types act differently.",
+          "Say how much is missing, when it happened and what your pet weighs.",
+          "If your pet collapses, has a seizure or struggles to breathe, go straight to an emergency vet."
+        ]
+      },
+      {
+        "heading": "The Surprise on the 2025 Poison List",
+        "paragraphs": [
+          "Chocolate was number one for dogs on Pet Poison Helpline's 2025 list, and lilies were number one for cats. The biggest jump was onions and their relatives. They went from number 10 to number 5 for dogs, and they are one of the slow ones."
+        ]
+      },
+      {
+        "heading": "Save This Chart",
+        "paragraphs": [
+          "Keep it where you will find it in a hurry. This article is not veterinary advice, and no vet has reviewed it."
+        ],
+        "image": {
+          "src": "/pins/looks-fine-poison-timeline.png",
+          "alt": "Chart of when serious signs of poisoning can show up in dogs. Chocolate, 6 to 12 hours. Grapes, 24 to 48 hours. Antifreeze, 36 to 72 hours. Onion and garlic, 3 to 5 days. Blood-thinning rat poison, 3 to 7 days. Do not wait for signs. Call a vet."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Anticoagulant rodenticide poisoning",
+        "url": "https://www.merckvetmanual.com/toxicology/rodenticide-poisoning/anticoagulant-rodenticide-poisoning-in-animals"
+      },
+      {
+        "title": "Merck Veterinary Manual: Bromethalin poisoning",
+        "url": "https://www.merckvetmanual.com/toxicology/rodenticide-poisoning/bromethalin-poisoning-in-animals"
+      },
+      {
+        "title": "Merck Veterinary Manual: Ethylene glycol toxicosis",
+        "url": "https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals"
+      },
+      {
+        "title": "Merck Veterinary Manual: Garlic and onion toxicosis",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals"
+      },
+      {
+        "title": "Merck Veterinary Manual: Grape and raisin toxicosis",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs"
+      },
+      {
+        "title": "Merck Veterinary Manual: Xylitol toxicosis",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs"
+      },
+      {
+        "title": "Merck Veterinary Manual: Chocolate toxicosis",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals"
+      },
+      {
+        "title": "FDA: Lovely Lilies and Curious Cats",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/lovely-lilies-and-curious-cats-dangerous-combination"
+      },
+      {
+        "title": "FDA: Paws Off Xylitol; It's Dangerous for Dogs",
+        "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+      },
+      {
+        "title": "ASPCA: Is It Ever Safe to Induce Vomiting?",
+        "url": "https://www.aspca.org/news/it-ever-safe-induce-vomiting"
+      },
+      {
+        "title": "Pet Poison Helpline: Inducing vomiting in pets",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/what-i-know-about-vomiting/"
+      },
+      {
+        "title": "Pet Poison Helpline: Long-acting anticoagulants",
+        "url": "https://www.petpoisonhelpline.com/poison/long-acting-anticoagulants-mouse-and-rat-poison/"
+      },
+      {
+        "title": "Pet Poison Helpline: Top 10 Pet Poisons of 2025",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/top102025/"
+      }
+    ]
+  },
+  {
     "slug": "cat-safe-vs-toxic-essential-oils-guide",
     "title": "Essential Oils and Cats: Which Ones Are Toxic, and Safer Choices",
     "description": "Cats have trouble clearing essential oils from their bodies. See which oils are known to poison cats, the label names to look for, and lower-risk ways to freshen your home.",

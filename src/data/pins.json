@@ -86,6 +86,26 @@
     "bytes": 136791
   },
   {
+    "slug": "looks-fine-poison-timeline",
+    "publishAt": "2026-12-26T15:00:00Z",
+    "template": "clock",
+    "animal": "dog",
+    "headline": "Looks fine. May not be fine.",
+    "items": [
+      "Chocolate|6–12 hours",
+      "Grapes, raisins|24–48 hours",
+      "Antifreeze|36–72 hours",
+      "Onion, garlic|3–5 days",
+      "Rat poison (blood thinner)|3–7 days"
+    ],
+    "note": "Typical times in dogs. Milder signs can start sooner. Do not wait. Call a vet or a pet poison line right away.",
+    "source": "Merck Veterinary Manual",
+    "title": "Dog Ate Something Toxic but Seems Fine? See How Long Poisons Can Hide",
+    "description": "Rat poison can take 3 to 7 days to show in a dog, and antifreeze can even seem to get better first. See typical times for common poisons. Do not wait for signs. Call a vet or a pet poison line right away.",
+    "path": "/guides/dog-ate-something-toxic-but-seems-fine/",
+    "bytes": 190582
+  },
+  {
     "slug": "dog-flea-drops-and-cats",
     "publishAt": "2026-12-27T15:00:00Z",
     "template": "names",
