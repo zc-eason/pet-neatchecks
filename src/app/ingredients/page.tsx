@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { INGREDIENTS } from "@/lib/data";
 import { IngredientDirectoryClient } from "@/components/IngredientDirectoryClient";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Cat & Dog Toxic Ingredients Dictionary (Oils, Cleaners, Meds & Foods)",
   description: `Browse ${INGREDIENTS.length} household, skincare, essential oil, and food ingredients rated separately for cats and dogs.`,
-};
+  path: "/ingredients/",
+});
 
 export default function IngredientsPage() {
   return (

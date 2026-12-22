@@ -65,109 +65,143 @@ function tokenizeIngredients(rawInput: string): string[] {
     .filter((part) => part.length > 0);
 }
 
-function matchesExclusion(
-  normalizedToken: string,
-  ingredient: PetIngredientRecord
-): boolean {
-  if (!ingredient.excludeIfMatches || ingredient.excludeIfMatches.length === 0) {
-    return false;
-  }
-  return ingredient.excludeIfMatches.some((excl) =>
-    normalizedToken.includes(normalizeText(excl))
-  );
+// Words that do not change what a base ingredient is ("organic glycerin").
+const NEUTRAL_MODIFIERS =
+  /\b(organic|natural|pure|purified|filtered|distilled|deionized|vegetable|certified|usp)\b/g;
+const CONCENTRATION = /\(?\s*[<>~≤≥]?\s*\d+(?:\.\d+)?\s*%\s*\)?/g;
+
+function hasTerm(text: string, term: string, wholeWord: boolean): number {
+  if (!wholeWord) return text.indexOf(term);
+  const match = new RegExp(
+    `(^|[^a-z0-9-])${escapeRegex(term)}(?=$|[^a-z0-9-])`
+  ).exec(text);
+  return match ? match.index + match[1].length : -1;
 }
 
-function matchSingleToken(
+interface Term {
+  item: PetIngredientRecord;
+  term: string;
+  matchedBy: ParsedPetMatch["matchedBy"];
+  wholeWord: boolean;
+}
+
+function termsFor(item: PetIngredientRecord): Term[] {
+  const make = (
+    values: string[],
+    matchedBy: Term["matchedBy"],
+    forceWholeWord = false
+  ): Term[] =>
+    values
+      .map(normalizeText)
+      .filter(Boolean)
+      .map((term) => ({
+        item,
+        term,
+        matchedBy,
+        wholeWord: forceWholeWord || term.length <= 5,
+      }));
+
+  return [
+    ...make(item.casNumbers, "cas", true),
+    ...make([item.inciOrChemicalName], "inci"),
+    ...make([item.commonName, ...item.aliases], "alias"),
+    ...make(item.wordAliases ?? [], "alias", true),
+  ];
+}
+
+/**
+ * Finds EVERY hazard named in one token, so "Glycerin and Xylitol" or
+ * "Minoxidil in aloe vera gel" can never be hidden by a safe ingredient.
+ * Longer names win over shorter ones they contain ("ethylene glycol monobutyl
+ * ether" is not also reported as "ethylene glycol").
+ */
+function matchHazards(
+  rawToken: string,
+  dictionary: PetIngredientRecord[],
+  species: SpeciesMode
+): ParsedPetMatch[] {
+  const normalized = normalizeText(rawToken);
+  const bare = normalized.replace(CONCENTRATION, " ").replace(/\s+/g, " ").trim();
+  const claimed: Array<[number, number]> = [];
+  const found = new Map<string, ParsedPetMatch>();
+
+  const add = (item: PetIngredientRecord, matchedBy: Term["matchedBy"]) => {
+    if (found.has(item.slug)) return;
+    found.set(item.slug, {
+      rawToken,
+      ingredient: item,
+      matchedBy,
+      effectiveRisk: getEffectiveRisk(item, species),
+    });
+  };
+
+  const terms = dictionary
+    .flatMap(termsFor)
+    .sort((a, b) => b.term.length - a.term.length);
+
+  for (const { item, term, matchedBy, wholeWord } of terms) {
+    // Blank out look-alike names, keeping positions, instead of skipping the
+    // whole token: "green tea and tea tree oil" must still find tea tree oil.
+    let text = normalized;
+    for (const phrase of item.excludeIfMatches ?? []) {
+      const excluded = normalizeText(phrase);
+      if (excluded) text = text.replaceAll(excluded, "\u0000".repeat(excluded.length));
+    }
+    for (const [start, end] of claimed) {
+      text = text.slice(0, start) + "\u0000".repeat(end - start) + text.slice(end);
+    }
+    const index = hasTerm(text, term, wholeWord);
+    if (index === -1) continue;
+    claimed.push([index, index + term.length]);
+    add(item, matchedBy);
+  }
+
+  for (const item of dictionary) {
+    if ((item.exactAliases ?? []).some((alias) => normalizeText(alias) === bare)) {
+      add(item, "alias");
+    }
+  }
+
+  return [...found.values()];
+}
+
+/**
+ * A token is only "safe" when the whole of it is a known base ingredient.
+ * "Rose water" or "water lily" must not pass because they contain "water".
+ */
+function matchSafeBase(
   rawToken: string,
   dictionary: PetIngredientRecord[],
   species: SpeciesMode
 ): ParsedPetMatch | null {
-  const normalized = normalizeText(rawToken);
-  if (!normalized) return null;
+  const clean = (value: string) =>
+    normalizeText(value)
+      .replace(CONCENTRATION, " ")
+      .replace(NEUTRAL_MODIFIERS, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  const normalized = clean(rawToken);
+  const parts = [normalized, ...normalized.split(/[()/]/).map((p) => p.trim())].filter(
+    Boolean
+  );
 
-  // Priority 1: Exact CAS number match
   for (const item of dictionary) {
-    if (matchesExclusion(normalized, item)) continue;
-    for (const cas of item.casNumbers) {
-      const casNorm = normalizeText(cas);
-      if (casNorm && normalized.includes(casNorm)) {
-        return {
-          rawToken,
-          ingredient: item,
-          matchedBy: "cas",
-          effectiveRisk: getEffectiveRisk(item, species),
-        };
-      }
+    const names = new Map<string, Term["matchedBy"]>();
+    for (const { term, matchedBy } of termsFor(item)) {
+      if (!names.has(clean(term))) names.set(clean(term), matchedBy);
     }
-  }
-
-  // Priority 2: Exact normalized INCI or common name match
-  for (const item of dictionary) {
-    if (matchesExclusion(normalized, item)) continue;
-    if (
-      normalized === normalizeText(item.inciOrChemicalName) ||
-      normalized === normalizeText(item.commonName)
-    ) {
+    names.delete("");
+    const whole = names.get(normalized);
+    const everyPart = parts.slice(1).every((part) => names.has(part));
+    if (whole || (parts.length > 1 && everyPart)) {
       return {
         rawToken,
         ingredient: item,
-        matchedBy: "inci",
+        matchedBy: whole ?? "alias",
         effectiveRisk: getEffectiveRisk(item, species),
       };
     }
   }
-
-  // Priority 3: Longest-first alias & chemical name matching
-  const candidates: Array<{
-    item: PetIngredientRecord;
-    term: string;
-    matchedBy: "inci" | "alias";
-  }> = [];
-
-  for (const item of dictionary) {
-    if (matchesExclusion(normalized, item)) continue;
-    candidates.push({
-      item,
-      term: normalizeText(item.inciOrChemicalName),
-      matchedBy: "inci",
-    });
-    candidates.push({
-      item,
-      term: normalizeText(item.commonName),
-      matchedBy: "alias",
-    });
-    for (const alias of item.aliases) {
-      candidates.push({ item, term: normalizeText(alias), matchedBy: "alias" });
-    }
-  }
-
-  candidates.sort((a, b) => b.term.length - a.term.length);
-
-  for (const { item, term, matchedBy } of candidates) {
-    if (!term) continue;
-    if (term.length <= 5) {
-      const boundaryRegex = new RegExp(
-        `(^|[^a-z0-9-])${escapeRegex(term)}($|[^a-z0-9-])`,
-        "i"
-      );
-      if (boundaryRegex.test(normalized)) {
-        return {
-          rawToken,
-          ingredient: item,
-          matchedBy,
-          effectiveRisk: getEffectiveRisk(item, species),
-        };
-      }
-    } else if (normalized.includes(term)) {
-      return {
-        rawToken,
-        ingredient: item,
-        matchedBy,
-        effectiveRisk: getEffectiveRisk(item, species),
-      };
-    }
-  }
-
   return null;
 }
 
@@ -183,23 +217,31 @@ export function parsePetIngredientList(
   const safeMatches: ParsedPetMatch[] = [];
   const unrecognizedTokens: string[] = [];
   const seenSlugs = new Set<string>();
+  const safeBases = dictionary.filter((item) => item.category === "Pet-Safe Base");
+  const hazards = dictionary.filter((item) => item.category !== "Pet-Safe Base");
 
   for (const token of tokens) {
-    const match = matchSingleToken(token, dictionary, species);
-    if (!match) {
-      unrecognizedTokens.push(token);
-      continue;
+    const matches = matchHazards(token, hazards, species);
+    if (matches.length === 0) {
+      const base = matchSafeBase(token, safeBases, species);
+      if (!base) {
+        unrecognizedTokens.push(token);
+        continue;
+      }
+      matches.push(base);
     }
 
-    if (seenSlugs.has(match.ingredient.slug)) continue;
-    seenSlugs.add(match.ingredient.slug);
+    for (const match of matches) {
+      if (seenSlugs.has(match.ingredient.slug)) continue;
+      seenSlugs.add(match.ingredient.slug);
 
-    if (match.effectiveRisk === "toxic") {
-      toxicMatches.push(match);
-    } else if (match.effectiveRisk === "caution") {
-      cautionMatches.push(match);
-    } else {
-      safeMatches.push(match);
+      if (match.effectiveRisk === "toxic") {
+        toxicMatches.push(match);
+      } else if (match.effectiveRisk === "caution") {
+        cautionMatches.push(match);
+      } else {
+        safeMatches.push(match);
+      }
     }
   }
 
@@ -217,11 +259,14 @@ export function parsePetIngredientList(
       m.ingredient.category === "Pest Control / Chemical"
   );
 
-  let verdict: "toxic" | "caution" | "clean" = "clean";
+  // "clean" requires that every single item was recognised as safe.
+  let verdict: PetParseResult["verdict"] = "clean";
   if (toxicMatches.length > 0) {
     verdict = "toxic";
   } else if (cautionMatches.length > 0) {
     verdict = "caution";
+  } else if (unrecognizedTokens.length > 0 || tokens.length === 0) {
+    verdict = "unknown";
   }
 
   return {

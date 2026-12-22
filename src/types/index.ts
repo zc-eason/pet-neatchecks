@@ -1,5 +1,10 @@
 export type RiskLevel = "toxic" | "caution" | "safe";
 
+export interface SourceLink {
+  title: string;
+  url: string;
+}
+
 export type SpeciesMode = "both" | "cat" | "dog";
 
 export type IngredientCategory =
@@ -17,6 +22,10 @@ export interface PetIngredientRecord {
   inciOrChemicalName: string;
   casNumbers: string[];
   aliases: string[];
+  /** Matched only as whole words, e.g. "ethanol" must not match "phenoxyethanol". */
+  wordAliases?: string[];
+  /** Matched only when they are the entire ingredient, e.g. "Alcohol". */
+  exactAliases?: string[];
   excludeIfMatches?: string[];
   category: IngredientCategory;
   catRisk: RiskLevel;
@@ -27,6 +36,10 @@ export interface PetIngredientRecord {
   whyItMatters: string;
   saferAlternatives: string[];
   faq: { q: string; a: string }[];
+  /** Pages we opened and that support this entry. Never add an unchecked link. */
+  sources?: SourceLink[];
+  /** YYYY-MM-DD the sources were last opened. */
+  sourcesCheckedAt?: string;
 }
 
 export type PetSafetyStatus = "safe" | "caution" | "avoid" | "varies";
@@ -42,7 +55,7 @@ export interface PetBrandRecord {
   slug: string;
   name: string;
   productType: ProductTypeCategory;
-  priceTier: "Budget" | "Mid-Range" | "Premium / Vet-Grade";
+  priceTier: "Budget" | "Mid-Range" | "Premium";
   catStatus: PetSafetyStatus;
   dogStatus: PetSafetyStatus;
   summary: string;
@@ -69,6 +82,7 @@ export interface GuideRecord {
   readTimeMinutes: number;
   tag: string;
   sections: GuideSection[];
+  sources?: SourceLink[];
 }
 
 export interface ParsedPetMatch {
@@ -85,7 +99,7 @@ export interface PetParseResult {
   cautionMatches: ParsedPetMatch[];
   safeMatches: ParsedPetMatch[];
   unrecognizedTokens: string[];
-  verdict: "toxic" | "caution" | "clean";
+  verdict: "toxic" | "caution" | "unknown" | "clean";
   hasMinoxidil: boolean;
   hasXylitol: boolean;
   hasEssentialOilRisk: boolean;

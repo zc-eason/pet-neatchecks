@@ -12,7 +12,7 @@
     "flags": ["feline_fatal_trace", "veterinary_emergency"],
     "summary": "Extremely toxic to cats and dogs—even microscopic drops licked from a pillowcase or scalp can cause fatal heart failure and pulmonary edema in cats.",
     "whyItMatters": "Cats lack the metabolic pathway to clear minoxidil. Veterinary toxicology reports document severe hypotension, fluid accumulation in the lungs, and high fatality rates even from minimal secondhand transfer off hair, hands, or bedding.",
-    "saferAlternatives": ["Switch to oral minoxidil kept locked away (under physician guidance)", "Peptide-based scalp serums without minoxidil or essential oils", "Redensyl / Capixyl serums (keep pets off wet hair)"],
+    "saferAlternatives": ["Ask your doctor about hair-loss options that leave no residue on skin or bedding", "Minoxidil tablets are also dangerous if a pet swallows them, so keep them locked away", "Until then: treat away from pets, wash hands, and keep pets off treated hair and pillows"],
     "faq": [
       {
         "q": "Can a tiny drop of topical minoxidil really kill a cat?",
@@ -22,7 +22,14 @@
         "q": "How long after applying minoxidil is it safe around cats?",
         "a": "Even dried residue on hair and pillowcases remains hazardous if groomed by a cat. Many vets recommend avoiding topical minoxidil completely in cat households or wearing a bonnet, washing hands thoroughly, and barring cats from the bedroom."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "ASPCA: Minoxidil and Pets",
+        "url": "https://www.aspca.org/news/minoxidil-and-pets-what-you-need-know"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "xylitol-birch-sugar",
@@ -48,7 +55,22 @@
         "q": "Is Xylitol toxic to cats too?",
         "a": "Current veterinary studies indicate cats do not suffer the acute insulin-mediated hypoglycemia seen in dogs, but xylitol products often contain other unsafe additives and should still be kept away from cats."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "FDA: Paws Off Xylitol; It's Dangerous for Dogs",
+        "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+      },
+      {
+        "title": "FDA: Xylitol is Toxic to Dogs (other label names)",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/paws-xylitol-toxic-dogs"
+      },
+      {
+        "title": "Pet Poison Helpline: Xylitol",
+        "url": "https://www.petpoisonhelpline.com/poison/xylitol/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "permethrin",
@@ -69,7 +91,14 @@
         "q": "Can my cat get poisoned just by cuddling a dog treated with permethrin?",
         "a": "Yes. Secondary contact transfer from sleeping next to or grooming a dog treated with permethrin spot-on drops (such as K9 Advantix II) can cause life-threatening feline toxicity."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Cats and Pyrethroids",
+        "url": "https://www.petpoisonhelpline.com/pet-safety-tips/cats-and-pyrethroids/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "tea-tree-oil-melaleuca",
@@ -91,7 +120,19 @@
         "q": "Is Green Tea Extract (Camellia Sinensis) the same as Tea Tree Oil?",
         "a": "No. Green tea extract comes from Camellia sinensis and is not tea tree oil (Melaleuca alternifolia). PetCheck separates them automatically so you avoid false alarms."
       }
-    ]
+    ],
+    "wordAliases": ["tea tree", "ti tree"],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Tea Tree Oil",
+        "url": "https://www.petpoisonhelpline.com/poison/tea-tree-oil/"
+      },
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "eucalyptus-oil-cineole",
@@ -112,7 +153,18 @@
         "q": "Are eucalyptus shower steamers safe if I have a cat?",
         "a": "Avoid using eucalyptus steamers in bathrooms your cat enters; concentrated aerosolized oils settle on floors and fur, where cats ingest them during grooming."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Eucalyptus",
+        "url": "https://www.petpoisonhelpline.com/poison/eucalyptus/"
+      },
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "peppermint-oil-menthol",
@@ -133,7 +185,14 @@
         "q": "Why do some peppermint pest sprays say 'pet safe'?",
         "a": "Marketing terms like 'pet-friendly' are loosely regulated. Concentrated peppermint oil in sprays can still irritate or poison cats who walk through treated baseboards and lick their paws."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "citrus-oils-limonene",
@@ -154,7 +213,14 @@
         "q": "Is limonene in tiny amounts in my hand soap going to hurt my cat?",
         "a": "Brief rinsed hand soap is lower risk than diffusers or floor cleaners, but avoid letting cats lick freshly applied citrus lotions and never mop floors with citrus oil concentrates."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "lavender-oil-linalool",
@@ -175,7 +241,14 @@
         "q": "Is lavender safe to diffuse around cats?",
         "a": "No. Veterinary poison helplines advise against diffusing lavender essential oil in homes with cats due to linalool and linalyl acetate toxicity."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "ASPCA: Lavender",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "pine-oil-alpha-pinene",
@@ -196,7 +269,18 @@
         "q": "Is modern glycolic-acid Pine-Sol safe for cats?",
         "a": "Some newer Pine-Sol formulas replaced natural pine oil with glycolic acid and fragrance, but strong fragrances and surfactants can still irritate paws and airways. Rinse thoroughly or switch to unscented pet-safe cleaners."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Pine Oil",
+        "url": "https://www.petpoisonhelpline.com/poison/pine-oil/"
+      },
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "wintergreen-methyl-salicylate",
@@ -217,7 +301,18 @@
         "q": "Can my cat or dog get sick from licking muscle rub off my skin?",
         "a": "Yes. Muscle rubs containing methyl salicylate, camphor, or menthol are common causes of emergency vet visits."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      },
+      {
+        "title": "Pet Poison Helpline: Aspirin",
+        "url": "https://www.petpoisonhelpline.com/poison/aspirin/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "salicylic-acid",
@@ -238,7 +333,14 @@
         "q": "Can I use a 2% salicylic acid face wash if I own a cat?",
         "a": "Rinsed cleansers are generally fine if you wash your hands and dry your face well. Avoid letting cats lick leave-on BHA lotions, spot gels, or salicylic acid foot peels."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Aspirin",
+        "url": "https://www.petpoisonhelpline.com/poison/aspirin/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "phenols-and-cresols",
@@ -260,7 +362,18 @@
         "q": "Are Polyphenols or Tocopherol (Vitamin E) toxic phenols?",
         "a": "No. Antioxidant polyphenols and tocopherol are completely different from corrosive disinfectant phenols like o-phenylphenol or chloroxylenol. PetCheck excludes them to prevent false alarms."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Phenols and Related Compounds",
+        "url": "https://www.merckvetmanual.com/pharmacology/antiseptics-and-disinfectants/phenols-and-related-compounds-as-antiseptics-and-disinfectants-in-animal-care"
+      },
+      {
+        "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "benzalkonium-chloride-quats",
@@ -281,7 +394,18 @@
         "q": "Are bleach-free disinfecting wipes safe for cats?",
         "a": "Usually not without rinsing. Most bleach-free wipes use quaternary ammonium compounds (benzalkonium chloride), which are notorious for burning cats' tongues if they walk on damp surfaces and groom."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Household Hazards",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/household-hazards"
+      },
+      {
+        "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "sodium-hypochlorite-bleach",
@@ -302,7 +426,18 @@
         "q": "Why should you never use bleach to clean a cat litter box?",
         "a": "Cat urine contains ammonia; mixing bleach with ammonia generates toxic chloramine gas that damages both human and feline lungs."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Household Hazards",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/household-hazards"
+      },
+      {
+        "title": "Merck Veterinary Manual: Household Cleaners and Personal Care Products",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "propylene-glycol",
@@ -324,7 +459,14 @@
         "q": "Is Butylene Glycol or Caprylyl Glycol the same as Propylene Glycol?",
         "a": "No. Butylene glycol and caprylyl glycol are common cosmetic humectants with different safety profiles. PetCheck separates them so you don't get false positives."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Propylene Glycol",
+        "url": "https://www.petpoisonhelpline.com/poison/propylene-glycol/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "ethylene-glycol",
@@ -332,7 +474,7 @@
     "inciOrChemicalName": "Ethylene Glycol",
     "casNumbers": ["107-21-1"],
     "aliases": ["1,2-ethanediol", "antifreeze", "monoethylene glycol"],
-    "excludeIfMatches": ["polyethylene glycol", "peg-", "propylene glycol"],
+    "excludeIfMatches": ["polyethylene glycol", "peg-", "propylene glycol", "polyethyleneglycol"],
     "category": "Pest Control / Chemical",
     "catRisk": "toxic",
     "dogRisk": "toxic",
@@ -346,7 +488,14 @@
         "q": "Is PEG (Polyethylene Glycol) the same as Ethylene Glycol?",
         "a": "No. Polyethylene glycol (PEG-40, PEG-100, etc.) is a large polymer used in cosmetics and laxatives and is not ethylene glycol antifreeze."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Ethylene Glycol Toxicosis",
+        "url": "https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "zinc-oxide",
@@ -367,7 +516,18 @@
         "q": "Can I put human mineral sunscreen on my dog's pink nose?",
         "a": "No. Dogs immediately lick their noses, and ingesting zinc oxide or salicylate sunscreens can cause GI upset or zinc toxicity. Use an FDA-compliant pet sunscreen instead."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Human Over-the-Counter Drugs",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/poisoning-from-human-over-the-counter-drugs"
+      },
+      {
+        "title": "Pet Poison Helpline: Zinc",
+        "url": "https://www.petpoisonhelpline.com/poison/zinc/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "true-lily-lilium",
@@ -389,7 +549,18 @@
         "q": "Is Water Lily (Nymphaea) extract the same as toxic true Lily (Lilium)?",
         "a": "No. Water lilies belong to the Nymphaea genus and are not true Lilium species. PetCheck excludes Water Lily to avoid false alarms."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Lilies",
+        "url": "https://www.petpoisonhelpline.com/poison/lilies/"
+      },
+      {
+        "title": "ASPCA: Lily",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lily"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "ylang-ylang-oil",
@@ -410,7 +581,14 @@
         "q": "Are ylang ylang candles safe if burned in another room?",
         "a": "Avoid burning essential-oil-heavy candles in small apartments with cats; VOCs and oil droplets travel through HVAC vents and settle on soft surfaces."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "camphor",
@@ -431,7 +609,14 @@
         "q": "Is Carmex lip balm safe if my cat or dog licks my lips?",
         "a": "No. Classic Carmex contains camphor, menthol, and salicylic acid—all unsafe for pets to ingest."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Camphor",
+        "url": "https://www.petpoisonhelpline.com/poison/camphor/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "5-fluorouracil",
@@ -452,14 +637,21 @@
         "q": "How dangerous is Efudex (fluorouracil) cream around dogs?",
         "a": "Extremely dangerous. Even small amounts licked from skin or a chewed tube frequently prove fatal without rapid intensive care."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: 5-Fluorouracil",
+        "url": "https://www.petpoisonhelpline.com/poison/5-fluorouracil/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "topical-nsaids-diclofenac",
     "commonName": "Topical NSAIDs (Diclofenac / Flurbiprofen)",
     "inciOrChemicalName": "Diclofenac Sodium",
     "casNumbers": ["15307-79-6", "5104-49-4"],
-    "aliases": ["voltaren", "diclofenac", "flurbiprofen", "ketoprofen", "ibuprofen topical", "naproxen"],
+    "aliases": ["voltaren", "diclofenac", "flurbiprofen", "ketoprofen"],
     "category": "Human Medication / Skincare",
     "catRisk": "toxic",
     "dogRisk": "toxic",
@@ -473,7 +665,14 @@
         "q": "Is Voltaren gel toxic to cats if they lick my hands?",
         "a": "Yes. Diclofenac is an NSAID that can cause kidney injury and GI ulceration in cats and dogs even in small doses."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: NSAIDs",
+        "url": "https://www.petpoisonhelpline.com/poison/nsaids/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "grapes-raisins-vitis-vinifera",
@@ -481,7 +680,7 @@
     "inciOrChemicalName": "Vitis Vinifera Fruit Extract",
     "casNumbers": ["84929-27-1"],
     "aliases": ["raisins", "currants", "sultanas", "grape juice", "tartaric acid", "cream of tartar", "vitis vinifera", "grape extract"],
-    "excludeIfMatches": ["grapefruit"],
+    "excludeIfMatches": ["grapefruit", "grape seed", "black currant", "blackcurrant", "red currant"],
     "category": "Food / Sweetener",
     "catRisk": "caution",
     "dogRisk": "toxic",
@@ -495,7 +694,19 @@
         "q": "Is Cream of Tartar toxic to dogs?",
         "a": "Yes. Cream of tartar (potassium bitartrate) is concentrated tartaric acid—the same compound linked to grape and raisin kidney toxicity in dogs."
       }
-    ]
+    ],
+    "wordAliases": ["grape", "grapes", "raisin", "currant", "tamarind"],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Grape, Raisin, and Tamarind Toxicosis in Dogs",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/grape-raisin-and-tamarind-vitis-spp-tamarindus-spp-toxicosis-in-dogs"
+      },
+      {
+        "title": "Pet Poison Helpline: Grapes",
+        "url": "https://www.petpoisonhelpline.com/poison/grapes/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "allium-onion-garlic",
@@ -516,7 +727,19 @@
         "q": "Why should I check baby food labels before giving it to a sick cat?",
         "a": "Many meat baby foods include onion powder or garlic powder for flavor, which can trigger Heinz body anemia in cats. Only plain meat + water/broth formulas are safe."
       }
-    ]
+    ],
+    "wordAliases": ["onion", "onions", "garlic", "chive", "leek", "shallot"],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Garlic and Onion Toxicosis",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-allium-spp-toxicosis-in-animals"
+      },
+      {
+        "title": "Pet Poison Helpline: Garlic",
+        "url": "https://www.petpoisonhelpline.com/poison/garlic/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "theobromine-cocoa-caffeine",
@@ -537,7 +760,23 @@
         "q": "Is Carob safe for dogs?",
         "a": "Yes! Carob is naturally free of both theobromine and caffeine, making it a safe chocolate alternative in dog bakeries."
       }
-    ]
+    ],
+    "wordAliases": ["chocolate", "coffee", "espresso", "cocoa", "cacao"],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Chocolate Toxicosis",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals"
+      },
+      {
+        "title": "Pet Poison Helpline: Chocolate",
+        "url": "https://www.petpoisonhelpline.com/poison/chocolate/"
+      },
+      {
+        "title": "Pet Poison Helpline: Caffeine",
+        "url": "https://www.petpoisonhelpline.com/poison/caffeine/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "synthetic-fragrance-parfum",
@@ -700,25 +939,31 @@
   },
   {
     "slug": "aloe-vera-decolorized",
-    "commonName": "Aloe Vera Inner Gel (Aloin-Free)",
+    "commonName": "Aloe Vera",
     "inciOrChemicalName": "Aloe Barbadensis Leaf Juice",
     "casNumbers": ["85507-69-3"],
-    "aliases": ["aloe barbadensis leaf extract", "aloe vera gel", "decolorized aloe"],
-    "excludeIfMatches": ["aloe latex", "aloin", "whole leaf aloe"],
-    "category": "Pet-Safe Base",
-    "catRisk": "safe",
-    "dogRisk": "safe",
+    "aliases": ["aloe barbadensis leaf extract", "aloe vera gel", "decolorized aloe", "aloe barbadensis", "aloe vera", "aloe latex", "aloin", "aloe extract"],
+    "category": "Botanical / Plant",
+    "catRisk": "caution",
+    "dogRisk": "caution",
     "exposureRoutes": ["Pet shampoos & paw balms", "Human moisturizers"],
     "flags": ["aloin_free_only"],
-    "summary": "Purified, decolorized inner-leaf aloe gel in reputable pet and cosmetic products is generally safe—unlike raw aloe houseplants, whose yellow latex (aloin) causes vomiting and diarrhea.",
-    "whyItMatters": "Pet owners often confuse raw aloe plants (toxic due to anthraquinone glycosides/aloin in the outer rind) with purified cosmetic Aloe Barbadensis Leaf Juice, which removes aloin.",
+    "summary": "Depends on the part used: the clear gel is considered edible, but the aloe plant is listed as toxic to cats and dogs. Labels rarely say which part was used.",
+    "whyItMatters": "ASPCA lists aloe as toxic to dogs and cats because of its saponins and anthraquinones, with vomiting, lethargy and diarrhea as signs, while noting that the gel is considered edible. Because an ingredient list usually does not show whether these compounds were removed, we rate it caution.",
     "saferAlternatives": [],
     "faq": [
       {
         "q": "Why is aloe listed in pet shampoos if aloe plants are toxic to cats?",
         "a": "The toxic saponins and aloin live in the yellow latex beneath the raw plant's skin. Purified inner-leaf gel used in reputable pet shampoos removes that latex."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "ASPCA: Aloe",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/aloe"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "vitamin-e-tocopherol",
@@ -783,5 +1028,274 @@
     "whyItMatters": "If your cat likes to rub against your face, choosing minimalist moisturizers built on hyaluronic acid, ceramides, squalane, or shea butter avoids toxic actives and essential oils.",
     "saferAlternatives": [],
     "faq": []
+  },
+  {
+    "slug": "acetaminophen-paracetamol",
+    "commonName": "Acetaminophen (Paracetamol / Tylenol)",
+    "inciOrChemicalName": "Acetaminophen",
+    "casNumbers": ["103-90-2"],
+    "aliases": ["paracetamol", "tylenol", "apap", "n-acetyl-p-aminophenol"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Dropped or chewed tablets", "Cold, flu and allergy combination products", "Being given a human dose"],
+    "flags": ["veterinary_emergency"],
+    "summary": "Especially dangerous for cats, and has a narrow safety margin in dogs. Never give it unless your vet tells you to.",
+    "whyItMatters": "Cats have limited ability to process acetaminophen, so toxic by-products build up and damage red blood cells. Reported signs in pets include stomach upset, blood abnormalities and liver failure.",
+    "saferAlternatives": ["Ask your vet before giving any human medicine to a pet", "Store tablets, bottles and supplements in a closed cabinet"],
+    "faq": [
+      {
+        "q": "Can I give my cat Tylenol?",
+        "a": "No. Cats are especially susceptible to acetaminophen poisoning. If your cat may have swallowed any, call your vet or an animal poison line immediately."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Acetaminophen",
+        "url": "https://www.petpoisonhelpline.com/poison/acetaminophen/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Human Analgesics",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-analgesics/toxicoses-from-human-analgesics-in-animals"
+      },
+      {
+        "title": "Merck Veterinary Manual: Human Over-the-Counter Drugs",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/poisoning-from-human-over-the-counter-drugs"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
+  },
+  {
+    "slug": "ibuprofen-naproxen",
+    "commonName": "Ibuprofen & Naproxen (Advil / Aleve)",
+    "inciOrChemicalName": "Ibuprofen",
+    "casNumbers": ["15687-27-1", "22204-53-1"],
+    "aliases": ["advil", "motrin", "nurofen", "naproxen", "naproxen sodium", "aleve"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Dropped or chewed tablets and liquid capsules", "Being given a human dose", "Topical ibuprofen gels"],
+    "flags": ["veterinary_emergency"],
+    "summary": "Human pain relievers that can cause stomach ulcers, kidney failure and nervous system signs in cats and dogs.",
+    "whyItMatters": "These are human NSAIDs with a narrow safety margin in pets. Pet Poison Helpline warns that a single 220 mg naproxen tablet can cause very serious signs even in a large dog.",
+    "saferAlternatives": ["Ask your vet before giving any human medicine to a pet", "Store tablets, bottles and supplements in a closed cabinet"],
+    "faq": [
+      {
+        "q": "Can dogs have ibuprofen or naproxen?",
+        "a": "Do not give either unless your vet directs it. If your pet has swallowed some, call your vet or an animal poison line immediately."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Ibuprofen",
+        "url": "https://www.petpoisonhelpline.com/poison/ibuprofen/"
+      },
+      {
+        "title": "Pet Poison Helpline: Naproxen",
+        "url": "https://www.petpoisonhelpline.com/poison/naproxen/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Human Over-the-Counter Drugs",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/poisoning-from-human-over-the-counter-drugs"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
+  },
+  {
+    "slug": "aspirin-acetylsalicylic-acid",
+    "commonName": "Aspirin (Acetylsalicylic Acid)",
+    "inciOrChemicalName": "Acetylsalicylic Acid",
+    "casNumbers": ["50-78-2"],
+    "aliases": ["acetylsalicylate", "bismuth subsalicylate", "pepto-bismol"],
+    "wordAliases": ["aspirin"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Dropped or chewed tablets", "Bismuth subsalicylate stomach remedies", "Being given a human dose"],
+    "flags": ["veterinary_emergency"],
+    "summary": "Can cause severe poisoning in dogs and cats when swallowed without veterinary direction.",
+    "whyItMatters": "Vets do sometimes prescribe aspirin at controlled doses, but accidental or owner-chosen doses of aspirin and similar salicylates can cause severe poisoning in both species.",
+    "saferAlternatives": ["Ask your vet before giving any human medicine to a pet", "Store tablets, bottles and supplements in a closed cabinet"],
+    "faq": [
+      {
+        "q": "Does Pepto-Bismol contain a salicylate?",
+        "a": "Yes. Bismuth subsalicylate is an aspirin-like compound, so check with your vet before using it for a pet."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Aspirin",
+        "url": "https://www.petpoisonhelpline.com/poison/aspirin/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Human Over-the-Counter Drugs",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/poisoning-from-human-over-the-counter-drugs"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
+  },
+  {
+    "slug": "macadamia-nuts",
+    "commonName": "Macadamia Nuts",
+    "inciOrChemicalName": "Macadamia Ternifolia / Integrifolia Nut",
+    "casNumbers": [],
+    "aliases": ["macadamia", "macadamia nut butter"],
+    "category": "Food / Sweetener",
+    "catRisk": "caution",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Mixed nuts and nut butter", "Cookies, brownies and trail mix"],
+    "flags": ["veterinary_emergency"],
+    "summary": "Causes weakness, vomiting, tremors and overheating in dogs, usually within 12 hours.",
+    "whyItMatters": "The toxic mechanism is not known. Dogs are the only species in which clinical signs have been reported, so the cat rating here is a precaution, not a documented toxicity.",
+    "saferAlternatives": ["Keep mixed nuts and nut-based baking out of reach", "Use plain, xylitol-free treats made for pets"],
+    "faq": [
+      {
+        "q": "My dog ate macadamia nuts. What should I do?",
+        "a": "Call your vet or an animal poison line with your dog's weight and the amount eaten. Mention any chocolate, raisins or xylitol in the same snack."
+      }
+    ],
+    "excludeIfMatches": ["macadamia ternifolia seed oil", "macadamia integrifolia seed oil", "macadamia seed oil", "macadamia nut oil", "macadamia oil"],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Macadamia Nut Toxicosis in Dogs",
+        "url": "https://www.merckvetmanual.com/toxicology/food-hazards/macadamia-nut-toxicosis-in-dogs"
+      },
+      {
+        "title": "Pet Poison Helpline: Macadamia Nuts",
+        "url": "https://www.petpoisonhelpline.com/poison/macadamia-nuts/"
+      },
+      {
+        "title": "ASPCA: People Foods to Avoid Feeding Your Pets",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
+  },
+  {
+    "slug": "baclofen",
+    "commonName": "Baclofen",
+    "inciOrChemicalName": "Baclofen",
+    "casNumbers": ["1134-47-0"],
+    "aliases": ["lioresal"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Dropped or chewed tablets", "Compounded pain creams"],
+    "flags": ["veterinary_emergency"],
+    "summary": "A human muscle relaxant that can poison dogs and cats rapidly, even at small doses.",
+    "whyItMatters": "Reported signs include stomach upset, neurological dysfunction, respiratory depression and death.",
+    "saferAlternatives": ["Ask your vet before giving any human medicine to a pet", "Store tablets, bottles and supplements in a closed cabinet"],
+    "faq": [
+      {
+        "q": "How quickly does baclofen act in pets?",
+        "a": "Poisoning occurs rapidly after swallowing it. Do not wait for signs; call your vet or an animal poison line immediately."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Baclofen",
+        "url": "https://www.petpoisonhelpline.com/poison/baclofen/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
+  },
+  {
+    "slug": "alpha-lipoic-acid",
+    "commonName": "Alpha-Lipoic Acid (ALA)",
+    "inciOrChemicalName": "Thioctic Acid",
+    "casNumbers": ["1077-28-7"],
+    "aliases": ["alpha lipoic acid", "alpha-lipoic acid", "r-lipoic acid", "lipoic acid"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Dietary supplement capsules", "Antioxidant blends"],
+    "flags": ["veterinary_emergency"],
+    "summary": "A human supplement that can cause dangerously low blood sugar, tremors and seizures. Cats are more sensitive than dogs.",
+    "whyItMatters": "Signs can appear within 30 minutes to several hours. Low blood sugar is the main concern, and liver or kidney damage can follow a large dose.",
+    "saferAlternatives": ["Ask your vet before giving any human medicine to a pet", "Store tablets, bottles and supplements in a closed cabinet"],
+    "faq": [
+      {
+        "q": "Is alpha-lipoic acid the same as alpha-linolenic acid?",
+        "a": "No. Both are shortened to ALA, but alpha-linolenic acid is an omega-3 fat. Check the full name on the label."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Alpha Lipoic Acid",
+        "url": "https://www.petpoisonhelpline.com/pet-facts/warning-alpha-lipoic-acid-ala/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Human Dietary and Herbal Supplements",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-human-vitamins-minerals-and-dietary-supplements/toxicoses-in-animals-from-human-dietary-and-herbal-supplements"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
+  },
+  {
+    "slug": "calcipotriene-calcipotriol",
+    "commonName": "Calcipotriene (Calcipotriol)",
+    "inciOrChemicalName": "Calcipotriene",
+    "casNumbers": ["112965-21-6"],
+    "aliases": ["calcipotriol", "dovonex", "sorilux"],
+    "category": "Human Medication / Skincare",
+    "catRisk": "toxic",
+    "dogRisk": "toxic",
+    "exposureRoutes": ["Licking treated skin", "Chewing a tube of psoriasis cream"],
+    "flags": ["veterinary_emergency"],
+    "summary": "A psoriasis medicine related to vitamin D. Even a lick can cause severe electrolyte changes, kidney failure and death.",
+    "whyItMatters": "Small ingestions can lead to severe, long-lasting electrolyte disturbance and kidney failure in companion animals.",
+    "saferAlternatives": ["Ask your doctor about options if a pet licks your skin", "Cover treated skin and keep tubes in a closed cabinet"],
+    "faq": [
+      {
+        "q": "Is one lick of calcipotriene cream dangerous?",
+        "a": "It can be. Pet Poison Helpline warns that even a lick or taste can cause severe harm, so call immediately."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Calcipotriene",
+        "url": "https://www.petpoisonhelpline.com/poison/calcipotriene/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
+  },
+  {
+    "slug": "alcohol-ethanol",
+    "commonName": "Alcohol (Ethanol / Isopropyl)",
+    "inciOrChemicalName": "Ethyl Alcohol",
+    "casNumbers": ["64-17-5", "67-63-0"],
+    "aliases": ["alcohol denat", "denatured alcohol", "sd alcohol", "isopropyl alcohol", "rubbing alcohol", "grain alcohol"],
+    "wordAliases": ["ethanol", "isopropanol"],
+    "exactAliases": ["alcohol"],
+    "excludeIfMatches": ["phenethyl alcohol", "alcohol-free", "alcohol free"],
+    "category": "Food / Sweetener",
+    "catRisk": "caution",
+    "dogRisk": "caution",
+    "exposureRoutes": ["Licking hand sanitizer or spills", "Drinks, liqueur chocolates and raw yeast dough", "Chewing a bottle"],
+    "flags": ["veterinary_emergency"],
+    "summary": "Swallowing alcohol can cause vomiting, loss of coordination, breathing trouble and coma. Treat any amount swallowed as urgent.",
+    "whyItMatters": "The caution rating reflects alcohol as an evaporating solvent in a finished product. Swallowed alcohol is different: it is absorbed quickly and pets need prompt veterinary attention.",
+    "saferAlternatives": ["Let alcohol-based products dry fully before pets have contact", "Store hand sanitizer and spirits out of reach"],
+    "faq": [
+      {
+        "q": "Are cetyl and cetearyl alcohol the same thing?",
+        "a": "No. Those are waxy fatty alcohols used to thicken creams, not ethanol, and this entry does not cover them."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Alcohol",
+        "url": "https://www.petpoisonhelpline.com/poison/alcohol/"
+      },
+      {
+        "title": "ASPCA: People Foods to Avoid Feeding Your Pets",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets"
+      },
+      {
+        "title": "Merck Veterinary Manual: Household Hazards",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/household-hazards"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   }
 ]

@@ -8,11 +8,35 @@ const ASCII_SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const CAS_RE = /^\d{2,7}-\d{2}-\d$/;
 const RISK_LEVELS = new Set(["toxic", "caution", "safe"]);
 const SAFETY_STATUSES = new Set(["safe", "caution", "avoid", "varies"]);
-const PRICE_TIERS = new Set(["Budget", "Mid-Range", "Premium / Vet-Grade"]);
+const PRICE_TIERS = new Set(["Budget", "Mid-Range", "Premium"]);
 
 function loadJson(relPath) {
   const full = path.join(root, relPath);
   return JSON.parse(fs.readFileSync(full, "utf-8"));
+}
+
+// Hazards still waiting for a matched source; their pages say "Not Verified".
+// Remove a slug once sources are added. Do not add new entries here.
+const UNSOURCED_HAZARDS = new Set([
+  "synthetic-fragrance-parfum",
+  "glycol-ethers-butoxyethanol",
+  "ammonia",
+  "retinol-retinoids",
+  "hydrogen-peroxide-concentrated",
+]);
+const SOURCE_HOSTS = new Set([
+  "www.aspca.org",
+  "www.fda.gov",
+  "www.merckvetmanual.com",
+  "www.petpoisonhelpline.com",
+]);
+
+function checkSources(label, sources) {
+  for (const { title, url } of sources ?? []) {
+    if (!title?.trim() || !URL.canParse(url) || !SOURCE_HOSTS.has(new URL(url).hostname)) {
+      errors.push(`${label}: source must have a title and an approved https URL (${url})`);
+    }
+  }
 }
 
 const ingredients = loadJson("src/data/ingredients.json");
@@ -38,6 +62,17 @@ for (const [idx, item] of ingredients.entries()) {
   }
   if (!item.summary?.trim() || !item.whyItMatters?.trim()) {
     errors.push(`${label}: missing summary or whyItMatters`);
+  }
+}
+
+for (const item of ingredients) {
+  const isHazard = item.catRisk !== "safe" || item.dogRisk !== "safe";
+  checkSources(item.slug, item.sources);
+  if (item.sources?.length && !/^\d{4}-\d{2}-\d{2}$/.test(item.sourcesCheckedAt || "")) {
+    errors.push(`${item.slug}: sourcesCheckedAt must be YYYY-MM-DD`);
+  }
+  if (isHazard && !item.sources?.length && !UNSOURCED_HAZARDS.has(item.slug)) {
+    errors.push(`${item.slug}: hazard entry needs at least one source`);
   }
 }
 
@@ -77,6 +112,8 @@ for (const [idx, g] of guides.entries()) {
   if (!Array.isArray(g.sections) || g.sections.length === 0) {
     errors.push(`${label}: must contain at least 1 section`);
   }
+  checkSources(label, g.sources);
+  if (!g.sources?.length) errors.push(`${label}: guide needs at least one source`);
 }
 
 if (errors.length > 0) {

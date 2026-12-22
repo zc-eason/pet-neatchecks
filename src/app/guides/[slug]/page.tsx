@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { SourcesBlock } from "@/components/SourcesBlock";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Sparkles } from "lucide-react";
@@ -18,10 +20,12 @@ export async function generateMetadata({
   const guide = getGuideBySlug(slug);
   if (!guide) return {};
 
-  return {
+  return pageMetadata({
     title: guide.title,
     description: guide.description,
-  };
+    path: `/guides/${guide.slug}/`,
+    type: "article",
+  });
 }
 
 export default async function GuideDetailPage({
@@ -95,6 +99,8 @@ export default async function GuideDetailPage({
           ))}
         </div>
 
+        <SourcesBlock sources={guide.sources} checkedAt={guide.updatedAt} />
+
         <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-sage-200 bg-sage-50/70 p-5">
           <div>
             <p className="font-bold text-sm text-ink-900">Want to audit a bottle in your home?</p>
@@ -114,8 +120,8 @@ export default async function GuideDetailPage({
 
       <section className="mt-10">
         <SaferAlternativesBox
-          eyebrow="Editor Picks · Updated 2026"
-          heading="Recommended Pet-Safe Household Cleaning Systems"
+          eyebrow="Editor Picks"
+          heading="Fragrance-Free Household Cleaning Options"
           maxItems={4}
         />
       </section>

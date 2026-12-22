@@ -1,10 +1,20 @@
 import type { Metadata } from "next";
+import { SourcesBlock } from "@/components/SourcesBlock";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Sparkles } from "lucide-react";
+import type { PetIngredientRecord } from "@/types";
 import { INGREDIENTS, getIngredientBySlug } from "@/lib/data";
 import { RiskBadge } from "@/components/StatusBadges";
+import { EmergencyNotice } from "@/components/EmergencyNotice";
 import { SaferAlternativesBox } from "@/components/SaferAlternativesBox";
+
+// The picks are cleaners, so only show them where a cleaner is a real swap.
+const SHOW_CLEANERS_FOR = new Set<PetIngredientRecord["category"]>([
+  "Cleaner / Disinfectant",
+  "Essential Oil / Terpene",
+]);
 
 export function generateStaticParams() {
   return INGREDIENTS.map((item) => ({ slug: item.slug }));
@@ -19,10 +29,11 @@ export async function generateMetadata({
   const item = getIngredientBySlug(slug);
   if (!item) return {};
 
-  return {
+  return pageMetadata({
     title: `Is ${item.commonName} Safe for Cats & Dogs? (Toxicity & Hidden Names)`,
     description: `${item.summary} Cat risk: ${item.catRisk}. Dog risk: ${item.dogRisk}.`,
-  };
+    path: `/ingredients/${item.slug}/`,
+  });
 }
 
 export default async function IngredientDetailPage({
@@ -93,10 +104,16 @@ export default async function IngredientDetailPage({
           {item.summary}
         </p>
 
+        {(item.catRisk === "toxic" || item.dogRisk === "toxic") && (
+          <div className="mt-5">
+            <EmergencyNotice />
+          </div>
+        )}
+
         <div className="mt-6 space-y-4">
           <div className="rounded-2xl border border-[#e1ede6] bg-[#f7faf8] p-5">
             <h2 className="text-sm font-bold uppercase tracking-wider text-ink-900">
-              Why It Matters (Veterinary Toxicology)
+              Why It Matters
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-700">{item.whyItMatters}</p>
           </div>
@@ -144,6 +161,8 @@ export default async function IngredientDetailPage({
           )}
         </div>
 
+        <SourcesBlock sources={item.sources} checkedAt={item.sourcesCheckedAt} />
+
         {item.faq.length > 0 && (
           <div className="mt-8 border-t border-[#e8f2ec] pt-6">
             <h2 className="font-serif text-xl font-bold text-ink-900">Common Questions</h2>
@@ -177,12 +196,12 @@ export default async function IngredientDetailPage({
         </div>
       </article>
 
-      {(item.catRisk !== "safe" || item.dogRisk !== "safe") && (
+      {SHOW_CLEANERS_FOR.has(item.category) && (
         <section className="mt-10">
           <SaferAlternativesBox
             eyebrow={`Avoiding ${item.commonName}?`}
-            heading="Vet-Trusted Fragrance-Free Household Picks"
-            subtitle={`Replacing products containing ${item.commonName}? Start with these fragrance-free, non-quat systems trusted in cat and dog households.`}
+            heading="Fragrance-Free Household Picks"
+            subtitle={`Replacing products containing ${item.commonName}? Compare these options sold without added fragrance.`}
             maxItems={3}
           />
         </section>

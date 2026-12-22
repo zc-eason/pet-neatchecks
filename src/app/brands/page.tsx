@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { BRANDS } from "@/lib/data";
 import { BrandDirectoryClient } from "@/components/BrandDirectoryClient";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Household Cleaner, Candle & Skincare Pet Safety Directory (2026)",
   description: `Search ${BRANDS.length} popular household cleaners, candles, essential oil brands, and human skincare lines to see if they are safe around cats and dogs.`,
-};
+  path: "/brands/",
+});
 
 export default function BrandsPage() {
   return (

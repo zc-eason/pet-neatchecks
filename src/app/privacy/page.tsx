@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Privacy Policy",
   description:
     "PetCheck privacy policy: 100% local browser scanning with zero storage of pasted ingredient lists.",
-};
+  path: "/privacy/",
+});
 
 export default function PrivacyPage() {
   return (

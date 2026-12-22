@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { BookOpen } from "lucide-react";
 import { GUIDES } from "@/lib/data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Cat & Dog Home Safety Guides (Essential Oils, Minoxidil, Xylitol & Cleaners)",
   description:
-    "Practical, evidence-backed guides to protecting cats and dogs from hidden toxins in cleaners, candles, skincare, and everyday foods.",
-};
+    "Practical, sourced guides to protecting cats and dogs from hidden toxins in cleaners, candles, skincare, and everyday foods.",
+  path: "/guides/",
+});
 
 export default function GuidesPage() {
   return (
@@ -21,7 +23,7 @@ export default function GuidesPage() {
         </h1>
         <p className="mt-3 text-sm sm:text-base text-ink-700 leading-relaxed">
           Learn the chemistry behind feline essential oil sensitivity, fatal bathroom topicals like
-          Minoxidil, hidden Xylitol aliases, and vet-approved cleaner switches.
+          Minoxidil, hidden Xylitol aliases, and fragrance-free cleaner switches.
         </p>
       </div>
 

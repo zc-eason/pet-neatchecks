@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
+import { AMAZON_ASSOCIATE_TAG } from "@/lib/affiliate";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Veterinary & Affiliate Disclaimer",
   description:
     "Important veterinary emergency notice, formulation disclaimer, and affiliate disclosure for PetCheck by NeatChecks.",
-};
+  path: "/disclaimer/",
+});
 
 export default function DisclaimerPage() {
   return (
@@ -39,9 +42,9 @@ export default function DisclaimerPage() {
             Affiliate &amp; Editorial Disclosure
           </h2>
           <p>
-            To keep PetCheck 100% free with no signup wall, some outbound product and retailer links
-            on this site are affiliate links. As an Amazon Associate and retail affiliate partner,
-            NeatChecks may earn a commission from qualifying purchases at no additional cost to you.
+            {AMAZON_ASSOCIATE_TAG
+              ? "PetCheck is free with no signup wall. Some outbound product links are affiliate links. As an Amazon Associate, NeatChecks earns from qualifying purchases at no additional cost to you."
+              : "PetCheck is free with no signup wall. We do not currently earn a commission on outbound product links."}
           </p>
           <p>
             <strong>Editorial Independence:</strong> Affiliate links never influence our toxicity

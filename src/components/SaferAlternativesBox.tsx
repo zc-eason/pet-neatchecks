@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, ExternalLink, ShieldCheck } from "lucide-react";
 import { getBrandBySlug, getRecommendedBrands } from "@/lib/data";
 import {
+  AMAZON_ASSOCIATE_TAG,
   FEATURED_PET_PICKS,
   getBrandAmazonUrl,
   getBrandShopLink,
@@ -17,9 +18,9 @@ interface SaferAlternativesBoxProps {
 }
 
 export function SaferAlternativesBox({
-  eyebrow = "Vet-Trusted Cleaner Switches",
-  heading = "Top Pet-Safe, Fragrance-Free Household Picks",
-  subtitle = "Ditch quats, phenols, and essential oil sprays—these everyday picks are built to be gentler around cats and dogs.",
+  eyebrow = "Cleaner Switches",
+  heading = "Fragrance-Free Household Picks",
+  subtitle = "Options sold without quats, phenols or added fragrance, based on published product information. Always scan the exact label.",
   excludeSlug,
   maxItems = 3,
   compact = false,
@@ -113,7 +114,7 @@ export function SaferAlternativesBox({
                   {brand.name}
                 </Link>
                 <p className="text-[11px] font-medium text-emerald-700">
-                  {brand.productType} · Cat &amp; Dog Friendly
+                  {brand.productType}
                 </p>
                 <p className="mt-2 text-xs leading-relaxed text-ink-700">
                   {pick.highlight}
@@ -155,8 +156,9 @@ export function SaferAlternativesBox({
       </div>
 
       <p className="mt-3 text-[11px] text-ink-500">
-        Disclosure: Some outbound links may earn us a small commission at no extra cost to
-        you—never influencing our toxicity rules.{" "}
+        {AMAZON_ASSOCIATE_TAG
+          ? "As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. This never influences our toxicity ratings."
+          : "We do not currently earn a commission on these links."}{" "}
         <Link
           href="/disclaimer/#affiliate-disclosure"
           className="underline hover:text-sage-700"

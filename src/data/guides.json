@@ -2,7 +2,7 @@
   {
     "slug": "cat-safe-vs-toxic-essential-oils-guide",
     "title": "Why Essential Oils Are Toxic to Cats (And Which Cleaners & Candles Are Actually Safe)",
-    "description": "Learn why cats lack the liver enzyme to process terpenes and phenols, the top toxic oils hidden in household sprays, and vet-approved fragrance-free switches.",
+    "description": "Learn why cats lack the liver enzyme to process terpenes and phenols, the top toxic oils hidden in household sprays, and lower-risk fragrance-free switches.",
     "publishedAt": "2026-12-22",
     "updatedAt": "2026-12-22",
     "readTimeMinutes": 6,
@@ -46,6 +46,20 @@
           "Choose unscented beeswax or soy candles—or flameless LED candles—for cozy ambiance."
         ]
       }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      },
+      {
+        "title": "ASPCA: The Essentials of Essential Oils Around Pets",
+        "url": "https://www.aspca.org/news/essentials-essential-oils-around-pets"
+      },
+      {
+        "title": "ASPCA: Lavender",
+        "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
+      }
     ]
   },
   {
@@ -83,6 +97,28 @@
           "If your cat sleeps next to your pillow or rubs against your cheeks, minimalist fragrance-free moisturizers built on Hyaluronic Acid, Ceramides, Glycerin, Squalane, Shea Butter, and Niacinamide carry far lower risk once absorbed—just still discourage active licking of any human cream."
         ]
       }
+    ],
+    "sources": [
+      {
+        "title": "ASPCA: Minoxidil and Pets",
+        "url": "https://www.aspca.org/news/minoxidil-and-pets-what-you-need-know"
+      },
+      {
+        "title": "Pet Poison Helpline: 5-Fluorouracil",
+        "url": "https://www.petpoisonhelpline.com/poison/5-fluorouracil/"
+      },
+      {
+        "title": "Pet Poison Helpline: NSAIDs",
+        "url": "https://www.petpoisonhelpline.com/poison/nsaids/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Human Over-the-Counter Drugs",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/poisoning-from-human-over-the-counter-drugs"
+      },
+      {
+        "title": "Pet Poison Helpline: Aspirin",
+        "url": "https://www.petpoisonhelpline.com/poison/aspirin/"
+      }
     ]
   },
   {
@@ -119,12 +155,26 @@
           "Beyond sugar-free chewing gum, xylitol routinely hides in specialty 'keto' or 'high-protein' peanut butters, human toothpastes, mouthwashes, melatonin gummies, vitamin chews, nasal sprays, and sugar-free baked goods. Always keep single-ingredient (peanuts-only) nut butter for dog enrichment toys."
         ]
       }
+    ],
+    "sources": [
+      {
+        "title": "FDA: Paws Off Xylitol; It's Dangerous for Dogs",
+        "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+      },
+      {
+        "title": "FDA: Xylitol is Toxic to Dogs (other label names)",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/paws-xylitol-toxic-dogs"
+      },
+      {
+        "title": "Pet Poison Helpline: Xylitol",
+        "url": "https://www.petpoisonhelpline.com/poison/xylitol/"
+      }
     ]
   },
   {
     "slug": "best-pet-safe-cleaners-candles-2026",
-    "title": "Best Vet-Approved Pet-Safe Cleaners, Disinfectants & Household Switches (2026)",
-    "description": "Ditch tongue-burning quats, phenols, and toxic essential oil sprays. Compare the safest cat- and dog-friendly cleaners used by vets and shelters.",
+    "title": "Pet-Safer Cleaners, Disinfectants & Household Switches (2026)",
+    "description": "Ditch tongue-burning quats, phenols, and toxic essential oil sprays. Compare cleaners made without them for homes with cats and dogs.",
     "publishedAt": "2026-12-22",
     "updatedAt": "2026-12-22",
     "readTimeMinutes": 6,
@@ -137,13 +187,13 @@
         ]
       },
       {
-        "heading": "Top 4 Veterinarian-Trusted Cleaning Systems",
+        "heading": "4 Cleaning Systems to Compare",
         "paragraphs": [
-          "Whether you need hospital-grade viral disinfection or simple unscented floor mopping, these four systems consistently pass ingredient audits:"
+          "Whether you need hospital-grade viral disinfection or simple unscented floor mopping, these four are made without quats, phenols or added fragrance. We chose them from published product information; no vet has reviewed or endorsed this list:"
         ],
         "bullets": [
           "Force of Nature (Best Everyday Disinfectant): Generates gentle, rinse-free Hypochlorous Acid (HOCl) with zero fragrances or quats.",
-          "Rescue Disinfectant (Best Vet-Grade Viral Killer): Accelerated Hydrogen Peroxide used in veterinary hospitals; kills tough pathogens like parvovirus and breaks down into water and oxygen.",
+          "Rescue Disinfectant (Best for Disinfecting): Accelerated Hydrogen Peroxide marketed to clinics and shelters; kills tough pathogens like parvovirus and breaks down into water and oxygen.",
           "Branch Basics Concentrate (Best Unscented Multi-Purpose & Floors): 100% fragrance-free plant surfactants with zero essential oils—ideal for floors where cats groom their paws.",
           "Seventh Generation Free & Clear (Best Budget Supermarket Pick): Easy-to-find unscented dish, laundry, and surface formulas (just skip their scented or thymol botanical versions)."
         ]
@@ -153,6 +203,20 @@
         "paragraphs": [
           "Keep pets out of the room while spraying or mopping until surfaces are completely dry, store concentrated refills in closed cabinets, and always paste any new cleaner's full ingredient deck into PetCheck before switching brands."
         ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Household Hazards",
+        "url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/household-hazards"
+      },
+      {
+        "title": "Merck Veterinary Manual: Phenols and Related Compounds",
+        "url": "https://www.merckvetmanual.com/pharmacology/antiseptics-and-disinfectants/phenols-and-related-compounds-as-antiseptics-and-disinfectants-in-animal-care"
       }
     ]
   }

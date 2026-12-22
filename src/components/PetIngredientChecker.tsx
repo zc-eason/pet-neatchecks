@@ -14,7 +14,10 @@ import {
   ShieldAlert,
   ShieldCheck,
   Sparkles,
+  HelpCircle,
 } from "lucide-react";
+import { EmergencyNotice } from "@/components/EmergencyNotice";
+import { getAbsentLabel, getVerdictHeadline } from "@/lib/verdict";
 import { INGREDIENTS, SAMPLE_PET_PRESETS } from "@/lib/data";
 import { parsePetIngredientList } from "@/lib/pet-parser";
 import { SaferAlternativesBox } from "@/components/SaferAlternativesBox";
@@ -36,6 +39,8 @@ function downloadShareCard(result: PetParseResult, productLabel: string) {
       ? "#C93848"
       : result.verdict === "caution"
       ? "#C57B20"
+      : result.verdict === "unknown"
+      ? "#475569"
       : "#1C6349";
   ctx.fillStyle = accent;
   ctx.fillRect(0, 0, canvas.width, 18);
@@ -59,12 +64,7 @@ function downloadShareCard(result: PetParseResult, productLabel: string) {
   ctx.font = "bold 28px Georgia, serif";
   ctx.fillText(`PetCheck · Ingredient Safety Report (${speciesTitle})`, 100, 126);
 
-  const verdictText =
-    result.verdict === "toxic"
-      ? "TOXIC ALERT: Pet-Hazardous Ingredients Detected"
-      : result.verdict === "caution"
-      ? "CAUTION: Irritants or Exposure-Dependent Risks Found"
-      : "CLEAN SCAN: No Flagged Pet Toxins Detected";
+  const verdictText = getVerdictHeadline(result);
 
   ctx.fillStyle = accent;
   ctx.font = "bold 35px Inter, sans-serif";
@@ -76,21 +76,23 @@ function downloadShareCard(result: PetParseResult, productLabel: string) {
     ctx.fillText(`Product: ${productLabel.trim().slice(0, 62)}`, 100, 240);
   }
 
+  const absent = getAbsentLabel(result);
+  const allRecognized = result.unrecognizedTokens.length === 0;
   const pills = [
     {
-      label: `Minoxidil: ${result.hasMinoxidil ? "FATAL RISK" : "Not Found"}`,
+      label: `Minoxidil: ${result.hasMinoxidil ? "FATAL RISK" : absent}`,
       bad: result.hasMinoxidil,
     },
     {
-      label: `Xylitol / Birch Sugar: ${result.hasXylitol ? "DETECTED" : "Not Found"}`,
+      label: `Xylitol / Birch Sugar: ${result.hasXylitol ? "DETECTED" : absent}`,
       bad: result.hasXylitol,
     },
     {
-      label: `Essential Oils / Terpenes: ${result.hasEssentialOilRisk ? "FLAGGED" : "None"}`,
+      label: `Essential Oils / Terpenes: ${result.hasEssentialOilRisk ? "FLAGGED" : absent}`,
       bad: result.hasEssentialOilRisk,
     },
     {
-      label: `Quats / Phenols / Pest: ${result.hasPermethrinOrCleanerRisk ? "FLAGGED" : "None"}`,
+      label: `Quats / Phenols / Pest: ${result.hasPermethrinOrCleanerRisk ? "FLAGGED" : absent}`,
       bad: result.hasPermethrinOrCleanerRisk,
     },
   ];
@@ -100,15 +102,15 @@ function downloadShareCard(result: PetParseResult, productLabel: string) {
     const row = Math.floor(i / 2);
     const x = 100 + col * 440;
     const y = 278 + row * 72;
-    ctx.fillStyle = pill.bad ? "#FFF1F2" : "#F0FBF5";
-    ctx.strokeStyle = pill.bad ? "#FECDD3" : "#A7F3D0";
+    ctx.fillStyle = pill.bad ? "#FFF1F2" : allRecognized ? "#F0FBF5" : "#F1F5F9";
+    ctx.strokeStyle = pill.bad ? "#FECDD3" : allRecognized ? "#A7F3D0" : "#CBD5E1";
     ctx.lineWidth = 2;
     ctx.beginPath();
     ctx.roundRect(x, y, 415, 54, 14);
     ctx.fill();
     ctx.stroke();
 
-    ctx.fillStyle = pill.bad ? "#9F1239" : "#065F46";
+    ctx.fillStyle = pill.bad ? "#9F1239" : allRecognized ? "#065F46" : "#334155";
     ctx.font = "bold 20px Inter, sans-serif";
     ctx.fillText(pill.label, x + 20, y + 34);
   });
@@ -117,12 +119,14 @@ function downloadShareCard(result: PetParseResult, productLabel: string) {
   ctx.font = "bold 22px Inter, sans-serif";
   ctx.fillText("Key Flagged Items:", 100, 466);
 
-  const flagged = [...result.toxicMatches, ...result.cautionMatches].slice(0, 5);
+  const flagged = [...result.toxicMatches, ...result.cautionMatches].slice(0, 3);
   if (flagged.length === 0) {
-    ctx.fillStyle = "#1C6349";
+    ctx.fillStyle = allRecognized ? "#1C6349" : "#334155";
     ctx.font = "20px Inter, sans-serif";
     ctx.fillText(
-      "• Zero high-risk pet toxins (Minoxidil, Xylitol, Permethrin, Quats, Toxic Oils) found.",
+      allRecognized
+        ? `• None. All ${result.totalTokens} items are on our low-concern list.`
+        : "• None matched, but unlisted items below have not been checked.",
       100,
       506
     );
@@ -140,10 +144,20 @@ function downloadShareCard(result: PetParseResult, productLabel: string) {
     });
   }
 
+  if (!allRecognized) {
+    ctx.fillStyle = "#334155";
+    ctx.font = "600 20px Inter, sans-serif";
+    ctx.fillText(
+      `${result.unrecognizedTokens.length} of ${result.totalTokens} items are not in our database. Unlisted does not mean safe.`,
+      100,
+      602
+    );
+  }
+
   ctx.fillStyle = "#63746C";
   ctx.font = "18px Inter, sans-serif";
   ctx.fillText(
-    "Scanned locally at pet.neatchecks.com · Educational reference only — call your vet in an emergency.",
+    "Scanned locally at pet.neatchecks.com · Emergency: ASPCA 888-426-4435",
     100,
     632
   );
@@ -165,17 +179,31 @@ export function PetIngredientChecker() {
     return parsePetIngredientList(input, INGREDIENTS, species);
   }, [input, hasScanned, species]);
 
+  // A sample's name must not end up on the share card of someone's own label.
+  const changeInput = (text: string) => {
+    setInput(text);
+    if (SAMPLE_PET_PRESETS.some((preset) => preset.label === productName)) {
+      setProductName("");
+    }
+  };
+
   const handlePasteClipboard = async () => {
     try {
       const text = await navigator.clipboard.readText();
       if (text) {
-        setInput(text);
+        changeInput(text);
         setHasScanned(true);
       }
     } catch {
       // Clipboard blocked
     }
   };
+
+  // Green only when nothing on the label is left unchecked.
+  const absentClass =
+    result && result.unrecognizedTokens.length === 0
+      ? "border-emerald-200 bg-white/80 text-emerald-800"
+      : "border-slate-200 bg-white/80 text-ink-700";
 
   return (
     <section id="scanner" className="scroll-mt-24">
@@ -288,7 +316,7 @@ export function PetIngredientChecker() {
             rows={5}
             value={input}
             onChange={(e) => {
-              setInput(e.target.value);
+              changeInput(e.target.value);
               setHasScanned(true);
             }}
             placeholder="Paste ingredients from Amazon, product labels, or SDS sheets (e.g. Water, Minoxidil, Birch Sugar, Melaleuca Alternifolia Oil, Alkyl Dimethyl Benzyl Ammonium Chloride)..."
@@ -321,8 +349,12 @@ export function PetIngredientChecker() {
                   ? "border-rose-200 bg-rose-50/80"
                   : result.verdict === "caution"
                   ? "border-amber-200 bg-amber-50/80"
+                  : result.verdict === "unknown"
+                  ? "border-slate-300 bg-slate-50"
                   : "border-emerald-200 bg-emerald-50/80"
               }`}
+              data-testid="verdict"
+              data-verdict={result.verdict}
             >
               <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
                 <div className="flex items-start gap-3">
@@ -330,6 +362,8 @@ export function PetIngredientChecker() {
                     <ShieldAlert className="h-6 w-6 shrink-0 text-rose-700 mt-0.5" />
                   ) : result.verdict === "caution" ? (
                     <AlertTriangle className="h-6 w-6 shrink-0 text-amber-700 mt-0.5" />
+                  ) : result.verdict === "unknown" ? (
+                    <HelpCircle className="h-6 w-6 shrink-0 text-slate-600 mt-0.5" />
                   ) : (
                     <ShieldCheck className="h-6 w-6 shrink-0 text-emerald-700 mt-0.5" />
                   )}
@@ -340,20 +374,12 @@ export function PetIngredientChecker() {
                           ? "text-rose-900"
                           : result.verdict === "caution"
                           ? "text-amber-900"
+                          : result.verdict === "unknown"
+                          ? "text-slate-900"
                           : "text-emerald-900"
                       }`}
                     >
-                      {result.verdict === "toxic"
-                        ? `Toxic Alert for ${
-                            species === "cat"
-                              ? "Cats"
-                              : species === "dog"
-                              ? "Dogs"
-                              : "Cats / Dogs"
-                          }: Avoid or Keep Strictly Away`
-                        : result.verdict === "caution"
-                        ? "Caution: Irritants or Exposure-Dependent Ingredients Found"
-                        : "Clean Scan: No Priority Pet Toxins Detected"}
+                      {getVerdictHeadline(result)}
                     </h2>
                     <p className="mt-1 text-sm text-ink-700">
                       Scanned <strong>{result.totalTokens}</strong> items:{" "}
@@ -366,7 +392,7 @@ export function PetIngredientChecker() {
                       </strong>
                       {" · "}
                       <strong className="text-emerald-700">
-                        {result.safeMatches.length} Pet-Safe
+                        {result.safeMatches.length} Low-Concern
                       </strong>
                       {result.unrecognizedTokens.length > 0 &&
                         ` · ${result.unrecognizedTokens.length} Unlisted`}
@@ -390,40 +416,42 @@ export function PetIngredientChecker() {
                   className={`rounded-xl border px-3 py-2 text-xs font-semibold ${
                     result.hasMinoxidil
                       ? "border-rose-300 bg-white text-rose-800"
-                      : "border-emerald-200 bg-white/80 text-emerald-800"
+                      : absentClass
                   }`}
                 >
-                  Minoxidil: {result.hasMinoxidil ? "FATAL RISK" : "Not Found"}
+                  Minoxidil: {result.hasMinoxidil ? "FATAL RISK" : getAbsentLabel(result)}
                 </div>
                 <div
                   className={`rounded-xl border px-3 py-2 text-xs font-semibold ${
                     result.hasXylitol
                       ? "border-rose-300 bg-white text-rose-800"
-                      : "border-emerald-200 bg-white/80 text-emerald-800"
+                      : absentClass
                   }`}
                 >
-                  Xylitol / Birch Sugar: {result.hasXylitol ? "DETECTED" : "Not Found"}
+                  Xylitol / Birch Sugar: {result.hasXylitol ? "DETECTED" : getAbsentLabel(result)}
                 </div>
                 <div
                   className={`rounded-xl border px-3 py-2 text-xs font-semibold ${
                     result.hasEssentialOilRisk
                       ? "border-rose-300 bg-white text-rose-800"
-                      : "border-slate-200 bg-white/80 text-ink-700"
+                      : absentClass
                   }`}
                 >
-                  Essential Oils: {result.hasEssentialOilRisk ? "FLAGGED" : "None Flagged"}
+                  Essential Oils: {result.hasEssentialOilRisk ? "FLAGGED" : getAbsentLabel(result)}
                 </div>
                 <div
                   className={`rounded-xl border px-3 py-2 text-xs font-semibold ${
                     result.hasPermethrinOrCleanerRisk
                       ? "border-rose-300 bg-white text-rose-800"
-                      : "border-slate-200 bg-white/80 text-ink-700"
+                      : absentClass
                   }`}
                 >
-                  Quats / Phenols: {result.hasPermethrinOrCleanerRisk ? "FLAGGED" : "None Flagged"}
+                  Quats / Phenols: {result.hasPermethrinOrCleanerRisk ? "FLAGGED" : getAbsentLabel(result)}
                 </div>
               </div>
             </div>
+
+            {result.verdict !== "clean" && <EmergencyNotice />}
 
             {/* Toxic Matches */}
             {result.toxicMatches.length > 0 && (
@@ -511,7 +539,7 @@ export function PetIngredientChecker() {
               <div className="rounded-2xl border border-emerald-200/80 bg-emerald-50/30 p-4">
                 <h3 className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-emerald-800">
                   <CheckCircle2 className="h-4 w-4" />
-                  Recognized Pet-Safe Ingredients ({result.safeMatches.length})
+                  Recognized Low-Concern Ingredients ({result.safeMatches.length})
                 </h3>
                 <div className="mt-2.5 flex flex-wrap gap-1.5">
                   {result.safeMatches.map(({ ingredient }) => (
@@ -531,27 +559,22 @@ export function PetIngredientChecker() {
             {result.unrecognizedTokens.length > 0 && (
               <div className="rounded-2xl border border-[#e1ede6] bg-[#f7faf8] p-4">
                 <p className="text-xs font-semibold text-ink-700">
-                  Not in Our Priority Toxin Dictionary ({result.unrecognizedTokens.length})
+                  Not in Our Database ({result.unrecognizedTokens.length})
                 </p>
                 <p className="mt-1 text-xs text-ink-500">
-                  These items did not match our flagged household toxin list, but unlisted does not
-                  guarantee safety for ingestion—always check with your vet if your pet ate a
-                  product:{" "}
+                  We have no safety information on these items. Unlisted does not mean safe, so ask your
+                  vet or a poison line if your pet ate any:{" "}
                   <span className="text-ink-700">{result.unrecognizedTokens.join(", ")}</span>
                 </p>
               </div>
             )}
 
             {/* Safer Alternatives Monetization Card */}
-            {result.verdict !== "clean" && (
+            {(result.hasEssentialOilRisk || result.hasPermethrinOrCleanerRisk) && (
               <SaferAlternativesBox
-                eyebrow="Switch to Pet-Safe Formulas"
-                heading="Vet-Trusted Fragrance-Free Cleaners & Household Picks"
-                subtitle={
-                  result.hasEssentialOilRisk || result.hasPermethrinOrCleanerRisk
-                    ? "Avoid essential oil sprays, quats, and phenols on floors where pets groom their paws. These fragrance-free systems are favorites in cat and dog homes."
-                    : "Explore vet-approved, zero-fragrance household essentials designed for safer pet homes."
-                }
+                eyebrow="Compare Alternatives"
+                heading="Fragrance-Free Cleaners & Household Picks"
+                subtitle="Avoid essential oil sprays, quats, and phenols on floors where pets groom their paws. These options are sold without added fragrance."
                 maxItems={3}
                 compact
               />

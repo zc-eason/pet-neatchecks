@@ -1,8 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BookOpen, CheckCircle2, ShieldAlert, Sparkles } from "lucide-react";
 import { PetIngredientChecker } from "@/components/PetIngredientChecker";
 import { PetStatusBadge, RiskBadge } from "@/components/StatusBadges";
-import { BRANDS, GUIDES, INGREDIENTS, SITE_URL } from "@/lib/data";
+import { pageMetadata } from "@/lib/seo";
+import { BRANDS, GUIDES, INGREDIENTS, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/data";
+
+export const metadata: Metadata = pageMetadata({
+  title: `${SITE_TAGLINE} | ${SITE_NAME}`,
+  absoluteTitle: true,
+  description:
+    "Free instant cat & dog ingredient checker. Paste any skincare, household cleaner, candle, essential oil, or snack label to spot Minoxidil, Xylitol (Birch Sugar), Permethrin, Quats, Phenols, and toxic oils locally in your browser.",
+  path: "/",
+});
 
 const HOME_FAQS = [
   {
@@ -86,8 +96,8 @@ export default function HomePage() {
         <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-ink-700 sm:text-lg">
           Paste any product label below to instantly detect <strong>Minoxidil</strong>, hidden{" "}
           <strong>Xylitol (Birch Sugar)</strong>, <strong>Permethrin</strong>,{" "}
-          <strong>Quats &amp; Phenols</strong>, and <strong>cat-toxic essential oils</strong>—without
-          false alarms on safe ingredients like Green Tea Extract or Water Lily.
+          <strong>Quats &amp; Phenols</strong>, and <strong>cat-toxic essential oils</strong>, without
+          mistaking Green Tea Extract for Tea Tree Oil. Items we do not know are shown as unknown, never as safe.
         </p>
 
         <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-medium text-ink-500">
@@ -97,11 +107,11 @@ export default function HomePage() {
           </span>
           <span className="inline-flex items-center gap-1.5">
             <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-            {INGREDIENTS.length} Pet Toxicology Entries
+            {INGREDIENTS.length} Ingredient Entries
           </span>
           <span className="inline-flex items-center gap-1.5">
             <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-            {BRANDS.length} Household &amp; Skincare Brands Audited
+            {BRANDS.length} Household &amp; Skincare Brand Notes
           </span>
         </div>
       </section>

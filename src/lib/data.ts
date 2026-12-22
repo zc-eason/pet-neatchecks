@@ -61,9 +61,9 @@ export const SAMPLE_PET_PRESETS = [
   },
   {
     id: "pet-safe-hocl",
-    label: "Vet-Safe Unscented Cleaner (Hypochlorous Acid)",
+    label: "Unscented Cleaner (Hypochlorous Acid)",
     species: "both" as const,
     ingredients:
-      "Aqua, Hypochlorous Acid, Coco-Glucoside, Glycerin, Aloe Barbadensis Leaf Juice, Tocopherol",
+      "Aqua, Hypochlorous Acid, Coco-Glucoside, Glycerin, Tocopherol",
   },
 ];

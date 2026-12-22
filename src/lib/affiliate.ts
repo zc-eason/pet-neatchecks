@@ -5,7 +5,9 @@ export const AMAZON_ASSOCIATE_TAG = (
 ).trim();
 
 const BRAND_AFFILIATE_URLS: Record<string, string> = {
-  // Populate direct affiliate URLs (Chewy / Impact / ShareASale) as approved
+  // One place for approved direct links (Chewy, Impact, Awin...), keyed by
+  // brand slug. A URL here replaces the Amazon search link across the site:
+  // "force-of-nature": "https://...",
 };
 
 const AMAZON_SEARCH_QUERIES: Record<string, string> = {
@@ -37,7 +39,7 @@ export const FEATURED_PET_PICKS: FeaturedPetPick[] = [
   },
   {
     brandSlug: "rescue-disinfectant",
-    badge: "Vet-Clinic Gold Standard",
+    badge: "Disinfectant Pick",
     highlight:
       "Accelerated Hydrogen Peroxide kills tough viruses and breaks down to water & oxygen.",
     preferAmazon: true,
@@ -53,7 +55,7 @@ export const FEATURED_PET_PICKS: FeaturedPetPick[] = [
     brandSlug: "branch-basics",
     badge: "Zero-Fragrance Floors",
     highlight:
-      "Ultra-clean plant concentrate safe for floors where cats walk and groom paws.",
+      "Plant-based concentrate sold without added fragrance or essential oils.",
     preferAmazon: false,
   },
 ];

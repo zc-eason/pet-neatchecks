@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { SourcesBlock } from "@/components/SourcesBlock";
+import { pageMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AlertCircle, ArrowLeft, ExternalLink, Sparkles } from "lucide-react";
@@ -20,10 +22,11 @@ export async function generateMetadata({
   const brand = getBrandBySlug(slug);
   if (!brand) return {};
 
-  return {
+  return pageMetadata({
     title: `Is ${brand.name} Safe for Cats & Dogs? (2026 Ingredient Check)`,
-    description: `${brand.summary} Check ${brand.name}'s cat safety, dog safety, watch-out SKUs, and vet-approved pet-safe alternatives.`,
-  };
+    description: `${brand.summary} Check ${brand.name}'s cat safety, dog safety, watch-out SKUs, and fragrance-free alternatives.`,
+    path: `/brands/${brand.slug}/`,
+  });
 }
 
 export default async function BrandDetailPage({
@@ -128,6 +131,8 @@ export default async function BrandDetailPage({
           </div>
         </div>
 
+        <SourcesBlock unverifiedNote="These brand notes are our own reading of published product information. We have not matched them to a veterinary source or confirmed the current formula, so scan the ingredient list on your bottle." />
+
         {/* Scanner CTA */}
         <div className="mt-7 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-sage-200 bg-sage-50/70 p-5">
           <div>
@@ -193,7 +198,7 @@ export default async function BrandDetailPage({
           heading={
             brand.isRecommendedAlternative
               ? `More Pet-Safe Brands Like ${brand.name}`
-              : `Vet-Trusted Pet-Safe Alternatives to ${brand.name}`
+              : `Fragrance-Free Alternatives to ${brand.name}`
           }
           excludeSlug={brand.slug}
           maxItems={3}
