@@ -10,17 +10,17 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Licking pillowcase/hair/skin", "Direct dermal transfer", "Accidental drops"],
     "flags": ["feline_fatal_trace", "veterinary_emergency"],
-    "summary": "Extremely toxic to cats and dogs—even microscopic drops licked from a pillowcase or scalp can cause fatal heart failure and pulmonary edema in cats.",
-    "whyItMatters": "Cats lack the metabolic pathway to clear minoxidil. Veterinary toxicology reports document severe hypotension, fluid accumulation in the lungs, and high fatality rates even from minimal secondhand transfer off hair, hands, or bedding.",
+    "summary": "Can be fatal to pets, especially cats. Even very small exposures can cause life-threatening problems in cats.",
+    "whyItMatters": "Minoxidil widens blood vessels. When a pet swallows it, it is absorbed quickly and can cause low blood pressure, abnormal heart rhythm and fluid in the lungs. Cats are more sensitive than dogs. Signs can appear quickly or take up to 12 hours.",
     "saferAlternatives": ["Ask your doctor about hair-loss options that leave no residue on skin or bedding", "Minoxidil tablets are also dangerous if a pet swallows them, so keep them locked away", "Until then: treat away from pets, wash hands, and keep pets off treated hair and pillows"],
     "faq": [
       {
-        "q": "Can a tiny drop of topical minoxidil really kill a cat?",
-        "a": "Yes. Veterinary poison control data shows that even licking a treated scalp, pillowcase, or a single drop on the bathroom counter can trigger severe pulmonary edema and heart failure in cats."
+        "q": "Can a small amount of topical minoxidil harm a cat?",
+        "a": "Yes. The ASPCA says even very small exposures can cause life-threatening complications in cats. Cats have been poisoned after lying on pillows with minoxidil residue and then grooming themselves."
       },
       {
-        "q": "How long after applying minoxidil is it safe around cats?",
-        "a": "Even dried residue on hair and pillowcases remains hazardous if groomed by a cat. Many vets recommend avoiding topical minoxidil completely in cat households or wearing a bonnet, washing hands thoroughly, and barring cats from the bedroom."
+        "q": "Is minoxidil safe around cats once it dries?",
+        "a": "Drying lowers the risk but does not remove it, because residue on pillows, bedding and clothing can still reach your cat. The ASPCA advises letting it dry completely before you touch pets, and keeping pets off treated skin and bedding. You can also ask your doctor about other options."
       }
     ],
     "sources": [
@@ -43,17 +43,17 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Ingestion (peanut butter, gum, toothpaste, baked goods, nasal sprays)"],
     "flags": ["canine_fatal_trace", "hidden_alias_risk", "veterinary_emergency"],
-    "summary": "Rapidly life-threatening to dogs—frequently hidden under the label 'Birch Sugar' or 'Wood Sugar' in peanut butter, sugar-free gum, human toothpaste, and protein snacks.",
-    "whyItMatters": "In dogs, xylitol triggers a massive, sudden insulin surge within 10 to 60 minutes, causing severe hypoglycemia (seizures, collapse) and potentially acute hepatic necrosis (liver failure). Cats do not show the same insulin spike, though ingestion should still be avoided.",
-    "saferAlternatives": ["Single-ingredient peanuts-only peanut butter", "Dog-specific enzymatic toothpaste", "Erythritol or plain unsweetened treats (still keep human sweets away)"],
+    "summary": "Life-threatening to dogs. Labels may also call it birch sugar, wood sugar or birch bark extract.",
+    "whyItMatters": "In dogs, xylitol can trigger a strong release of insulin. Blood sugar can then crash within 10 to 60 minutes, causing weakness, staggering, collapse and seizures. It can also cause liver failure. Some dogs show no serious signs for 12 to 24 hours.",
+    "saferAlternatives": ["Peanut butter with peanuts as the only ingredient", "Toothpaste made for dogs", "Plain treats with no sweetener"],
     "faq": [
       {
-        "q": "Is Birch Sugar the same thing as Xylitol?",
-        "a": "Yes. 'Birch sugar' and 'wood sugar' are marketing aliases for xylitol and are equally deadly to dogs."
+        "q": "Is birch sugar the same thing as xylitol?",
+        "a": "Yes. The FDA lists birch sugar, wood sugar and birch bark extract as other names for xylitol."
       },
       {
-        "q": "Is Xylitol toxic to cats too?",
-        "a": "Current veterinary studies indicate cats do not suffer the acute insulin-mediated hypoglycemia seen in dogs, but xylitol products often contain other unsafe additives and should still be kept away from cats."
+        "q": "Is xylitol toxic to cats too?",
+        "a": "The FDA says xylitol does not seem to be as dangerous for cats. Ferrets, however, can develop low blood sugar and seizures. It is still best to keep these products away from all pets."
       }
     ],
     "sources": [
@@ -84,12 +84,12 @@
     "exposureRoutes": ["Applying dog flea treatments to cats", "Direct contact with recently treated dogs", "Insecticide sprays & treated clothing"],
     "flags": ["feline_fatal_trace", "species_mismatch_trap", "veterinary_emergency"],
     "summary": "Highly toxic to cats. Poisoning often happens when a flea product made for dogs is put on a cat.",
-    "whyItMatters": "While dogs tolerate controlled veterinary doses of permethrin in flea/tick preventatives, cats cannot glucuronidate pyrethroids. Exposure causes violent muscle tremors, hyperthermia, seizures, and death without immediate emergency vet care.",
-    "saferAlternatives": ["Vet-prescribed cat-specific preventatives (selamectin, fluralaner, sarolaner)", "Keep cats physically separated from permethrin-treated dogs until fully dry—or use cat-safe dog products"],
+    "whyItMatters": "Cats do not tolerate concentrated permethrin or similar insecticides. Reported signs include shaking, twitching, trouble walking and seizures. A cat with these signs needs a vet right away.",
+    "saferAlternatives": ["Ask your vet for a flea product made for cats", "Keep cats and dogs fully apart until any flea product has dried"],
     "faq": [
       {
-        "q": "Can my cat get poisoned just by cuddling a dog treated with permethrin?",
-        "a": "Yes. Secondary contact transfer from sleeping next to or grooming a dog treated with permethrin spot-on drops (such as K9 Advantix II) can cause life-threatening feline toxicity."
+        "q": "Can my cat be poisoned by a dog treated with permethrin?",
+        "a": "Yes. Pet Poison Helpline has seen cats exposed by grooming or sleeping next to a treated dog. Keep them completely separated until the product has dried."
       }
     ],
     "sources": [
@@ -112,9 +112,9 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Topical acne/scalp products", "Diffusers & aerosols", "Grooming contaminated fur", "DIY pet shampoos"],
     "flags": ["terpene_rich", "feline_liver_hazard"],
-    "summary": "Toxic to both cats and dogs—concentrated tea tree oil in acne treatments, dandruff shampoos, cleaners, and diffusers causes neurological depression, ataxia, and liver injury.",
-    "whyItMatters": "As little as 7–8 drops of concentrated tea tree oil on skin or fur can poison a cat or small dog. Terpenes absorb rapidly through both skin and inhalation, triggering weakness, tremors, hypothermia, and elevated liver enzymes.",
-    "saferAlternatives": ["Fragrance-free colloidal oatmeal pet shampoos", "Veterinary chlorhexidine wipes", "Salicylic-free & oil-free cleansers when pets lick your face"],
+    "summary": "Concentrated tea tree oil is toxic to cats and dogs, even in small amounts on the skin.",
+    "whyItMatters": "The ASPCA says seven or eight drops of concentrated oil may cause problems. Signs include drooling, stumbling, weakness, tremors and low body temperature, and liver failure has been reported in cats. Pet shampoos with less than 1–2% are generally considered non-toxic when used as directed.",
+    "saferAlternatives": ["Fragrance-free pet shampoo", "Ask your vet about itchy or irritated skin"],
     "faq": [
       {
         "q": "Is Green Tea Extract (Camellia Sinensis) the same as Tea Tree Oil?",
@@ -541,16 +541,24 @@
     "dogRisk": "safe",
     "exposureRoutes": ["Cut flowers & pollen", "Vase water", "Botanical skincare/extracts"],
     "flags": ["feline_fatal_trace", "veterinary_emergency"],
-    "summary": "Deadly to cats—every part of true lilies (Lilium & Hemerocallis species), including pollen and vase water, can trigger fatal acute kidney failure in cats.",
-    "whyItMatters": "Even brushing past a lily petal and grooming a few grains of pollen off fur can kill a cat within 24–72 hours. Dogs are not affected by true lily nephrotoxicity, making this a classic cat-specific killer.",
-    "saferAlternatives": ["Pet-safe flowers: orchids, roses (de-thorned), sunflowers, gerbera daisies", "Check botanical cosmetic extracts for Lilium vs safe Water Lily (Nymphaea)"],
+    "summary": "Every part of true lilies and daylilies, including the pollen and vase water, can cause kidney failure in cats.",
+    "whyItMatters": "Even tiny amounts can be fatal to a cat. Treatment works best when it starts early: waiting more than 18 hours generally leads to irreversible kidney failure. Dogs may get a minor stomach upset but do not develop kidney failure.",
+    "saferAlternatives": ["Keep lilies out of any home with cats", "Check bouquets before you bring them inside"],
     "faq": [
       {
-        "q": "Is Water Lily (Nymphaea) extract the same as toxic true Lily (Lilium)?",
-        "a": "No. Water lilies belong to the Nymphaea genus and are not true Lilium species. PetCheck excludes Water Lily to avoid false alarms."
+        "q": "Is water lily (Nymphaea) the same as a true lily (Lilium)?",
+        "a": "No. Water lilies are a different genus, so PetCheck does not flag them as true lilies."
+      },
+      {
+        "q": "What should I do if my cat touched a lily?",
+        "a": "Call your vet or an animal poison line right away, even if your cat looks fine."
       }
     ],
     "sources": [
+      {
+        "title": "Pet Poison Helpline: No Lilies for Kitties",
+        "url": "https://www.petpoisonhelpline.com/pet-tips/no-lilies-for-kitties/"
+      },
       {
         "title": "Pet Poison Helpline: Lilies",
         "url": "https://www.petpoisonhelpline.com/poison/lilies/"
@@ -629,16 +637,20 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Licking prescription skin cancer cream", "Chewing discarded tubes or bandages"],
     "flags": ["veterinary_emergency", "feline_fatal_trace", "canine_fatal_trace"],
-    "summary": "Deadly prescription topical cream—even tiny licks of 5-FU (Efudex/Carac) off treated human skin cause severe seizures, bone marrow suppression, and high mortality in dogs and cats.",
-    "whyItMatters": "The FDA has issued explicit warnings for pet owners using topical fluorouracil. Pets can die within hours of licking a treated arm or chewing a cotton swab.",
-    "saferAlternatives": ["Follow strict barrier precautions: cover treated skin, wash hands immediately, dispose of applicators in locked trash, and keep pets off shared pillows"],
+    "summary": "A prescription skin cream that can kill pets. For some pets, even a lick is highly toxic.",
+    "whyItMatters": "Signs include vomiting, tremors and seizures, and can start within 30 minutes. The FDA has received reports of 20 dogs exposed to it, and all 20 died. It has no reports in cats, but the outlook for cats that swallow it is grave.",
+    "saferAlternatives": ["Ask your doctor whether the treated area can be covered", "Wash your hands after applying it", "Lock away the tube and used applicators", "Keep pets away from treated skin"],
     "faq": [
       {
         "q": "How dangerous is Efudex (fluorouracil) cream around dogs?",
-        "a": "Extremely dangerous. Even small amounts licked from skin or a chewed tube frequently prove fatal without rapid intensive care."
+        "a": "Very. All 20 dogs in the reports the FDA received died. If your pet may have been exposed, call a vet immediately, even if there are no signs yet."
       }
     ],
     "sources": [
+      {
+        "title": "FDA: Don't Expose Pets to Topical Fluorouracil",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/dont-expose-pets-prescription-topical-fluorouracil-medicine-people"
+      },
       {
         "title": "Pet Poison Helpline: 5-Fluorouracil",
         "url": "https://www.petpoisonhelpline.com/poison/5-fluorouracil/"
@@ -686,13 +698,17 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Ingestion (trail mix, baked goods, tartaric acid/cream of tartar, wine)"],
     "flags": ["canine_kidney_hazard", "veterinary_emergency"],
-    "summary": "Toxic to dogs (tartaric acid linked to acute kidney failure)—avoid feeding grapes, raisins, currants, or homemade treats containing cream of tartar.",
-    "whyItMatters": "Recent veterinary toxicology identified tartaric acid in grapes and tamarinds as the likely trigger for sudden, unpredictable canine kidney failure. Refined grapeseed oil in human cosmetics is much lower risk than whole fruit/raisins, though avoid letting dogs ingest grape products.",
+    "summary": "Grapes, raisins and Zante currants can cause kidney failure in dogs.",
+    "whyItMatters": "Not every dog is affected, and the risk is hard to predict. Vomiting or diarrhea usually starts within 6 to 12 hours, and kidney failure can follow within 24 to 72 hours. Tartaric acid is one proposed cause. True currants (Ribes) have not been linked to kidney injury.",
     "saferAlternatives": ["Blueberries, plain apple slices (no seeds), plain pumpkin puree"],
     "faq": [
       {
-        "q": "Is Cream of Tartar toxic to dogs?",
-        "a": "Yes. Cream of tartar (potassium bitartrate) is concentrated tartaric acid—the same compound linked to grape and raisin kidney toxicity in dogs."
+        "q": "Is cream of tartar toxic to dogs?",
+        "a": "Treat it as unsafe. It is a salt of tartaric acid, which is one proposed cause of grape and raisin poisoning. Call your vet if your dog eats any."
+      },
+      {
+        "q": "How many grapes are dangerous for a dog?",
+        "a": "The Merck Veterinary Manual says more than one grape or raisin per 10 pounds of body weight may pose a risk. Call your vet about any amount."
       }
     ],
     "wordAliases": ["grape", "grapes", "raisin", "currant", "tamarind"],
@@ -719,13 +735,13 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Human broths, baby food, seasoning mixes, savory snacks"],
     "flags": ["heinz_body_anemia", "feline_high_sensitivity"],
-    "summary": "Toxic to cats and dogs—onion and garlic powder hidden in broths, gravies, and meat baby foods damage red blood cells and cause hemolytic anemia.",
-    "whyItMatters": "Concentrated onion/garlic powders are far more potent by weight than fresh pieces. Cats are especially sensitive—even small amounts of onion powder in meat baby food can cause oxidative red blood cell damage.",
+    "summary": "Onion, garlic, chives and leeks can damage red blood cells in cats and dogs and cause anemia.",
+    "whyItMatters": "Cats are the most susceptible, followed by dogs. Poisoning is most often linked to concentrated forms such as flakes, powders and dry onion soup mix. Signs such as weakness and pale gums may take several days to appear.",
     "saferAlternatives": ["Plain unsalted pet-specific bone broth (zero onion/garlic)", "Plain boiled chicken or turkey"],
     "faq": [
       {
-        "q": "Why should I check baby food labels before giving it to a sick cat?",
-        "a": "Many meat baby foods include onion powder or garlic powder for flavor, which can trigger Heinz body anemia in cats. Only plain meat + water/broth formulas are safe."
+        "q": "Why should I check food labels for onion or garlic powder?",
+        "a": "Powders and flakes are concentrated. Cats have been poisoned by less than a teaspoon of cooked onion, so avoid sharing food that lists either one."
       }
     ],
     "wordAliases": ["onion", "onions", "garlic", "chive", "leek", "shallot"],

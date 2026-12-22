@@ -1,49 +1,50 @@
 [
   {
     "slug": "cat-safe-vs-toxic-essential-oils-guide",
-    "title": "Why Essential Oils Are Toxic to Cats (And Which Cleaners & Candles Are Actually Safe)",
-    "description": "Learn why cats lack the liver enzyme to process terpenes and phenols, the top toxic oils hidden in household sprays, and lower-risk fragrance-free switches.",
+    "title": "Essential Oils and Cats: Which Ones Are Toxic, and Safer Choices",
+    "description": "Cats have trouble clearing essential oils from their bodies. See which oils are known to poison cats, the label names to look for, and lower-risk ways to freshen your home.",
     "publishedAt": "2026-12-22",
     "updatedAt": "2026-12-22",
     "readTimeMinutes": 6,
     "tag": "Cat Safety",
     "sections": [
       {
-        "heading": "Why Cats Are Uniquely Vulnerable to Essential Oils",
+        "heading": "Why Essential Oils Are Risky for Cats",
         "paragraphs": [
-          "Unlike humans—and even differently from dogs—cats have a genetic deficiency in a key liver enzyme called UDP-glucuronosyltransferase (UGT1A6/UGT1A9). This enzyme is responsible for breaking down phenols, terpenes, and salicylates found in essential oils and many botanical cleaners.",
-          "When you run an ultrasonic diffuser or mop with citrus, pine, lavender, or peppermint oil, microscopic oil droplets settle onto floors, furniture, and your cat's coat. Your cat then inhales the aerosol AND ingests the oils directly during daily grooming."
+          "Essential oils are absorbed quickly through the mouth and skin, then broken down in the liver. Cats lack an important liver enzyme, so they have difficulty clearing these oils. They are also very sensitive to phenols, which some oils contain.",
+          "Diffusers that spray fine droplets can leave oil on your cat’s fur. The oil can soak through the skin or be swallowed during grooming. Reed and plug-in diffusers mainly irritate the airways, unless the oil spills on your cat."
         ]
       },
       {
-        "heading": "Top Essential Oils & Hidden INCI Names to Avoid Around Cats",
+        "heading": "Label Names to Look For",
         "paragraphs": [
-          "Household sprays and skincare products rarely write 'toxic essential oil' on the front label. Watch for these exact botanical and chemical names on ingredient lists:"
+          "Labels often use the plant’s Latin name or the main chemical in the oil. Look for these:"
         ],
         "bullets": [
-          "Tea Tree Oil (Melaleuca Alternifolia Leaf Oil) — toxic to both cats and dogs; do not confuse with safe Green Tea Extract (Camellia Sinensis).",
-          "Citrus Oils (d-Limonene, Citrus Limon / Aurantium Dulcis Peel Oil) — heavily used in degreasers and 'natural' floor cleaners.",
-          "Pine & Cedar Oils (Pinus Sylvestris, Alpha-Pinene) — classic floor cleaner hazard.",
-          "Eucalyptus (1,8-Cineole), Peppermint (Mentha Piperita / Menthol), and Wintergreen (Methyl Salicylate).",
-          "Phenol-rich spice oils: Clove (Eugenol), Cinnamon, Thyme (Thymol), and Oregano — frequently bundled inside 'Thieves' or 'On Guard' blends.",
-          "Lavender (Lavandula Angustifolia / Linalool) and Ylang Ylang (Cananga Odorata)."
+          "Tea tree: Melaleuca Alternifolia Leaf Oil. Green tea extract (Camellia Sinensis) is a different plant.",
+          "Citrus: Limonene, Citrus Limon Peel Oil, Citrus Aurantium Dulcis Peel Oil.",
+          "Pine: Pinus Sylvestris, Alpha-Pinene.",
+          "Eucalyptus (Cineole), peppermint (Mentha Piperita) and wintergreen (Methyl Salicylate).",
+          "Clove (Eugenol), cinnamon, sweet birch and pennyroyal.",
+          "Ylang ylang (Cananga Odorata).",
+          "Lavender (Linalool): the ASPCA lists the plant as toxic to cats and dogs."
         ]
       },
       {
-        "heading": "The '100% Pure Therapeutic Grade' Myth",
+        "heading": "“100% Pure” Does Not Mean Safer",
         "paragraphs": [
-          "Higher purity does NOT make an essential oil safer for cats—in fact, purer oils contain higher concentrations of active terpenes and phenols. Even 'pet-friendly' marketing claims on plug-ins or pest sprays are loosely regulated, which is why scanning the actual ingredient list is essential."
+          "The higher the concentration, the greater the risk to a cat. A 100% pure oil is more dangerous than a diluted one, and concentrated oils should never be put on a cat."
         ]
       },
       {
-        "heading": "Safer Everyday Alternatives That Keep Your Home Fresh",
+        "heading": "Lower-Risk Ways to Freshen Your Home",
         "paragraphs": [
-          "You don't need to live with litter or pet odors to protect your cat. Veterinarians recommend removing odor molecules rather than masking them with scented oils:"
+          "Removing the source of a smell is safer than covering it with scented oil. If you do use a diffuser, the ASPCA says a short time in a room your pet cannot enter is unlikely to be an issue. Avoid diffusers if your pet has breathing problems."
         ],
         "bullets": [
-          "Use a True HEPA + Activated Carbon air purifier near litter boxes.",
-          "Clean floors and counters with hypochlorous acid (Force of Nature), Accelerated Hydrogen Peroxide (Rescue), or fragrance-free Branch Basics.",
-          "Choose unscented beeswax or soy candles—or flameless LED candles—for cozy ambiance."
+          "Scoop litter often, and use a HEPA and carbon air purifier near the litter box.",
+          "Choose fragrance-free cleaners, and keep pets away until surfaces are dry.",
+          "Pick unscented or flameless candles."
         ]
       }
     ],
@@ -64,37 +65,46 @@
   },
   {
     "slug": "minoxidil-cat-safety-skincare-guide",
-    "title": "Minoxidil & Human Skincare Safety Around Cats: What Can Actually Poison Your Pet",
-    "description": "Why topical Rogaine/minoxidil is a fatal emergency for cats even from pillowcase transfer—plus which everyday human skincare actives (BHA, retinol, zinc oxide) require caution.",
+    "title": "Minoxidil and Cats: Which Skin and Hair Products Can Poison Pets",
+    "description": "Even a very small minoxidil exposure can be life-threatening for a cat. See how to use it more safely, and which other skin products to keep away from pets.",
     "publishedAt": "2026-12-22",
     "updatedAt": "2026-12-22",
     "readTimeMinutes": 5,
     "tag": "Skincare & Meds",
     "sections": [
       {
-        "heading": "Minoxidil (Rogaine, Hims/Hers): The #1 Hidden Bathroom Killer for Cats",
+        "heading": "Why Minoxidil (Rogaine) Is Dangerous for Cats",
         "paragraphs": [
-          "Most pet owners know not to feed chocolate or onions, yet very few realize that over-the-counter topical hair-growth treatments containing Minoxidil are extraordinarily deadly to cats.",
-          "Veterinary toxicology studies show that even microscopic exposure—a cat licking your pillowcase, grooming your hair, or stepping in a stray drop on the bathroom sink—can trigger severe drops in blood pressure, fluid buildup in the lungs (pulmonary edema), and fatal heart failure."
-        ]
-      },
-      {
-        "heading": "Other Human Topicals That Cause Veterinary Emergencies",
-        "paragraphs": [
-          "Generic human skincare checkers like INCIDecoder or Yuka only evaluate human skin irritation—they will NEVER flag pet-lethal medications. Always audit your bathroom cabinet for:"
+          "Minoxidil is a common hair-loss treatment, and it can be fatal to pets. Cats are more sensitive than dogs, and even very small exposures can cause life-threatening problems.",
+          "It can cause low blood pressure, an abnormal heart rhythm and fluid in the lungs. Signs can appear quickly or take up to 12 hours. Cats have been poisoned after lying on pillows with residue and then grooming.",
+          "If you use it, the ASPCA advises these steps:"
         ],
         "bullets": [
-          "5-Fluorouracil (Efudex, Carac): Prescription skin cancer cream that is rapidly fatal to dogs and cats even in trace licks.",
-          "Topical NSAIDs (Voltaren / Diclofenac, Flurbiprofen): Arthritis pain gels linked to fatal acute kidney failure in cats who lick treated joints.",
-          "Muscle Rubs (Bengay, Icy Hot, Vicks): Methyl salicylate (concentrated aspirin), camphor, and menthol.",
-          "Zinc Oxide (Mineral Sunscreens & Diaper Rash Creams): Toxic if licked by dogs or cats, causing GI irritation and anemia.",
-          "Salicylic Acid (Leave-on 2% BHA toners & wart creams): Aspirin derivative that cats metabolize poorly."
+          "Lock the product away from pets.",
+          "Apply it in a closed room, and clean up spills right away.",
+          "Wash your hands well as soon as you finish.",
+          "Let it dry completely before you touch your pets.",
+          "Keep pets off treated skin, pillows, bedding and clothing.",
+          "Throw applicators and tissues into a bin pets cannot open."
         ]
       },
       {
-        "heading": "What Basic Skincare Ingredients ARE Low-Risk Around Cuddly Pets?",
+        "heading": "Other Skin Products to Keep Away From Pets",
         "paragraphs": [
-          "If your cat sleeps next to your pillow or rubs against your cheeks, minimalist fragrance-free moisturizers built on Hyaluronic Acid, Ceramides, Glycerin, Squalane, Shea Butter, and Niacinamide carry far lower risk once absorbed—just still discourage active licking of any human cream."
+          "Most skincare checkers look only at risks to people. Check your cabinet for these:"
+        ],
+        "bullets": [
+          "Fluorouracil (Efudex, Carac): a skin cancer cream. The FDA has reports of 20 exposed dogs, and all 20 died.",
+          "Pain gels with diclofenac (Voltaren) or flurbiprofen: in toxic amounts, these drugs can cause stomach ulcers and kidney failure in dogs and cats.",
+          "Muscle rubs with methyl salicylate, camphor or menthol.",
+          "Zinc oxide creams, such as diaper rash cream: swallowing them can cause zinc poisoning.",
+          "Salicylic acid: it is closely related to aspirin, and cats are much more sensitive to aspirin poisoning than dogs."
+        ]
+      },
+      {
+        "heading": "Lower-Risk Skincare Around Pets",
+        "paragraphs": [
+          "Simple fragrance-free moisturizers made with ingredients such as glycerin, squalane or hyaluronic acid are lower risk. Let any product soak in before you cuddle, and do not let pets lick it."
         ]
       }
     ],
@@ -102,6 +112,10 @@
       {
         "title": "ASPCA: Minoxidil and Pets",
         "url": "https://www.aspca.org/news/minoxidil-and-pets-what-you-need-know"
+      },
+      {
+        "title": "FDA: Don't Expose Pets to Topical Fluorouracil",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/dont-expose-pets-prescription-topical-fluorouracil-medicine-people"
       },
       {
         "title": "Pet Poison Helpline: 5-Fluorouracil",
@@ -123,8 +137,8 @@
   },
   {
     "slug": "xylitol-birch-sugar-hidden-names-dogs",
-    "title": "Xylitol & 'Birch Sugar' Hidden Names: How to Protect Dogs from Everyday Labels",
-    "description": "Xylitol is increasingly disguised as Birch Sugar, Wood Sugar, or E967 in peanut butter, gum, toothpaste, and keto snacks. Learn every alias and what to do.",
+    "title": "Xylitol Is Also Called Birch Sugar: Label Names Dog Owners Should Know",
+    "description": "Labels may call xylitol birch sugar, wood sugar or E967. Learn the names, the products that may contain it, and what to do if your dog eats some.",
     "publishedAt": "2026-12-22",
     "updatedAt": "2026-12-22",
     "readTimeMinutes": 5,
@@ -133,26 +147,26 @@
       {
         "heading": "Why Xylitol Acts So Fast in Dogs",
         "paragraphs": [
-          "When a dog eats xylitol, their pancreas mistakes it for real glucose and releases a massive surge of insulin within 10 to 60 minutes. Blood sugar plummets rapidly (hypoglycemia), causing staggering, weakness, collapse, and seizures. Higher doses can destroy liver cells within 24–72 hours."
+          "When a dog eats xylitol, it is absorbed quickly and can trigger a strong release of insulin. Blood sugar can crash within 10 to 60 minutes. Signs include vomiting, weakness, staggering, collapse and seizures. Xylitol can also cause liver failure.",
+          "If your dog may have eaten any, go to a vet or emergency animal hospital right away, even if your dog looks fine. Serious signs can take 12 to 24 hours to appear."
         ]
       },
       {
-        "heading": "All the Hidden Label Aliases for Xylitol",
+        "heading": "Other Names for Xylitol",
         "paragraphs": [
-          "Because dog owners learned to scan for the word 'xylitol,' some food and supplement brands now use alternative marketing names. Paste any label into PetCheck or scan manually for:"
+          "Paste a label into PetCheck, or look for these names yourself:"
         ],
         "bullets": [
-          "Birch Sugar or Birch Bark Extract",
-          "Wood Sugar or Sucre de Bouleau",
-          "E967 (European food additive code)",
-          "Pentane-1,2,3,4,5-pentol or 1,2,3,4,5-Pentahydroxypentane",
-          "Unspecified 'Sugar Alcohols' in keto peanut butters, protein bars, and sugar-free syrups"
+          "Birch sugar, wood sugar or birch bark extract (listed by the FDA)",
+          "E967, its food additive code in Europe",
+          "Sucre de bouleau, French for birch sugar",
+          "“Sugar alcohols” with no name given: ask the maker which one is used"
         ]
       },
       {
-        "heading": "Unexpected Products That Frequently Contain Xylitol",
+        "heading": "Products That May Contain Xylitol",
         "paragraphs": [
-          "Beyond sugar-free chewing gum, xylitol routinely hides in specialty 'keto' or 'high-protein' peanut butters, human toothpastes, mouthwashes, melatonin gummies, vitamin chews, nasal sprays, and sugar-free baked goods. Always keep single-ingredient (peanuts-only) nut butter for dog enrichment toys."
+          "The FDA lists sugar-free gum, breath mints, candy, baked goods, cough syrup, chewable vitamins, mouthwash, toothpaste, nasal sprays, supplements and some peanut and nut butters. For dog treats, use peanut butter with peanuts as the only ingredient."
         ]
       }
     ],
