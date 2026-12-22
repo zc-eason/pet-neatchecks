@@ -20,7 +20,7 @@ interface SaferAlternativesBoxProps {
 export function SaferAlternativesBox({
   eyebrow = "Cleaner Switches",
   heading = "Fragrance-Free Household Picks",
-  subtitle = "Options sold without quats, phenols or added fragrance, based on published product information. Always scan the exact label.",
+  subtitle = "Chosen from published product information. Always scan the exact label.",
   excludeSlug,
   maxItems = 3,
   compact = false,

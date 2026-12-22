@@ -22,8 +22,8 @@ export default function GuidesPage() {
           Practical Guides for Safer Cat &amp; Dog Homes
         </h1>
         <p className="mt-3 text-sm sm:text-base text-ink-700 leading-relaxed">
-          Learn the chemistry behind feline essential oil sensitivity, fatal bathroom topicals like
-          Minoxidil, hidden Xylitol aliases, and fragrance-free cleaner switches.
+          Which essential oils can poison cats, how to use minoxidil more safely around pets, other
+          names for xylitol, and simpler cleaners to compare.
         </p>
       </div>
 

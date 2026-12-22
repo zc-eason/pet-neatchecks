@@ -6,13 +6,24 @@
     "priceTier": "Mid-Range",
     "catStatus": "safe",
     "dogStatus": "safe",
-    "summary": "EPA-registered hypochlorous acid (HOCl) cleaner generated from salt, water, and vinegar—zero quats, phenols, or essential oils.",
-    "safetyNotes": "Force of Nature produces gentle hypochlorous acid with no synthetic fragrance or harsh residues, which makes it a simpler option than scented or quat-based cleaners in homes with cats and dogs.",
-    "watchOutProducts": ["Store unopened concentrated activator capsules out of curious pet reach"],
-    "saferLinesChecked": ["Force of Nature Multi-Purpose Disinfectant", "Starter Kit Activator Capsules"],
+    "summary": "A home system that makes a hypochlorous acid cleaner from water, salt and vinegar. No added quats, phenols or fragrance.",
+    "safetyNotes": "The company calls it a gentler, non-toxic choice for families. We found no independent test on pets. VCA Animal Hospitals says hypochlorous acid products made for pets are generally safe if licked.",
+    "watchOutProducts": ["Keep activator capsules out of reach", "Let surfaces dry before pets return"],
+    "saferLinesChecked": ["Multi-purpose cleaner made with the activator capsules"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.forceofnatureclean.com/",
-    "isRecommendedAlternative": true
+    "isRecommendedAlternative": true,
+    "sources": [
+      {
+        "title": "Force of Nature: Is It Safe?",
+        "url": "https://www.forceofnatureclean.com/is-force-of-nature-safe"
+      },
+      {
+        "title": "VCA Animal Hospitals: Hypochlorous Acid Topical",
+        "url": "https://vcahospitals.com/know-your-pet/hypochlorous-acid-hocl-topical"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "rescue-disinfectant",
@@ -21,13 +32,24 @@
     "priceTier": "Premium",
     "catStatus": "safe",
     "dogStatus": "safe",
-    "summary": "Veterinary hospital gold-standard disinfectant powered by Accelerated Hydrogen Peroxide—kills parvovirus and ringworm without phenols or quats.",
-    "safetyNotes": "Used in veterinary clinics and animal shelters nationwide. Breaks down into water and oxygen after contact time, avoiding the tongue-burning residue left by benzalkonium chloride wipes.",
-    "watchOutProducts": ["Always dilute the concentrate per label instructions; allow surfaces to dry before pet contact"],
-    "saferLinesChecked": ["Rescue Ready-to-Use Spray", "Rescue Disinfecting Wipes", "Rescue Concentrate"],
+    "summary": "A hydrogen peroxide disinfectant sold to vet clinics and shelters. The ready-to-use version is 0.5% hydrogen peroxide.",
+    "safetyNotes": "The safety data sheet lists 0.5% hydrogen peroxide as the only active ingredient, so quats and phenols are not active ingredients. It does not name the other ingredients. The concentrate is stronger, so dilute it exactly as the label says.",
+    "watchOutProducts": ["Undiluted concentrate", "Wet surfaces: let them dry before pets return"],
+    "saferLinesChecked": ["Rescue Ready-to-Use Spray"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://rescuedisinfectants.com/",
-    "isRecommendedAlternative": true
+    "isRecommendedAlternative": true,
+    "sources": [
+      {
+        "title": "Rescue Ready to Use: safety data sheet",
+        "url": "https://www.rescuedisinfectants.com/resources/rescue-ready-to-use-sds"
+      },
+      {
+        "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "branch-basics",
@@ -36,13 +58,24 @@
     "priceTier": "Premium",
     "catStatus": "safe",
     "dogStatus": "safe",
-    "summary": "100% fragrance-free, essential-oil-free plant-based concentrate designed for ultra-sensitive households and pets.",
-    "safetyNotes": "Formulated with mild coco-glucoside surfactants and zero essential oils, phthalates, or quats. Ideal for mopping floors where cats and dogs walk and groom.",
-    "watchOutProducts": ["Not an EPA hospital disinfectant (cleans via surfactant removal; pair with Rescue/HOCl for viral disinfection)"],
-    "saferLinesChecked": ["Branch Basics Concentrate", "Oxygen Boost", "All-Purpose Dilution"],
+    "summary": "A concentrated cleaner with seven listed ingredients and no fragrance, essential oils, quats or phenols.",
+    "safetyNotes": "The list is water, decyl glucoside, coco-glucoside, chamomile extract, sodium bicarbonate, sodium gluconate and sodium citrate. It cleans but does not disinfect.",
+    "watchOutProducts": ["Not a disinfectant", "Store the concentrate out of reach"],
+    "saferLinesChecked": ["The Concentrate, diluted as directed"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://branchbasics.com/",
-    "isRecommendedAlternative": true
+    "isRecommendedAlternative": true,
+    "sources": [
+      {
+        "title": "Branch Basics: The Concentrate ingredients",
+        "url": "https://branchbasics.com/products/the-concentrate"
+      },
+      {
+        "title": "Merck Veterinary Manual: Household Cleaners and Personal Care Products",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "seventh-generation-free-and-clear",
@@ -51,28 +84,39 @@
     "priceTier": "Budget",
     "catStatus": "safe",
     "dogStatus": "safe",
-    "summary": "Widely available budget-friendly Free & Clear dish, laundry, and surface range without synthetic fragrances or essential oils.",
-    "safetyNotes": "Stick specifically to the 'Free & Clear' unscented line—Seventh Generation's scented and botanical thymol disinfecting lines contain essential oils or thyme oil (a phenol) that should be avoided around cats.",
-    "watchOutProducts": ["Botanical Disinfectant Spray (contains Thymol/Thyme Oil)", "Citrus / Lavender scented sprays"],
-    "saferLinesChecked": ["Free & Clear Dish Liquid", "Free & Clear Laundry Detergent", "Free & Clear All-Purpose Cleaner"],
+    "summary": "A widely sold unscented range. The all-purpose cleaner lists no quats, phenols, fragrance or essential oils.",
+    "safetyNotes": "The Free & Clear all-purpose cleaner lists plant-derived cleaning agents plus two preservatives. Store listings show sodium lauryl sulfate in the dish liquid. Cats that groom off undiluted products containing it can develop breathing trouble, so do not bathe a cat with it.",
+    "watchOutProducts": ["Disinfecting products with thymol", "Scented sprays", "Dish liquid used on cats"],
+    "saferLinesChecked": ["Free & Clear All-Purpose Cleaner"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.seventhgeneration.com/",
-    "isRecommendedAlternative": true
+    "isRecommendedAlternative": true,
+    "sources": [
+      {
+        "title": "Seventh Generation: Free & Clear All-Purpose Cleaner",
+        "url": "https://www.seventhgeneration.com/all-purpose-cleaner-free-clear"
+      },
+      {
+        "title": "Merck Veterinary Manual: Household Cleaners and Personal Care Products",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "attitude-pet-safe",
     "name": "ATTITUDE (Unscented / Pet Line)",
     "productType": "Household Cleaner",
     "priceTier": "Mid-Range",
-    "catStatus": "safe",
-    "dogStatus": "safe",
-    "summary": "EWG-verified Canadian brand offering dedicated fragrance-free household cleaners and pet-specific shampoos/sprays.",
-    "safetyNotes": "Choose ATTITUDE's Unscented Sensitive Skin or Furry Friends Unscented ranges to completely avoid limonene, linalool, and essential oil terpenes.",
-    "watchOutProducts": ["Scented citrus or eucalyptus household cleaners"],
-    "saferLinesChecked": ["Sensitive Skin Unscented All-Purpose", "Furry Friends Odor Control", "Unscented Laundry Detergent"],
+    "catStatus": "varies",
+    "dogStatus": "varies",
+    "summary": "A Canadian brand with unscented cleaners and pet grooming products. We have not confirmed its ingredient lists.",
+    "safetyNotes": "We could not read a current ingredient list for these products, so we no longer recommend them by name. Scan the label before you buy.",
+    "watchOutProducts": ["Scented citrus or eucalyptus products"],
+    "saferLinesChecked": ["Look for ‘unscented’ and scan the full list"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://attitudeliving.com/",
-    "isRecommendedAlternative": true
+    "isRecommendedAlternative": false
   },
   {
     "slug": "mrs-meyers",
@@ -81,13 +125,20 @@
     "priceTier": "Mid-Range",
     "catStatus": "caution",
     "dogStatus": "caution",
-    "summary": "Popular botanical-scented cleaners that contain essential oils (lemon, lavender, pine, birch) and synthetic fragrance—frequently risky for cats on floors.",
-    "safetyNotes": "Despite 'plant-derived' branding, Mrs. Meyer's multi-surface and floor sprays contain essential oils like Citrus Limon Peel Oil, Lavandula Angustifolia Oil, and limonene/linalool. Avoid using scented variants on floors cats walk on.",
-    "watchOutProducts": ["Lemon Verbena, Lavender, Basil, Pine & Iowa Pine Multi-Surface Cleaners", "Mrs. Meyer's Scented Candles & Room Fresheners"],
-    "saferLinesChecked": ["Rinse thoroughly with plain water if used on high counters out of cat reach"],
+    "summary": "Plant-based cleaners scented with fragrance and essential oils, which can be a risk for cats.",
+    "safetyNotes": "Scents vary, and some use citrus or lavender oils. Cats can swallow residue when they groom, so rinse floors and keep pets away until they are dry.",
+    "watchOutProducts": ["Lemon, lavender, pine and other essential oil scents"],
+    "saferLinesChecked": ["Rinse surfaces with plain water"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.mrsmeyers.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "lysol",
@@ -96,13 +147,24 @@
     "priceTier": "Budget",
     "catStatus": "avoid",
     "dogStatus": "caution",
-    "summary": "Most Lysol wipes and sprays contain quaternary ammonium compounds (benzalkonium chloride) or phenols—notorious for causing painful mouth ulcers in cats.",
-    "safetyNotes": "Lysol Disinfecting Wipes and All-Purpose Cleaners typically rely on quats (alkyl dimethyl benzyl ammonium chloride), while classic Lysol Spray contains ethanol and quats/phenols. If you must use Lysol, keep pets out, wipe/rinse with clean water after contact time, and let dry completely.",
-    "watchOutProducts": ["Lysol Disinfecting Wipes (Quats)", "Lysol Laundry Sanitizer (Quats)", "Lysol Disinfectant Spray"],
-    "saferLinesChecked": ["Switch to Rescue (AHP) or Force of Nature (HOCl) for rinse-free pet safety"],
+    "summary": "Many Lysol wipes and sprays use quats, which can burn tissue. Cats are especially sensitive.",
+    "safetyNotes": "Check the active ingredient on your product, because formulas differ. If you use one with quats, keep pets out, rinse with clean water after the contact time, and let the surface dry.",
+    "watchOutProducts": ["Products listing benzalkonium chloride or other ‘ammonium chloride’ ingredients", "Wet or used wipes"],
+    "saferLinesChecked": ["Products whose only active ingredient is hydrogen peroxide or citric acid"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.lysol.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      },
+      {
+        "title": "ASPCA: Household Products and Cleaning Agents",
+        "url": "https://www.aspca.org/news/pet-poisons-be-mindful-these-household-products-and-cleaning-agents"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "clorox",
@@ -111,13 +173,24 @@
     "priceTier": "Budget",
     "catStatus": "avoid",
     "dogStatus": "caution",
-    "summary": "Clorox Disinfecting Wipes contain bleach-free quats (harmful if licked off paws), while Clorox Bleach emits harsh fumes and reacts dangerously with cat urine ammonia.",
-    "safetyNotes": "Many owners assume 'bleach-free' Clorox wipes are pet-safe, but they use quaternary ammonium compounds. Never use Clorox bleach in litter boxes. Always rinse surfaces with water before allowing pets back.",
-    "watchOutProducts": ["Clorox Disinfecting Wipes (Quats)", "Clorox Scentiva (Quats + heavy fragrance)", "Regular Bleach near litter boxes"],
-    "saferLinesChecked": ["Clorox Free & Clear Compostable Wipes (still verify active ingredient per SKU)"],
+    "summary": "Clorox disinfecting wipes use quats, which can burn a cat's mouth. Clorox bleach needs diluting and rinsing.",
+    "safetyNotes": "‘Bleach-free’ does not mean pet-safe. The ASPCA says properly diluted bleach is not expected to harm pets if you rinse well and air out the room. Never mix bleach with ammonia or urine.",
+    "watchOutProducts": ["Wipes and sprays with ‘ammonium chloride’ ingredients", "Undiluted or concentrated bleach"],
+    "saferLinesChecked": ["Diluted bleach, rinsed and aired out"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.clorox.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      },
+      {
+        "title": "ASPCA: Household Products and Cleaning Agents",
+        "url": "https://www.aspca.org/news/pet-poisons-be-mindful-these-household-products-and-cleaning-agents"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "pine-sol",
@@ -126,43 +199,68 @@
     "priceTier": "Budget",
     "catStatus": "avoid",
     "dogStatus": "caution",
-    "summary": "Original pine oil formulas are toxic to cats; even newer glycolic-acid Pine-Sol variants contain heavy fragrances and harsh surfactants unsafe on un-rinsed cat floors.",
-    "safetyNotes": "Classic pine oil contains terpenes and phenolic compounds that poison feline livers. Always verify the exact bottle label and avoid mopping pet living spaces with Pine-Sol without thorough plain-water rinsing.",
-    "watchOutProducts": ["Original Pine-Sol", "Lemon Fresh & Lavender Clean scented versions"],
-    "saferLinesChecked": ["None recommended for direct cat-floor mopping"],
+    "summary": "Pine oil is highly toxic to cats. Pine-Sol's formula has changed over the years, so read your bottle.",
+    "safetyNotes": "Clorox said in 2014 that it would stop using pine oil, but some store listings still show it. Whatever the formula, rinse floors with plain water and keep pets away until they are dry.",
+    "watchOutProducts": ["Any bottle that lists pine oil", "Lemon and lavender scents"],
+    "saferLinesChecked": ["Rinse with plain water after mopping"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.pinesol.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Pine Oil",
+        "url": "https://www.petpoisonhelpline.com/poison/pine-oil/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "swiffer-wetjet",
     "name": "Swiffer WetJet & Wet Cloths",
     "productType": "Household Cleaner",
     "priceTier": "Budget",
-    "catStatus": "caution",
-    "dogStatus": "caution",
-    "summary": "Despite viral hoaxes, Swiffer does NOT contain ethylene glycol antifreeze—but scented solutions contain fragrance/propylene glycol derivatives that can irritate paws if wet.",
-    "safetyNotes": "ASPCA has clarified that Swiffer WetJet does not cause antifreeze liver failure, yet scented mopping pads leave mild surfactant/fragrance residue. Keep pets off floors until 100% dry, or use dry Swiffer cloths / a plain water steam mop.",
-    "watchOutProducts": ["Febreze-scented WetJet solutions", "Heavy Gain/Lavender scented wet pads"],
-    "saferLinesChecked": ["Swiffer Dry Sweeping Cloths (unscented)", "Plain microfiber steam mop"],
+    "catStatus": "safe",
+    "dogStatus": "safe",
+    "summary": "The ASPCA says Swiffer WetJet is safe to use around pets when you follow the label.",
+    "safetyNotes": "An old online rumor claimed that it contains antifreeze. The ASPCA checked the ingredients and found this is false. Strong scents can still bother some cats.",
+    "watchOutProducts": ["Wet floors: keep pets off until they dry", "Loose or used pads that a dog might chew"],
+    "saferLinesChecked": ["WetJet used as directed", "Dry sweeping cloths"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.swiffer.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "ASPCA: Is Swiffer WetJet Safe for Pets?",
+        "url": "https://www.aspca.org/news/debunking-internet-rumors-swiffer-wetjet-safe-pets"
+      },
+      {
+        "title": "ASPCA: Household Products and Cleaning Agents",
+        "url": "https://www.aspca.org/news/pet-poisons-be-mindful-these-household-products-and-cleaning-agents"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "fabuloso",
     "name": "Fabuloso",
     "productType": "Household Cleaner",
     "priceTier": "Budget",
-    "catStatus": "avoid",
+    "catStatus": "caution",
     "dogStatus": "caution",
-    "summary": "Heavily fragranced all-purpose cleaner containing undisclosed fragrance blends, linalool, and preservatives—high airway and paw-lick irritation risk for cats.",
-    "safetyNotes": "Fabuloso's intense lingering lavender/citrus fragrance can trigger feline asthma flares and leaves scented surfactant film on floors.",
-    "watchOutProducts": ["Lavender, Citrus & Refreshing Lemon Fabuloso"],
-    "saferLinesChecked": ["Switch to unscented Branch Basics or Seventh Generation Free & Clear"],
+    "summary": "A strongly scented all-purpose cleaner. Strong fragrance can irritate some cats' airways.",
+    "safetyNotes": "We have not read a full ingredient list for each scent. Rinse floors, open a window, and keep pets away until surfaces are dry.",
+    "watchOutProducts": ["Strong scents around cats with asthma"],
+    "saferLinesChecked": ["A fragrance-free cleaner"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.fabuloso.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "method-cleaners",
@@ -171,13 +269,20 @@
     "priceTier": "Mid-Range",
     "catStatus": "caution",
     "dogStatus": "safe",
-    "summary": "Gentler plant-based surfactants than bleach/quats, but scented Method sprays (Pink Grapefruit, French Lavender, Mint) contain citrus/essential oil fragrance compounds.",
-    "safetyNotes": "Method's Fragrance-Free lines are much safer around cats than their heavily scented citrus, eucalyptus, or lavender sprays.",
-    "watchOutProducts": ["Pink Grapefruit, Eucalyptus Mint, French Lavender, and Antibacterial (Citric/Botanical) sprays"],
-    "saferLinesChecked": ["Method Free + Clear Laundry & Dish Soap"],
+    "summary": "Plant-based cleaners sold in scented and unscented versions. Choose unscented for homes with cats.",
+    "safetyNotes": "Some scents may contain citrus, mint or eucalyptus compounds, which can be a risk for cats. Check the label of the exact scent.",
+    "watchOutProducts": ["Grapefruit, mint, eucalyptus and lavender scents"],
+    "saferLinesChecked": ["Free + Clear versions"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://methodproducts.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "dr-bronners",
@@ -186,58 +291,90 @@
     "priceTier": "Mid-Range",
     "catStatus": "varies",
     "dogStatus": "varies",
-    "summary": "Huge difference by scent: Baby Unscented is pet-safe for surface cleaning, whereas Tea Tree, Peppermint, Eucalyptus, and Citrus scents are TOXIC to cats.",
-    "safetyNotes": "Never use Dr. Bronner's Tea Tree, Peppermint, Citrus, or Eucalyptus castile soaps to mop floors or bathe cats. The light-blue 'Baby Unscented' bottle contains zero essential oils and is widely used as a gentle household base.",
-    "watchOutProducts": ["Tea Tree (Orange label)", "Peppermint (Blue label)", "Eucalyptus (Purple label)", "Citrus (Orange label)", "Lavender"],
-    "saferLinesChecked": ["Dr. Bronner's Baby Unscented Pure-Castile Soap (Light Blue label)"],
+    "summary": "It depends on the scent. Baby Unscented has no added essential oils, but several others contain oils that can poison cats.",
+    "safetyNotes": "Tea tree, peppermint, eucalyptus and citrus oils are all known to poison cats. Do not bathe a cat with those soaps or leave them on floors.",
+    "watchOutProducts": ["Tea Tree", "Peppermint", "Eucalyptus", "Citrus", "Lavender"],
+    "saferLinesChecked": ["Baby Unscented"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.drbronner.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "febreze",
     "name": "Febreze (Fabric & Air Sprays)",
     "productType": "Candle & Home Fragrance",
     "priceTier": "Budget",
-    "catStatus": "caution",
-    "dogStatus": "caution",
-    "summary": "Febreze's cyclodextrin base is low-toxicity once dry, but aerosol mists, heavy fragrances, and plug-in oils can trigger asthma and respiratory distress in cats and birds.",
-    "safetyNotes": "Never spray Febreze directly on pet bedding while pets are in the room, and avoid Febreze Plug-In oils in homes with cats. Use unscented enzymatic sprays to actually eliminate odors rather than masking them.",
-    "watchOutProducts": ["Febreze PLUG Scented Oils", "Febreze Air Effects Aerosols", "Heavy essential-oil infused variants"],
-    "saferLinesChecked": ["Febreze Fabric Free Nature (still ventilate and dry completely before pet contact)"],
+    "catStatus": "varies",
+    "dogStatus": "varies",
+    "summary": "The ASPCA regards Febreze fabric fresheners as safe in homes with cats and dogs. Plug-in oils carry more risk.",
+    "safetyNotes": "Contact with wet spray may cause mild skin irritation or an upset stomach. Plug-ins can irritate a cat's airways, and their oil is harmful if it spills or is swallowed.",
+    "watchOutProducts": ["Plug-in oil refills", "Strong scents around cats with asthma"],
+    "saferLinesChecked": ["Fabric freshener used as directed, left to dry"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.febreze.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "ASPCA: Household Products and Cleaning Agents",
+        "url": "https://www.aspca.org/news/pet-poisons-be-mindful-these-household-products-and-cleaning-agents"
+      },
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "bath-and-body-works-candles",
     "name": "Bath & Body Works (Candles & Wallflowers)",
     "productType": "Candle & Home Fragrance",
     "priceTier": "Mid-Range",
-    "catStatus": "avoid",
+    "catStatus": "caution",
     "dogStatus": "caution",
-    "summary": "Wallflowers plug-ins and essential-oil-loaded 3-wick candles (especially Eucalyptus, Pine, Cinnamon, Citrus) pose serious respiratory and essential-oil risks to cats.",
-    "safetyNotes": "Veterinary clinics frequently see cats with respiratory irritation, drooling, or chemical burns from knocking over or breathing concentrated Wallflower plug-in refills. Even paraffin/essential-oil 3-wick candles should not be burned in closed rooms with cats.",
-    "watchOutProducts": ["Wallflowers Fragrance Plug-Ins (high risk)", "Eucalyptus Spearmint, Tis the Season (Cinnamon/Pine), Citrus & Lavender 3-Wick Candles"],
-    "saferLinesChecked": ["Switch to unscented 100% beeswax/soy candles or flameless LED candles"],
+    "summary": "Strong candles and plug-ins can irritate a cat's airways. Spilled fragrance oil is more dangerous.",
+    "safetyNotes": "Cats can be poisoned if oil from a plug-in gets on their skin or is swallowed. Keep refills away from pets and avoid strong scents if your cat has asthma.",
+    "watchOutProducts": ["Wallflowers plug-in refills", "Eucalyptus, pine, cinnamon and citrus scents"],
+    "saferLinesChecked": ["Unscented or flameless candles"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.bathandbodyworks.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "glade-plugins",
     "name": "Glade PlugIns & Aerosol Sprays",
     "productType": "Candle & Home Fragrance",
     "priceTier": "Budget",
-    "catStatus": "avoid",
+    "catStatus": "caution",
     "dogStatus": "caution",
-    "summary": "Continuous aerosolized fragrance oils and VOCs in plug-in warmers are a major trigger for feline asthma and can cause drooling/burns if leaked onto paws.",
-    "safetyNotes": "Plug-in air fresheners sit right at cat and small-dog breathing height (wall outlets). Replace plug-ins with a true HEPA + activated carbon air purifier to remove litter and pet smells safely.",
-    "watchOutProducts": ["Glade PlugIns Scented Oil", "Glade Automatic Spray"],
-    "saferLinesChecked": ["None recommended for cat households"],
+    "summary": "Plug-ins can irritate a cat's airways. The oil inside is a bigger risk if it leaks.",
+    "safetyNotes": "Pet Poison Helpline says the main hazard from plug-in diffusers is irritated airways, unless the oil gets on a cat's skin or is swallowed. Cats with asthma are at greater risk.",
+    "watchOutProducts": ["Scented oil refills", "Plug-ins at floor level"],
+    "saferLinesChecked": ["An air purifier for odors"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.glade.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "pura-smart-diffuser",
@@ -246,13 +383,24 @@
     "priceTier": "Premium",
     "catStatus": "caution",
     "dogStatus": "caution",
-    "summary": "Although marketed as 'pet-friendly' and phthalate-free, any heated wall plug-in diffusing concentrated fragrance/essential oils at pet floor level carries asthma and feline sensitivity risks.",
-    "safetyNotes": "Check each individual Pura vial's ingredient list—many popular refills contain limonene, linalool, citrus, eucalyptus, or pine extracts. Cats with asthma or sensitive airways should not live with continuous scented diffusers.",
-    "watchOutProducts": ["Citrus, Pine, Eucalyptus, Cinnamon & Lavender Pura Vials", "Low wall outlets directly next to litter boxes or pet beds"],
-    "saferLinesChecked": ["Always inspect individual vial SDS before using around pets"],
+    "summary": "A plug-in that releases fragrance oil. The main risk for cats is irritated airways.",
+    "safetyNotes": "Refills differ, so check each vial for citrus, eucalyptus, pine or cinnamon oils. Avoid it if your cat has asthma, and keep spare vials out of reach.",
+    "watchOutProducts": ["Citrus, pine, eucalyptus and cinnamon vials", "Outlets next to litter boxes or beds"],
+    "saferLinesChecked": ["Use it in a room your pet cannot enter"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://pura.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      },
+      {
+        "title": "ASPCA: Essential Oils and Pets",
+        "url": "https://www.aspca.org/news/latest-home-trend-harmful-your-pets-what-you-need-know"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "yankee-candle",
@@ -261,13 +409,20 @@
     "priceTier": "Mid-Range",
     "catStatus": "caution",
     "dogStatus": "caution",
-    "summary": "Classic paraffin wax candles with strong synthetic fragrances and essential oils (balsam, cinnamon, citrus) release soot and VOCs that irritate pet airways.",
-    "safetyNotes": "Avoid burning heavily spiced, pine, or citrus jar candles in poorly ventilated rooms with cats or dogs. Unscented soy or pure beeswax candles with cotton wicks are far safer alternatives.",
-    "watchOutProducts": ["Balsam & Cedar, Cinnamon Stick, Lemon Lavender, Plug-In ScentPlug Refills"],
-    "saferLinesChecked": ["Unscented beeswax or pure soy alternatives"],
+    "summary": "Strongly scented candles can irritate some cats' airways, especially cats with asthma.",
+    "safetyNotes": "We have not read ingredient lists for each scent. Burn candles in an aired room, away from pets, and stop if your cat coughs, drools or breathes hard.",
+    "watchOutProducts": ["Pine, cinnamon and citrus scents", "Plug-in refills"],
+    "saferLinesChecked": ["Unscented or flameless candles"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.yankeecandle.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "rogaine-minoxidil",
@@ -276,13 +431,20 @@
     "priceTier": "Mid-Range",
     "catStatus": "avoid",
     "dogStatus": "avoid",
-    "summary": "EXTREME FELINE HAZARD: Topical Rogaine (2% & 5% minoxidil foam/solution) can kill cats from microscopic contact with treated hair, hands, or pillowcases.",
-    "safetyNotes": "Veterinary toxicologists rank topical minoxidil among the deadliest everyday human products in cat homes. Cats do not need to drink from the bottle—simply sleeping on your pillowcase or licking your forehead can cause fatal heart failure.",
-    "watchOutProducts": ["Rogaine 5% Minoxidil Foam", "Rogaine 2% & 5% Topical Solution", "Generic Costco Kirkland Minoxidil"],
-    "saferLinesChecked": ["Discuss prescription oral minoxidil (stored strictly locked away) with your doctor instead"],
+    "summary": "Contains minoxidil, which can be fatal to pets. Cats can be harmed by very small amounts.",
+    "safetyNotes": "The ASPCA has seen cats poisoned after lying on pillows with residue and then grooming. Let it dry completely, wash your hands, and keep pets off treated skin and bedding.",
+    "watchOutProducts": ["Rogaine foam and solution", "Store-brand minoxidil"],
+    "saferLinesChecked": ["Ask your doctor about other options"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.rogaine.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "ASPCA: Minoxidil and Pets",
+        "url": "https://www.aspca.org/news/minoxidil-and-pets-what-you-need-know"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "hims-hers-topical",
@@ -291,13 +453,20 @@
     "priceTier": "Mid-Range",
     "catStatus": "avoid",
     "dogStatus": "avoid",
-    "summary": "Topical sprays, foams, and serums containing Minoxidil (often combined with finasteride or propylene glycol) are fatally toxic to cats via pillow or scalp transfer.",
-    "safetyNotes": "Even spray-on topical minoxidil creates airborne mist that settles on bathroom counters where cats jump and groom. Always check whether a Hims/Hers hair product is topical minoxidil before bringing it into a cat home.",
-    "watchOutProducts": ["Topical Minoxidil 5% Foam & Drops", "Topical Finasteride & Minoxidil Spray"],
-    "saferLinesChecked": ["Oral chewables/tablets kept securely locked out of pet reach"],
+    "summary": "Some Hims and Hers hair products contain topical minoxidil, which can be fatal to pets, especially cats.",
+    "safetyNotes": "Check whether your product lists minoxidil. If it does, let it dry completely, wash your hands, and keep pets off treated skin and bedding. Minoxidil tablets are also dangerous if a pet eats them.",
+    "watchOutProducts": ["Sprays, foams and serums with minoxidil", "Tablets and chewables"],
+    "saferLinesChecked": ["Ask your doctor about other options"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.hims.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "ASPCA: Minoxidil and Pets",
+        "url": "https://www.aspca.org/news/minoxidil-and-pets-what-you-need-know"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "vicks-vaporub",
@@ -306,13 +475,24 @@
     "priceTier": "Budget",
     "catStatus": "avoid",
     "dogStatus": "avoid",
-    "summary": "Contains triple pet-toxic actives: Camphor, Eucalyptus Oil, and Menthol—unsafe to inhale in closed rooms or lick off skin.",
-    "safetyNotes": "Vicks VapoRub and VapoShower tablets release concentrated eucalyptus and menthol vapors. Keep cats and dogs completely away from treated skin, tissues, and steamy bathrooms.",
-    "watchOutProducts": ["Vicks VapoRub", "Vicks VapoShower Steamers", "Vicks VapoPads"],
-    "saferLinesChecked": ["Plain warm water humidifier without medicated pads"],
+    "summary": "Contains camphor, eucalyptus oil and menthol. Never put it on a dog or cat.",
+    "safetyNotes": "Camphor is absorbed through the skin and can cause vomiting and, in large amounts, seizures. Keep pets away from treated skin, open jars and used tissues.",
+    "watchOutProducts": ["VapoRub", "Shower tablets and scented pads"],
+    "saferLinesChecked": ["A humidifier with plain water"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://vicks.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Camphor",
+        "url": "https://www.petpoisonhelpline.com/poison/camphor/"
+      },
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "cerave",
@@ -321,13 +501,24 @@
     "priceTier": "Budget",
     "catStatus": "varies",
     "dogStatus": "varies",
-    "summary": "Core fragrance-free moisturizers (Ceramides, Hyaluronic Acid, Glycerin) are low-risk around pets, while SA (Salicylic Acid), Zinc Oxide sunscreens, and Retinol products require caution.",
-    "safetyNotes": "CeraVe Daily Moisturizing Lotion and Moisturizing Cream are fragrance-free and essential-oil-free—much safer if a cat rubs against your face. Just keep pets from licking CeraVe SA (salicylic acid), mineral sunscreens (zinc oxide), or resurfacing retinol serums.",
-    "watchOutProducts": ["CeraVe SA Renewing Cream/Cleanser (Salicylic Acid)", "CeraVe Hydrating Mineral Sunscreen (Zinc Oxide)", "Resurfacing Retinol Serum"],
-    "saferLinesChecked": ["CeraVe Moisturizing Cream", "CeraVe Daily Moisturizing Lotion", "CeraVe Hydrating Facial Cleanser"],
+    "summary": "The Moisturizing Cream is fragrance-free and low risk. Other CeraVe products contain ingredients pets should not lick.",
+    "safetyNotes": "The brand describes the Moisturizing Cream as fragrance-free, with ceramides, hyaluronic acid, petrolatum and dimethicone. Keep pets from licking the salicylic acid, retinol and mineral sunscreen products.",
+    "watchOutProducts": ["SA products (salicylic acid)", "Mineral sunscreen (zinc oxide)", "Retinol serum"],
+    "saferLinesChecked": ["Moisturizing Cream"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.cerave.com/",
-    "isRecommendedAlternative": true
+    "isRecommendedAlternative": true,
+    "sources": [
+      {
+        "title": "CeraVe: Moisturizing Cream",
+        "url": "https://www.cerave.com/skincare/moisturizers/moisturizing-cream"
+      },
+      {
+        "title": "Pet Poison Helpline: Aspirin",
+        "url": "https://www.petpoisonhelpline.com/poison/aspirin/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "the-ordinary",
@@ -336,8 +527,8 @@
     "priceTier": "Budget",
     "catStatus": "varies",
     "dogStatus": "varies",
-    "summary": "Minimalist formulas make checking easy: Hyaluronic Acid, Squalane, and Niacinamide are low-risk, while Salicylic Acid 2%, Caffeine Solution, and Multi-Peptide + Retinoids require care.",
-    "safetyNotes": "Because The Ordinary avoids heavy perfumes and essential oils, many basic serums are cat-friendlier than botanical brands. Always check individual bottles for Salicylic Acid, Caffeine, or Retinol and let serums absorb fully.",
+    "summary": "It depends on the product. Hyaluronic acid, squalane and niacinamide are low risk. Salicylic acid, caffeine and retinol need care.",
+    "safetyNotes": "Most of its products are built around one or two named ingredients, so they are easy to check. Look for salicylic acid, caffeine or retinol, and let any serum soak in before contact with pets.",
     "watchOutProducts": ["Salicylic Acid 2% Solution & Masque", "AHA 30% + BHA 2% Peeling Solution", "Caffeine Solution 5%", "Retinol in Squalane"],
     "saferLinesChecked": ["Hyaluronic Acid 2% + B5", "100% Plant-Derived Squalane", "Natural Moisturizing Factors + HA"],
     "lastVerifiedDate": "2026-12",
@@ -351,8 +542,8 @@
     "priceTier": "Mid-Range",
     "catStatus": "varies",
     "dogStatus": "varies",
-    "summary": "Toleriane fragrance-free moisturizers are pet-friendly around cuddly cats, whereas Effaclar (Salicylic Acid), Anthelios Mineral (Zinc Oxide), and Cicaplast Baume (Zinc Gluconate) shouldn't be licked.",
-    "safetyNotes": "Always scan the specific La Roche-Posay SKU—their minimalist Toleriane line avoids essential oils, while acne and sun care lines carry active acids or zinc.",
+    "summary": "It depends on the product. Keep pets from licking the acne treatments and mineral sunscreens.",
+    "safetyNotes": "Effaclar products may contain salicylic acid, and mineral sunscreens contain zinc oxide. Check the label of your exact product.",
     "watchOutProducts": ["Effaclar Duo / Medicated Cleanser (Salicylic Acid)", "Anthelios Mineral Sunscreen (Zinc Oxide)", "Adapalene Gel"],
     "saferLinesChecked": ["Toleriane Double Repair Face Moisturizer", "Toleriane Hydrating Gentle Cleanser"],
     "lastVerifiedDate": "2026-12",
@@ -366,13 +557,20 @@
     "priceTier": "Mid-Range",
     "catStatus": "avoid",
     "dogStatus": "safe",
-    "summary": "DEADLY TO CATS (contains Permethrin)—safe for dogs when used as directed, but catastrophic if applied to a cat or if a cat grooms a recently treated dog.",
-    "safetyNotes": "Permethrin is the active tick/mosquito repellent in K9 Advantix II. In multi-pet homes with dogs and cats who cuddle, veterinarians strongly recommend switching the dog to an oral isoxazoline preventative instead of topical permethrin.",
-    "watchOutProducts": ["All K9 Advantix II dog spot-on sizes in cat households"],
-    "saferLinesChecked": ["Ask your vet for cat-safe oral dog preventatives (Simparica, NexGard, Bravecto)"],
+    "summary": "Contains permethrin and is for dogs only. It is dangerous for cats.",
+    "safetyNotes": "Cats can be poisoned if it is put on them, or if they groom or sleep next to a treated dog. Keep them apart until the product has dried, and ask your vet about other options if you have both.",
+    "watchOutProducts": ["Every size of K9 Advantix II, if you have a cat"],
+    "saferLinesChecked": ["Ask your vet for a dog flea and tick product that suits a home with cats"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.elanco.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Cats and Pyrethroids",
+        "url": "https://www.petpoisonhelpline.com/pet-safety-tips/cats-and-pyrethroids/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "dawn-dish-soap",
@@ -381,13 +579,20 @@
     "priceTier": "Budget",
     "catStatus": "caution",
     "dogStatus": "safe",
-    "summary": "Original Blue Dawn is famously used in wildlife rescue and emergency flea baths, though newer Powerwash and Platinum scented sprays contain strong fragrances and ethanol.",
-    "safetyNotes": "Original Blue Dawn is safe for washing pet bowls (rinse well) and occasional vet-advised degreasing baths, but it strips natural skin oils if used regularly. Avoid spraying Dawn Powerwash around pets.",
-    "watchOutProducts": ["Dawn Powerwash Dish Spray (alcohol + strong fragrance)", "Apple Blossom / Citrus heavy scents"],
-    "saferLinesChecked": ["Dawn Free & Clear", "Original Blue Dawn (rinsed thoroughly)"],
+    "summary": "Fine for washing pet bowls if you rinse well. Do not use it as a regular shampoo.",
+    "safetyNotes": "Hand dish soaps usually cause only mild stomach or eye irritation. However, cats can develop breathing trouble after grooming off undiluted products that contain sodium lauryl sulfate. Ask your vet before bathing a cat with it.",
+    "watchOutProducts": ["Powerwash spray near pets", "Soap left on a cat's fur"],
+    "saferLinesChecked": ["Bowls washed and rinsed well"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://dawn-dish.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Household Cleaners and Personal Care Products",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "earthbath",
@@ -396,28 +601,39 @@
     "priceTier": "Mid-Range",
     "catStatus": "varies",
     "dogStatus": "safe",
-    "summary": "Respected soap-free pet shampoo brand—their Fragrance-Free Oatmeal & Aloe line is ideal for cats and sensitive dogs, while Tea Tree & Citrus dog lines must NOT be used on cats.",
-    "safetyNotes": "Earthbath clearly marks dog-only vs cat-safe bottles, making it a great example of why checking exact ingredients matters. Never use their Tea Tree or Orange Peel dog shampoos on cats.",
-    "watchOutProducts": ["Tea Tree Oil & Aloe Dog Shampoo (NOT for cats)", "Orange Peel Oil Dog Shampoo (NOT for cats)", "Eucalyptus & Peppermint Dog Shampoo"],
-    "saferLinesChecked": ["Earthbath Fragrance-Free Hypo-Allergenic Cat & Dog Shampoo", "Oatmeal & Aloe Fragrance-Free"],
+    "summary": "A pet shampoo brand. The fragrance-free hypoallergenic shampoo lists no essential oils.",
+    "safetyNotes": "The list is water, plant-derived cleansers, aloe vera, vitamins, panthenol, citric acid and phenoxyethanol. It does not name the exact cleansers. Do not use tea tree, citrus or eucalyptus shampoos on cats.",
+    "watchOutProducts": ["Tea tree, orange peel, eucalyptus and peppermint shampoos (not for cats)"],
+    "saferLinesChecked": ["Hypoallergenic Shampoo, Fragrance Free"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://earthbath.com/",
-    "isRecommendedAlternative": true
+    "isRecommendedAlternative": true,
+    "sources": [
+      {
+        "title": "Earthbath: Hypoallergenic Shampoo ingredients",
+        "url": "https://earthbath.com/products/hypoallergenic-shampoo"
+      },
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "burts-bees-for-pets",
     "name": "Burt's Bees for Pets",
     "productType": "Pet Care & Pest Control",
     "priceTier": "Budget",
-    "catStatus": "safe",
-    "dogStatus": "safe",
-    "summary": "Gentle, pH-balanced, fragrance-free cat and dog grooming line—completely separate from human Burt's Bees peppermint lip balms (which contain menthol/peppermint oil).",
-    "safetyNotes": "Burt's Bees for Pets Cat Shampoos and Wipes use mild colloidal oatmeal, honey, and gentle glucosides without harsh essential oils. Just never confuse them with human Burt's Bees Original Beeswax Lip Balm (peppermint oil).",
-    "watchOutProducts": ["Human Burt's Bees Original Peppermint Lip Balm (keep away from cats)"],
-    "saferLinesChecked": ["Burt's Bees for Cats Hypoallergenic Shampoo", "Burt's Bees for Cats Dander Reducing Wipes", "Burt's Bees for Dogs Oatmeal Shampoo"],
+    "catStatus": "varies",
+    "dogStatus": "varies",
+    "summary": "Sells shampoos and wipes made for cats and dogs. We could not find a full ingredient list to confirm.",
+    "safetyNotes": "We no longer recommend this range by name until we can read a full list. Do not confuse it with the human lip balm, which contains peppermint oil.",
+    "watchOutProducts": ["Human Burt's Bees peppermint lip balm"],
+    "saferLinesChecked": ["Scan the full list on the bottle"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.burtsbees.com/",
-    "isRecommendedAlternative": true
+    "isRecommendedAlternative": false
   },
   {
     "slug": "peanut-butter-nut-butters",
@@ -426,13 +642,20 @@
     "priceTier": "Budget",
     "catStatus": "caution",
     "dogStatus": "varies",
-    "summary": "Most classic brands (Jif, Skippy, Teddie) are xylitol-free, but specialty 'keto', 'protein', and 'low-sugar' nut butters increasingly hide deadly Xylitol / Birch Sugar.",
-    "safetyNotes": "Always scan specialty peanut butter labels before stuffing a dog's Kong—look out for Xylitol, Birch Sugar, Wood Sugar, or E967. Classic single-ingredient peanuts-only butter is safest.",
-    "watchOutProducts": ["Keto / sugar-free nut butters (e.g., Nuts 'N More, Go Nuts Co., Krush Nutrition, P28—verify every jar!)", "Chocolate hazelnut spreads"],
-    "saferLinesChecked": ["Teddie All Natural Unsalted (Peanuts only)", "Smucker's Natural (Peanuts & Salt)", "365 Unsalted Organic Peanut Butter"],
+    "summary": "Some peanut and nut butters contain xylitol, which can kill dogs. Read every label.",
+    "safetyNotes": "Look for xylitol, birch sugar, wood sugar or E967, above all in sugar-free, keto and protein spreads. Peanut butter with peanuts as the only ingredient is the simplest choice.",
+    "watchOutProducts": ["Sugar-free, keto and protein nut butters", "Chocolate spreads"],
+    "saferLinesChecked": ["Peanut butter made only from peanuts"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.teddie.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "FDA: Paws Off Xylitol",
+        "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "essential-oil-diffusers-doterra-young-living",
@@ -441,12 +664,23 @@
     "priceTier": "Premium",
     "catStatus": "avoid",
     "dogStatus": "caution",
-    "summary": "'100% Pure / Therapeutic Grade' does NOT make an essential oil pet-safe—pure Tea Tree, Thieves (Clove/Cinnamon/Eucalyptus), Peppermint, and Citrus oils are MORE concentrated and hazardous to cats.",
-    "safetyNotes": "A common myth is that 'pure' or 'CPTG' oils are safe to diffuse around cats. In reality, higher purity means higher terpene and phenol concentration. Blends like Thieves / On Guard (clove, cinnamon, eucalyptus, rosemary, lemon) combine multiple cat-toxic oils.",
-    "watchOutProducts": ["Thieves / On Guard blends", "Tea Tree (Melaleuca)", "Peppermint", "Eucalyptus", "Wintergreen", "Citrus Bliss / Lemon / Wild Orange"],
-    "saferLinesChecked": ["Avoid ultrasonic diffusers entirely in rooms accessible to cats"],
+    "summary": "‘100% pure’ does not make an oil pet-safe. The higher the concentration, the greater the risk to a cat.",
+    "safetyNotes": "Ultrasonic and nebulizing diffusers release tiny droplets that can land on a cat's fur, where they are absorbed or swallowed. Never put concentrated oils on a cat.",
+    "watchOutProducts": ["Tea tree", "Peppermint", "Eucalyptus", "Wintergreen", "Citrus", "Clove and cinnamon blends"],
+    "saferLinesChecked": ["Use a diffuser only briefly, in a room your pet cannot enter"],
     "lastVerifiedDate": "2026-12",
     "officialUrl": "https://www.petpoisonhelpline.com/",
-    "isRecommendedAlternative": false
+    "isRecommendedAlternative": false,
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      },
+      {
+        "title": "ASPCA: Essential Oils and Pets",
+        "url": "https://www.aspca.org/news/latest-home-trend-harmful-your-pets-what-you-need-know"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   }
 ]

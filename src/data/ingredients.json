@@ -145,13 +145,13 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Diffusers & shower steamers", "Chest rubs (Vicks)", "Household sprays & room mists"],
     "flags": ["terpene_rich", "feline_liver_hazard"],
-    "summary": "Toxic to cats and dogs—common in shower steamers, vapor rubs, cleaners, and cold-relief diffusers; triggers excessive drooling, vomiting, weakness, and central nervous system depression.",
-    "whyItMatters": "1,8-Cineole (eucalyptol) is rapidly absorbed through mucous membranes and skin. Cats cannot effectively break down cyclic terpenes, leading to cumulative toxicity and respiratory irritation.",
-    "saferAlternatives": ["Plain warm steam without essential oils", "HEPA air purifier for odor removal", "Unscented saline nasal sprays"],
+    "summary": "Concentrated eucalyptus oil can poison cats and dogs, whether it is swallowed or gets on the skin.",
+    "whyItMatters": "Small amounts of weak eucalyptus oil or a few leaves usually cause only mild nausea. Highly concentrated oil can cause severe signs, including nervous system problems and, rarely, kidney trouble. Eucalyptus is on Pet Poison Helpline's list of oils known to poison cats.",
+    "saferAlternatives": ["Plain steam without essential oils", "An air purifier for odors"],
     "faq": [
       {
         "q": "Are eucalyptus shower steamers safe if I have a cat?",
-        "a": "Avoid using eucalyptus steamers in bathrooms your cat enters; concentrated aerosolized oils settle on floors and fur, where cats ingest them during grooming."
+        "a": "Keep your cat out of the room and store unused steamers out of reach. Strong scents can irritate a cat's airways, and concentrated oil is harmful if swallowed or left on the skin or fur."
       }
     ],
     "sources": [
@@ -177,19 +177,23 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Rodent/ant repellent sprays", "Lip balms & scalp serums", "Diffusers & candles"],
     "flags": ["terpene_rich", "feline_liver_hazard"],
-    "summary": "Toxic to cats and risky for dogs—frequently marketed as 'natural pest repellent' sprays or cooling hair/lip products, yet unsafe for feline livers and airways.",
-    "whyItMatters": "Many 'natural' peppermint pest sprays claim to be pet-safe on the front label while containing high percentages of Mentha piperita oil and phenols that cause cat respiratory distress, drooling, vomiting, and liver strain.",
-    "saferAlternatives": ["Mechanical pest traps placed out of pet reach", "Food-grade diatomaceous earth (kept away from inhalation)", "Unscented beeswax/shea lip balms"],
+    "summary": "Peppermint oil is known to poison cats. Concentrated oil is a risk for dogs too.",
+    "whyItMatters": "Signs of essential oil poisoning in cats can include drooling, vomiting, tremors, wobbliness, breathing trouble and liver failure. They depend on the oil and the dose. Peppermint oil is common in ‘natural’ pest sprays, so check the label for Mentha Piperita.",
+    "saferAlternatives": ["Pest traps placed where pets cannot reach", "Unscented lip balm"],
     "faq": [
       {
-        "q": "Why do some peppermint pest sprays say 'pet safe'?",
-        "a": "Marketing terms like 'pet-friendly' are loosely regulated. Concentrated peppermint oil in sprays can still irritate or poison cats who walk through treated baseboards and lick their paws."
+        "q": "Are peppermint pest sprays safe for cats?",
+        "a": "Do not rely on a ‘pet safe’ claim. Peppermint oil is known to poison cats, which can swallow it when they groom. Check with your vet before using one."
       }
     ],
     "sources": [
       {
         "title": "Pet Poison Helpline: Essential Oils and Cats",
         "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      },
+      {
+        "title": "ASPCA: Essential Oils and Pets",
+        "url": "https://www.aspca.org/news/latest-home-trend-harmful-your-pets-what-you-need-know"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -205,19 +209,23 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Citrus cleaners & degreasers", "Scented candles & plug-ins", "Botanical skincare & hand soaps"],
     "flags": ["terpene_rich", "feline_liver_hazard"],
-    "summary": "Toxic to cats in concentrated cleaners, candles, and diffusers—d-limonene is a monoterpene that overwhelms feline liver enzymes and irritates skin and airways.",
-    "whyItMatters": "Citrus degreasers and orange-oil floor cleaners are among the most common hidden hazards for cats. Cats walk across freshly mopped floors and lick d-limonene directly off their paw pads.",
-    "saferAlternatives": ["Unscented hypochlorous acid cleaners", "Fragrance-free plant surfactants (e.g., Seventh Generation Free & Clear)", "Plain diluted white vinegar (rinsed well)"],
+    "summary": "Citrus oil (d-limonene) is known to poison cats, especially when concentrated.",
+    "whyItMatters": "Citrus oil appears in degreasers, floor cleaners, candles and diffusers. Cats can absorb it through the skin or swallow it while grooming. The higher the concentration, the greater the risk.",
+    "saferAlternatives": ["Fragrance-free cleaners", "Plain water and a microfiber cloth"],
     "faq": [
       {
-        "q": "Is limonene in tiny amounts in my hand soap going to hurt my cat?",
-        "a": "Brief rinsed hand soap is lower risk than diffusers or floor cleaners, but avoid letting cats lick freshly applied citrus lotions and never mop floors with citrus oil concentrates."
+        "q": "Is limonene in my hand soap going to hurt my cat?",
+        "a": "A small amount in soap you rinse off is a much lower risk than concentrated oil or a wet, citrus-cleaned floor. Dry your hands before you touch your cat."
       }
     ],
     "sources": [
       {
         "title": "Pet Poison Helpline: Essential Oils and Cats",
         "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      },
+      {
+        "title": "ASPCA: Essential Oils and Pets",
+        "url": "https://www.aspca.org/news/latest-home-trend-harmful-your-pets-what-you-need-know"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -233,19 +241,27 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Diffusers & pillow mists", "Scented cleaners (Mrs. Meyer's, Method)", "Calming sprays & lotions"],
     "flags": ["terpene_rich", "feline_liver_hazard"],
-    "summary": "Unsafe for cats in diffusers, pillow mists, and heavy floor cleaners—linalool and linalyl acetate cannot be safely metabolized by feline livers.",
-    "whyItMatters": "Lavender is frequently mislabeled as 'calming for all pets.' While mild, heavily diluted exposure may be tolerated by some dogs, cats are sensitive to linalool and should never be exposed to lavender diffusers, linen sprays, or neat oils.",
-    "saferAlternatives": ["Feliway pheromone diffusers (species-specific, odorless)", "Unscented linen & surface sprays", "True fragrance-free laundry detergents"],
+    "summary": "The ASPCA lists the lavender plant as toxic to cats and dogs. Concentrated lavender oil is best kept away from both.",
+    "whyItMatters": "The ASPCA names linalool and linalyl acetate as the toxic compounds, with nausea, vomiting and loss of appetite as signs. Cats also have trouble breaking down essential oils in general.",
+    "saferAlternatives": ["Unscented laundry detergent and linen spray", "Ask your vet about pheromone products for a stressed cat"],
     "faq": [
       {
         "q": "Is lavender safe to diffuse around cats?",
-        "a": "No. Veterinary poison helplines advise against diffusing lavender essential oil in homes with cats due to linalool and linalyl acetate toxicity."
+        "a": "It is safer not to. If you use a diffuser, the ASPCA says a short time in a room your pet cannot enter is unlikely to be an issue. Avoid it if your pet has breathing problems."
       }
     ],
     "sources": [
       {
         "title": "ASPCA: Lavender",
         "url": "https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lavender"
+      },
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      },
+      {
+        "title": "ASPCA: Essential Oils and Pets",
+        "url": "https://www.aspca.org/news/latest-home-trend-harmful-your-pets-what-you-need-know"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -261,13 +277,13 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Pine floor cleaners (Pine-Sol)", "Holiday candles & air fresheners", "Unkilned pine wood shavings"],
     "flags": ["phenol_related", "feline_liver_hazard"],
-    "summary": "Toxic to cats—classic pine oil cleaners contain phenolic and terpene compounds that cause severe gastrointestinal irritation, CNS depression, and liver damage when licked from floors.",
-    "whyItMatters": "Even after a pine-scented floor cleaner dries, residue can transfer onto paws. Cats are uniquely vulnerable to both pine terpenes and synthetic phenolic pine disinfectants.",
-    "saferAlternatives": ["Force of Nature (hypochlorous acid)", "Rescue Veterinary Disinfectant (accelerated hydrogen peroxide)", "Steam mop with plain water"],
+    "summary": "Pine oil is highly toxic when swallowed, and cats are especially sensitive to it.",
+    "whyItMatters": "Even small amounts of concentrated pine oil can cause vomiting, seizures, low blood pressure, fluid in the lungs, liver or kidney failure, and death.",
+    "saferAlternatives": ["Fragrance-free floor cleaner", "A steam mop with plain water"],
     "faq": [
       {
-        "q": "Is modern glycolic-acid Pine-Sol safe for cats?",
-        "a": "Some newer Pine-Sol formulas replaced natural pine oil with glycolic acid and fragrance, but strong fragrances and surfactants can still irritate paws and airways. Rinse thoroughly or switch to unscented pet-safe cleaners."
+        "q": "Does Pine-Sol still contain pine oil?",
+        "a": "It depends on the bottle. The formula has changed over the years, and store listings disagree about pine oil. Read the label, rinse floors with plain water, and keep pets away until they are dry."
       }
     ],
     "sources": [
@@ -293,13 +309,13 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Muscle rubs (Bengay, Icy Hot, Tiger Balm)", "Essential oil blends", "Mouthwashes"],
     "flags": ["salicylate_hazard", "veterinary_emergency"],
-    "summary": "Highly toxic to cats and dogs—methyl salicylate is concentrated liquid aspirin found in muscle rubs and wintergreen oils, causing severe ulcers, metabolic acidosis, and liver failure.",
-    "whyItMatters": "Cats are notoriously sensitive to salicylates (aspirin). A pet licking a human's sore shoulder or knee after Bengay/Icy Hot application can suffer rapid systemic poisoning.",
-    "saferAlternatives": ["Warm/cold compress packs", "Wash hands thoroughly and cover treated skin completely before touching pets"],
+    "summary": "Oil of wintergreen is an aspirin-like compound that can cause severe poisoning in cats and dogs.",
+    "whyItMatters": "It is found in muscle rubs such as Bengay and Icy Hot. Pet Poison Helpline lists stomach, breathing and temperature problems among the signs of aspirin-type poisoning. Cats are much more sensitive than dogs.",
+    "saferAlternatives": ["A warm or cold compress", "Wash your hands and cover treated skin before touching pets"],
     "faq": [
       {
         "q": "Can my cat or dog get sick from licking muscle rub off my skin?",
-        "a": "Yes. Muscle rubs containing methyl salicylate, camphor, or menthol are common causes of emergency vet visits."
+        "a": "Yes. Many muscle rubs contain methyl salicylate, camphor or menthol. Call your vet or an animal poison line if your pet licks some."
       }
     ],
     "sources": [
@@ -325,13 +341,13 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Acne cleansers, toners, and spot treatments", "Wart removers", "Dandruff shampoos"],
     "flags": ["salicylate_hazard", "feline_liver_hazard"],
-    "summary": "High caution / toxic for cats—salicylic acid is closely related to aspirin; cats cannot efficiently metabolize salicylates if they lick leave-on acne treatments or wart creams.",
-    "whyItMatters": "Rinsed face washes carry low incidental risk, but leave-on 2% BHA toners, body lotions, and high-percentage wart removers can poison cats if licked directly off skin or bedding.",
-    "saferAlternatives": ["Azelaic acid or niacinamide serums (still avoid direct pet licking)", "Keep cats away from face/pillows until skincare fully absorbs"],
+    "summary": "Salicylic acid is closely related to aspirin. Cats are much more sensitive to this group than dogs.",
+    "whyItMatters": "Pet Poison Helpline lists acne, wart and callus treatments among the products that can cause aspirin-type poisoning when swallowed. Leave-on products and wart removers carry more risk than a face wash you rinse off.",
+    "saferAlternatives": ["Let leave-on products soak in before contact with pets", "Store wart and acne treatments in a closed cabinet"],
     "faq": [
       {
-        "q": "Can I use a 2% salicylic acid face wash if I own a cat?",
-        "a": "Rinsed cleansers are generally fine if you wash your hands and dry your face well. Avoid letting cats lick leave-on BHA lotions, spot gels, or salicylic acid foot peels."
+        "q": "Can I use a salicylic acid face wash if I own a cat?",
+        "a": "Rinse well and dry your face first. Do not let your cat lick leave-on lotions, spot gels or foot peels."
       }
     ],
     "sources": [
@@ -354,13 +370,13 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Disinfectant sprays & wipes (Dettol, classic Lysol)", "Clove/cinnamon/thyme oils", "Floor washes"],
     "flags": ["phenol_related", "feline_liver_hazard", "oral_burn_risk"],
-    "summary": "Severely toxic to cats—phenolic disinfectants and phenol-rich spice oils (clove, cinnamon, thyme) cause painful chemical tongue burns and liver toxicity in cats.",
-    "whyItMatters": "Phenols (including chloroxylenol/PCMX in Dettol and o-phenylphenol in disinfectants) turn milky in water and stick to paws. Cats lack the glucuronidation enzyme needed to detoxify phenols.",
-    "saferAlternatives": ["Accelerated hydrogen peroxide (Rescue Disinfectant)", "Hypochlorous acid (Force of Nature)", "Unscented dish soap and hot water"],
+    "summary": "Phenol disinfectants are highly toxic to cats and can burn skin, eyes and mouths.",
+    "whyItMatters": "Cats lack enough of the liver enzyme that breaks down phenols and cresols, so these chemicals can build up in the body. The Merck Veterinary Manual says phenol-based disinfectants are best avoided in homes with cats. Chloroxylenol (PCMX) belongs to the same family.",
+    "saferAlternatives": ["A disinfectant without phenols or quats", "Dish soap and hot water for everyday cleaning"],
     "faq": [
       {
-        "q": "Are Polyphenols or Tocopherol (Vitamin E) toxic phenols?",
-        "a": "No. Antioxidant polyphenols and tocopherol are completely different from corrosive disinfectant phenols like o-phenylphenol or chloroxylenol. PetCheck excludes them to prevent false alarms."
+        "q": "Are polyphenols or tocopherol (vitamin E) the same as these phenols?",
+        "a": "No. They are different compounds from disinfectant phenols such as cresol or chloroxylenol, so PetCheck does not flag them."
       }
     ],
     "sources": [
@@ -371,6 +387,10 @@
       {
         "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
         "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      },
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -386,13 +406,13 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Disinfecting wipes (Lysol, Clorox wipes)", "Antibacterial floor cleaners", "Fabric refresher sprays"],
     "flags": ["oral_burn_risk", "paw_transfer_hazard"],
-    "summary": "Major cause of painful tongue/mouth ulcers in cats—quaternary ammonium disinfectants ('quats') leave residue on floors and counters that pets lick off their paws.",
-    "whyItMatters": "Even 'bleach-free' disinfecting wipes usually rely on benzalkonium chloride or DDAC. When cats walk on damp treated surfaces and groom, quats cause corrosive oral ulceration, hypersalivation, fever, and refusal to eat.",
-    "saferAlternatives": ["Rescue (accelerated hydrogen peroxide)", "Force of Nature (hypochlorous acid)", "If using quats, rinse surface with plain water and dry completely before pet access"],
+    "summary": "Quats can burn any tissue they touch. Cats are especially sensitive, even at very low concentrations.",
+    "whyItMatters": "Quats are found in some disinfecting wipes and sprays. Pets can pick them up on their paws and swallow them while grooming. Cationic detergents, the group quats belong to, can cause drooling, vomiting, mouth and throat ulcers, and fever.",
+    "saferAlternatives": ["A disinfectant without quats or phenols", "If you use quats, rinse with plain water and let the surface dry before pets return"],
     "faq": [
       {
         "q": "Are bleach-free disinfecting wipes safe for cats?",
-        "a": "Usually not without rinsing. Most bleach-free wipes use quaternary ammonium compounds (benzalkonium chloride), which are notorious for burning cats' tongues if they walk on damp surfaces and groom."
+        "a": "Check the active ingredient. Many use quats such as benzalkonium chloride. Keep pets away while surfaces are wet, and throw used wipes in a covered bin."
       }
     ],
     "sources": [
@@ -403,6 +423,10 @@
       {
         "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
         "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      },
+      {
+        "title": "ASPCA: Household Products and Cleaning Agents",
+        "url": "https://www.aspca.org/news/pet-poisons-be-mindful-these-household-products-and-cleaning-agents"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -418,13 +442,13 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Undiluted spills & fumes", "Freshly mopped floors", "Litter box cleaning (NEVER mix with cat urine ammonia!)"],
     "flags": ["fume_hazard", "ammonia_reaction_risk"],
-    "summary": "Caution: Corrosive when undiluted and releases toxic chloramine gas if mixed with cat urine (ammonia). Properly diluted bleach (1:32) is usable only if thoroughly rinsed and ventilated.",
-    "whyItMatters": "Cats are oddly attracted to the scent of bleach and may roll on or lick recently bleached floors. Worse, pouring bleach into a soiled litter box reacts with ammonia in urine to create dangerous chloramine fumes.",
-    "saferAlternatives": ["Unscented enzymatic cleaner for urine/litter boxes", "Accelerated hydrogen peroxide (Rescue)", "Plain hot soapy water for litter trays"],
+    "summary": "Bleach can irritate or burn. Diluted, rinsed and aired out, it is not expected to harm pets.",
+    "whyItMatters": "Walking through regular bleach can irritate a pet's skin, and licking it off can cause vomiting. Concentrated bleach can cause chemical burns. Mixing bleach with ammonia makes toxic chloramine gas, and urine contains ammonia.",
+    "saferAlternatives": ["Hot soapy water for litter trays", "An unscented enzyme cleaner for urine"],
     "faq": [
       {
-        "q": "Why should you never use bleach to clean a cat litter box?",
-        "a": "Cat urine contains ammonia; mixing bleach with ammonia generates toxic chloramine gas that damages both human and feline lungs."
+        "q": "Can I clean a litter box with bleach?",
+        "a": "Empty and wash it with soapy water first, because bleach and ammonia make a toxic gas. If you then use properly diluted bleach, rinse well and let it air out."
       }
     ],
     "sources": [
@@ -435,6 +459,10 @@
       {
         "title": "Merck Veterinary Manual: Household Cleaners and Personal Care Products",
         "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals"
+      },
+      {
+        "title": "ASPCA: Household Products and Cleaning Agents",
+        "url": "https://www.aspca.org/news/pet-poisons-be-mindful-these-household-products-and-cleaning-agents"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -451,9 +479,9 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Semi-moist human/dog snacks", "Vape liquids", "Leave-on topical foams (like minoxidil carrier)", "Pet-unsafe antifreeze"],
     "flags": ["fda_banned_in_cat_food", "heinz_body_anemia"],
-    "summary": "Banned by the FDA in cat food—propylene glycol damages feline red blood cells (Heinz body anemia) when ingested, though tolerated in small amounts by dogs.",
-    "whyItMatters": "Even though propylene glycol is marketed as 'safer antifreeze' compared to deadly ethylene glycol, it still causes oxidative red blood cell damage in cats and should never be ingested via semi-moist treats, flavored syrups, or licked topical foams.",
-    "saferAlternatives": ["Vegetable glycerin (Glycerin) in treats", "Propylene-glycol-free cat treats", "Keep vape juice and semi-moist dog chews away from cats"],
+    "summary": "US rules do not allow propylene glycol in cat food. Repeated small amounts can cause severe anemia in cats.",
+    "whyItMatters": "A single small amount from a cosmetic or prepared food is generally considered safe for pets. Antifreeze with a high concentration is dangerous and can quickly cause sedation, stumbling and seizures.",
+    "saferAlternatives": ["Cat treats without propylene glycol", "Keep vape liquid and antifreeze locked away"],
     "faq": [
       {
         "q": "Is Butylene Glycol or Caprylyl Glycol the same as Propylene Glycol?",
@@ -464,6 +492,10 @@
       {
         "title": "Pet Poison Helpline: Propylene Glycol",
         "url": "https://www.petpoisonhelpline.com/poison/propylene-glycol/"
+      },
+      {
+        "title": "US Code of Federal Regulations: Propylene Glycol in Cat Food",
+        "url": "https://www.ecfr.gov/current/title-21/section-589.1001"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -480,9 +512,9 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Garage leaks", "Snow globes", "Brake & radiator fluids"],
     "flags": ["veterinary_emergency", "feline_fatal_trace", "canine_fatal_trace"],
-    "summary": "Lethal veterinary emergency for both cats and dogs—just a single teaspoon can cause irreversible acute kidney failure in a cat.",
-    "whyItMatters": "Ethylene glycol tastes sweet to pets and rapidly metabolizes into calcium oxalate crystals that destroy kidneys within hours. Immediate veterinary antidote administration is essential.",
-    "saferAlternatives": ["Store all automotive fluids sealed off the floor", "Clean garage spills immediately and check snow globes for leaks"],
+    "summary": "The main ingredient in many antifreezes. A small amount can kill a cat or dog if treatment is delayed.",
+    "whyItMatters": "Antifreeze can taste sweet to pets. The body turns ethylene glycol into compounds that damage the kidneys. An antidote exists, but it has to be given early, so call a vet at once.",
+    "saferAlternatives": ["Store car fluids sealed and off the floor", "Clean up garage leaks and spills immediately"],
     "faq": [
       {
         "q": "Is PEG (Polyethylene Glycol) the same as Ethylene Glycol?",
@@ -493,6 +525,10 @@
       {
         "title": "Merck Veterinary Manual: Ethylene Glycol Toxicosis",
         "url": "https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals"
+      },
+      {
+        "title": "Pet Poison Helpline: Antifreeze",
+        "url": "https://www.petpoisonhelpline.com/poison/antifreeze/"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -508,13 +544,13 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Licking mineral sunscreens", "Eating diaper rash creams (Desitin, Butt Paste)", "Calamine lotion"],
     "flags": ["ingestion_hazard", "hemolytic_anemia_risk"],
-    "summary": "Toxic if licked or ingested—common in mineral sunscreens and diaper rash ointments; causes severe stomach irritation and hemolytic anemia in dogs and cats.",
-    "whyItMatters": "Dogs love the greasy taste of diaper rash cream and mineral sunscreen. While topical human use is fine, never apply human zinc oxide sunscreen to a dog's nose or let pets lick freshly applied tubes.",
-    "saferAlternatives": ["Vet-formulated zinc-free dog sunscreen (e.g., Epi-Pet)", "UV-protective pet shirts and shade", "Keep diaper cream tubes strictly out of pet reach"],
+    "summary": "Swallowing zinc oxide creams, such as diaper rash cream, can cause zinc poisoning.",
+    "whyItMatters": "Zinc poisoning can destroy red blood cells and damage the liver, kidneys and heart. Signs include vomiting, weakness, pale gums and dark urine. Eating from a tube is a bigger concern than a trace on your skin.",
+    "saferAlternatives": ["Shade or a sun shirt for your dog", "Ask your vet for a sunscreen made for pets", "Keep cream tubes in a closed cabinet"],
     "faq": [
       {
-        "q": "Can I put human mineral sunscreen on my dog's pink nose?",
-        "a": "No. Dogs immediately lick their noses, and ingesting zinc oxide or salicylate sunscreens can cause GI upset or zinc toxicity. Use an FDA-compliant pet sunscreen instead."
+        "q": "Can I put human mineral sunscreen on my dog's nose?",
+        "a": "Ask your vet for a pet sunscreen instead. Dogs lick their noses, and zinc oxide should not be swallowed."
       }
     ],
     "sources": [
@@ -581,19 +617,23 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Luxury candles & diffusers", "Perfumes & hair oils", "Bath salts"],
     "flags": ["terpene_rich", "feline_liver_hazard"],
-    "summary": "Toxic to both cats and dogs—frequently used in floral candles, perfumes, and aromatherapy blends; can cause respiratory distress, vomiting, and weakness.",
-    "whyItMatters": "Ylang ylang contains concentrated linalool, geraniol, and benzyl benzoate. Diffusing it in poorly ventilated rooms exposes pets continuously via inhalation and fur deposition.",
-    "saferAlternatives": ["Unscented soy or beeswax candles", "Electric flameless LED candles", "Open windows + HEPA filtration"],
+    "summary": "Ylang ylang oil is known to poison cats. Keep concentrated oil away from dogs too.",
+    "whyItMatters": "Signs of essential oil poisoning in cats can include drooling, vomiting, tremors, wobbliness and breathing trouble. They depend on the oil and the dose.",
+    "saferAlternatives": ["Unscented candles", "Flameless LED candles", "Open windows"],
     "faq": [
       {
-        "q": "Are ylang ylang candles safe if burned in another room?",
-        "a": "Avoid burning essential-oil-heavy candles in small apartments with cats; VOCs and oil droplets travel through HVAC vents and settle on soft surfaces."
+        "q": "Are ylang ylang candles safe if I burn them in another room?",
+        "a": "A candle mainly risks irritating the airways. Spilled or swallowed oil is more serious. Avoid strong scents if your cat has asthma."
       }
     ],
     "sources": [
       {
         "title": "Pet Poison Helpline: Essential Oils and Cats",
         "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      },
+      {
+        "title": "ASPCA: Essential Oils and Pets",
+        "url": "https://www.aspca.org/news/latest-home-trend-harmful-your-pets-what-you-need-know"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -609,13 +649,13 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Vapor rubs (Vicks)", "Medicated lip balms (Carmex)", "Anti-itch creams & mothballs"],
     "flags": ["neurotoxin_risk", "veterinary_emergency"],
-    "summary": "Toxic to cats and dogs—found in medicated lip balms, vapor rubs, and anti-itch lotions; rapidly absorbed through skin or ingestion and can trigger seizures.",
-    "whyItMatters": "Pets often lick medicated lip balms or chest rubs off their owners' faces or hands. Camphor is a potent neurotoxin for small animals.",
-    "saferAlternatives": ["Plain petroleum jelly or unscented shea butter lip balm", "Keep medicated balms capped in drawers"],
+    "summary": "Camphor is absorbed through the skin and should never be put on dogs or cats.",
+    "whyItMatters": "It is found in Vicks VapoRub, Tiger Balm, Carmex and Campho-Phenique. Signs include skin irritation, vomiting, diarrhea and low energy. Large amounts can cause seizures and, rarely, death.",
+    "saferAlternatives": ["Plain petroleum jelly or unscented lip balm", "Keep medicated balms in a drawer"],
     "faq": [
       {
-        "q": "Is Carmex lip balm safe if my cat or dog licks my lips?",
-        "a": "No. Classic Carmex contains camphor, menthol, and salicylic acid—all unsafe for pets to ingest."
+        "q": "Is Carmex safe if my cat or dog licks my lips?",
+        "a": "It is best avoided. Pet Poison Helpline lists Carmex among products that contain camphor. Call for advice if your pet eats more than a trace."
       }
     ],
     "sources": [
@@ -669,19 +709,23 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Licking arthritis gel (Voltaren) off hands, knees, or ankles"],
     "flags": ["veterinary_emergency", "kidney_ulcer_hazard"],
-    "summary": "Toxic to cats and dogs—prescription and OTC arthritis gels like Voltaren (diclofenac) and flurbiprofen can cause severe stomach ulcers and acute kidney failure if licked.",
-    "whyItMatters": "FDA reports highlight cases of cats developing fatal kidney failure solely from licking human skin or bedding contaminated with topical flurbiprofen or diclofenac pain creams.",
-    "saferAlternatives": ["Wash hands thoroughly after applying pain gels", "Wear long sleeves/pants over treated joints until washed off"],
+    "summary": "Pain gels and creams with diclofenac or flurbiprofen can cause stomach ulcers and kidney failure in pets.",
+    "whyItMatters": "The FDA received reports of cats in two homes that became ill or died after their owners used creams containing flurbiprofen on themselves. It says even a very small exposure could be life-threatening.",
+    "saferAlternatives": ["Ask your doctor whether to cover the treated area", "Wash your hands, and throw away or clean applicators", "Keep residue off bedding, carpet and furniture"],
     "faq": [
       {
         "q": "Is Voltaren gel toxic to cats if they lick my hands?",
-        "a": "Yes. Diclofenac is an NSAID that can cause kidney injury and GI ulceration in cats and dogs even in small doses."
+        "a": "It can be. Voltaren contains diclofenac, a human NSAID that can be extremely dangerous to pets. Wash your hands after use and call your vet if your cat licks any."
       }
     ],
     "sources": [
       {
         "title": "Pet Poison Helpline: NSAIDs",
         "url": "https://www.petpoisonhelpline.com/poison/nsaids/"
+      },
+      {
+        "title": "FDA: Pets and Topical Pain Medicines With Flurbiprofen",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/fda-consumer-advice-pet-exposure-prescription-topical-pain-medications-containing-flurbiprofen"
       }
     ],
     "sourcesCheckedAt": "2026-12-22"
@@ -768,13 +812,13 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Food ingestion", "Cocoa bean garden mulch", "Caffeinated eye creams/scrubs licked by pets"],
     "flags": ["methylxanthine_hazard", "veterinary_emergency"],
-    "summary": "Toxic to dogs and cats—methylxanthines (theobromine & caffeine) cause racing heart rate, vomiting, tremors, and seizures.",
-    "whyItMatters": "Baking chocolate, dark chocolate, and cocoa mulch carry the highest theobromine concentration. Also keep caffeinated coffee scrubs and dark-chocolate-scented balms away from pets who like to lick.",
-    "saferAlternatives": ["Carob (dog-safe chocolate substitute)", "Plain pumpkin or peanut butter treats (xylitol-free)"],
+    "summary": "Theobromine and caffeine can cause vomiting, a racing heart, tremors and seizures in dogs and cats.",
+    "whyItMatters": "Chocolate contains both. Cocoa mulch has also caused deaths. A lick or two of coffee is unlikely to poison most pets, but coffee grounds, tea bags and caffeine pills can.",
+    "saferAlternatives": ["Treats made for dogs", "Keep coffee grounds, tea bags and chocolate out of reach"],
     "faq": [
       {
-        "q": "Is Carob safe for dogs?",
-        "a": "Yes! Carob is naturally free of both theobromine and caffeine, making it a safe chocolate alternative in dog bakeries."
+        "q": "My dog ate chocolate. What should I do?",
+        "a": "Call your vet or an animal poison line with your dog's weight, the type of chocolate and the amount. Dark and baking chocolate are the most concentrated."
       }
     ],
     "wordAliases": ["chocolate", "coffee", "espresso", "cocoa", "cacao"],
@@ -806,15 +850,22 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Plug-in air fresheners", "Scented candles & fabric sprays", "Laundry sheets & scented litter"],
     "flags": ["respiratory_irritant", "asthma_trigger"],
-    "summary": "Caution: 'Fragrance/Parfum' can legally hide dozens of undisclosed essential oils, terpenes, and phthalates—a leading trigger for feline asthma and pet skin irritation.",
-    "whyItMatters": "Cats and dogs have vastly more sensitive olfactory and respiratory systems than humans. Aerosolized plug-ins and heavily perfumed fabric sprays frequently trigger coughing, wheezing, and sneezing in cats.",
-    "saferAlternatives": ["100% fragrance-free cleaners and laundry detergent", "Unscented clumping or tofu cat litter", "True HEPA + activated carbon air purifier"],
+    "summary": "‘Fragrance’ can stand for many undisclosed scent ingredients. Strong scents can irritate some cats' airways.",
+    "whyItMatters": "Inhaling strong fragrances can give some cats watery eyes, drooling, vomiting or trouble breathing. Cats with asthma or allergies are at greater risk. If your cat reacts, move it to fresh air and call a vet if the signs do not clear quickly.",
+    "saferAlternatives": ["Fragrance-free cleaner and laundry detergent", "Unscented cat litter", "An air purifier"],
     "faq": [
       {
-        "q": "Are scented plug-ins like Glade or Bath & Body Works Wallflowers safe for cats?",
-        "a": "Vets strongly advise avoiding plug-in air fresheners around cats. Continuous low-level aerosolized fragrance oils irritate feline airways and settle on fur."
+        "q": "Are scented plug-ins safe around cats?",
+        "a": "The main risk is irritated airways. The oil is more dangerous if it spills on your cat or is swallowed, so keep refills out of reach and avoid plug-ins if your cat has asthma."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Essential Oils and Cats",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/essential-oils-cats/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "glycol-ethers-butoxyethanol",
@@ -823,13 +874,13 @@
     "casNumbers": ["111-76-2"],
     "aliases": ["2-butoxyethanol", "ethylene glycol monobutyl ether", "butyl cellosolve", "glycol ether"],
     "category": "Cleaner / Disinfectant",
-    "catRisk": "toxic",
+    "catRisk": "caution",
     "dogRisk": "caution",
     "exposureRoutes": ["Glass cleaners", "Heavy-duty kitchen degreasers", "All-purpose sprays"],
     "flags": ["feline_blood_hazard", "inhalation_irritant"],
-    "summary": "Unsafe around cats—a harsh solvent found in some glass cleaners and degreasers that absorbs through skin and lungs and can irritate airways and red blood cells.",
-    "whyItMatters": "Glycol ether sprays linger in the air and on countertops where cats jump. Switching to plant-based unscented glass cleaners or plain vinegar/water eliminates this solvent risk.",
-    "saferAlternatives": ["Microfiber cloth + plain water or diluted distilled vinegar", "Hypochlorous acid glass/surface spray"],
+    "summary": "A solvent in some glass cleaners and degreasers. We found no veterinary source on its risk to cats or dogs.",
+    "whyItMatters": "It broke down red blood cells in rats and mice, but this effect varies a lot between species. Until there is better evidence for pets, keep them away until surfaces are dry.",
+    "saferAlternatives": ["A microfiber cloth and plain water", "Glass cleaner without glycol ethers"],
     "faq": [
       {
         "q": "Where is 2-butoxyethanol commonly found?",
@@ -844,19 +895,30 @@
     "casNumbers": ["1336-21-6", "7664-41-7"],
     "aliases": ["ammonia", "aqua ammonia", "ammonium hydroxide"],
     "category": "Cleaner / Disinfectant",
-    "catRisk": "toxic",
+    "catRisk": "caution",
     "dogRisk": "caution",
     "exposureRoutes": ["Window cleaners", "Oven/floor cleaners", "Fumes"],
     "flags": ["fume_hazard", "respiratory_irritant"],
-    "summary": "Toxic fumes and strong irritant—ammonia burns pet airways and eyes, smells like urine (encouraging indoor marking), and forms deadly gas if combined with bleach.",
-    "whyItMatters": "Even ammonia-based glass cleaners can irritate a cat's nose and lungs. Never use ammonia near litter boxes or any surface previously cleaned with bleach.",
-    "saferAlternatives": ["Ammonia-free glass cleaner", "Plain water + microfiber cloth", "Enzymatic odor eliminator"],
+    "summary": "Ammonia fumes can irritate airways and eyes, and mixing it with bleach makes a toxic gas.",
+    "whyItMatters": "Chloramine gas, made when bleach and ammonia mix, is corrosive to the lungs. Keep pets out of the room and open a window when you use an ammonia cleaner.",
+    "saferAlternatives": ["Ammonia-free glass cleaner", "Plain water and a microfiber cloth"],
     "faq": [
       {
-        "q": "Why do pets sometimes pee where I cleaned with ammonia?",
-        "a": "Ammonia smells chemically similar to urine, which can actually trigger cats and dogs to remark the same spot."
+        "q": "Should I clean pet urine with ammonia?",
+        "a": "No. Urine already contains ammonia, so the smell may draw your pet back. Use an unscented enzyme cleaner."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      },
+      {
+        "title": "Merck Veterinary Manual: Household Cleaners and Personal Care Products",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "retinol-retinoids",
@@ -869,15 +931,22 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Face/neck anti-aging creams licked by pets", "Chewing prescription tubes"],
     "flags": ["vitamin_a_overload_risk"],
-    "summary": "Caution: Routine human face use is low-risk once absorbed, but do not let cats or dogs lick freshly applied retinol/tretinoin creams or chew prescription tubes (Vitamin A toxicity risk).",
-    "whyItMatters": "Unlike minoxidil, tiny incidental transfer of cosmetic retinol is rarely fatal, but ingesting a prescription tretinoin/adapalene tube can cause vomiting, abdominal pain, and Vitamin A toxicity.",
-    "saferAlternatives": ["Apply retinoids 30+ minutes before bed and avoid letting pets lick your face", "Store prescription tubes in closed cabinets"],
+    "summary": "Forms of vitamin A used in skin creams. Do not let pets lick them or chew the tube.",
+    "whyItMatters": "Large doses of vitamin A can cause vomiting, drowsiness, irritability and peeling skin, and cats are more susceptible than dogs. We found no veterinary source on skin creams specifically, so this rating is a precaution.",
+    "saferAlternatives": ["Let creams soak in before contact with pets", "Store tubes in a closed cabinet"],
     "faq": [
       {
         "q": "Can my cat sleep on my pillow if I wear retinol?",
-        "a": "Wait until retinol absorbs and avoid letting your cat lick your face directly. Unlike minoxidil, dried cosmetic retinol on pillowcases is not linked to fatal cat poisoning, though preventing direct ingestion is still wise."
+        "a": "Let the cream soak in first and do not let your cat lick your face. We found no reports linking dried retinol on bedding to poisoning in cats."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "VCA Animal Hospitals: Vitamin A Poisoning in Cats",
+        "url": "https://vcahospitals.com/know-your-pet/vitamin-a-toxicosis-in-cats"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "hydrogen-peroxide-concentrated",
@@ -890,15 +959,22 @@
     "dogRisk": "caution",
     "exposureRoutes": ["Direct ingestion of concentrated solutions", "Surface disinfection (safe once dry in AHP products)"],
     "flags": ["concentration_dependent"],
-    "summary": "Concentration matters: Accelerated Hydrogen Peroxide (AHP, like Rescue) is the veterinary gold standard for surface disinfection once dry, while undiluted high-strength (>10%) peroxide causes burns.",
-    "whyItMatters": "In properly diluted veterinary disinfectants (0.5% AHP), hydrogen peroxide breaks down harmlessly into water and oxygen. However, never use household peroxide to induce vomiting in cats (causes severe stomach bleeding).",
-    "saferAlternatives": ["Ready-to-use Rescue Disinfectant (0.5% AHP)", "Hypochlorous acid (Force of Nature)"],
+    "summary": "Strength matters: anything above 3% can burn. Never use peroxide to make a cat vomit.",
+    "whyItMatters": "It can irritate skin and eyes and damage the stomach lining. Vets sometimes use the 3% strength to make dogs vomit, but only at the right dose. In cats this can be fatal.",
+    "saferAlternatives": ["Follow the label, and keep pets away until surfaces are dry"],
     "faq": [
       {
-        "q": "Why do vets love Accelerated Hydrogen Peroxide (Rescue) for shelters?",
-        "a": "Unlike quats or phenols, diluted AHP kills tough viruses (including parvovirus and ringworm) while breaking down into water and oxygen with minimal harsh residue."
+        "q": "Can I give my pet hydrogen peroxide to make it vomit?",
+        "a": "Never do this to a cat. For a dog, call your vet or a poison line first, because it is only safe in specific cases and at the correct dose."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "Pet Poison Helpline: Household cleaners (bleach, quats, phenols)",
+        "url": "https://www.petpoisonhelpline.com/uncategorized/stopbleachingfido/"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "hypochlorous-acid",
@@ -910,16 +986,23 @@
     "catRisk": "safe",
     "dogRisk": "safe",
     "exposureRoutes": ["Surface disinfection", "Veterinary wound care sprays"],
-    "flags": ["vet_preferred", "rinse_free_safe"],
-    "summary": "Pet-safe gold standard—hypochlorous acid is the same gentle antimicrobial molecule produced by white blood cells; widely used in vet wound sprays and pet-safe cleaners like Force of Nature.",
-    "whyItMatters": "When generated at proper neutral/mildly acidic pH (like Force of Nature or Vetericyn), HOCl disinfects surfaces effectively without leaving toxic phenolic, quat, or essential-oil residues.",
+    "flags": ["rinse_free_safe"],
+    "summary": "Used in wound sprays made for animals. VCA Animal Hospitals describes these as generally safe if licked.",
+    "whyItMatters": "That advice covers products made for pets. For a household cleaner, follow the label and keep pets away until the surface is dry.",
     "saferAlternatives": [],
     "faq": [
       {
-        "q": "Is Hypochlorous Acid the same as harsh chlorine bleach?",
-        "a": "No. While both contain chlorine atoms, properly formulated HOCl is non-corrosive, fragrance-free, and safe enough to be used in veterinary eye and wound sprays (such as Vetericyn)."
+        "q": "Is hypochlorous acid the same as bleach?",
+        "a": "No. Household bleach is sodium hypochlorite, which is stronger and more alkaline. Some products contain both, so read the label."
       }
-    ]
+    ],
+    "sources": [
+      {
+        "title": "VCA Animal Hospitals: Hypochlorous Acid Topical",
+        "url": "https://vcahospitals.com/know-your-pet/hypochlorous-acid-hocl-topical"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "glycerin",
@@ -932,8 +1015,8 @@
     "dogRisk": "safe",
     "exposureRoutes": ["Pet shampoos", "Human lotions", "Dental chews"],
     "flags": ["pet_safe_humectant"],
-    "summary": "Safe humectant for cats and dogs—commonly used in gentle pet shampoos, paw balms, and moisture-retaining treats as a safe alternative to propylene glycol.",
-    "whyItMatters": "Glycerin draws moisture into skin without irritating paws or stressing feline livers. (Very large oral doses can cause mild loose stools, as with any sugar alcohol.)",
+    "summary": "A common moisturizer in pet shampoos, balms and treats, considered low risk.",
+    "whyItMatters": "It is not the same as propylene glycol, which is not allowed in cat food. A large amount swallowed may cause loose stools.",
     "saferAlternatives": [],
     "faq": []
   },
@@ -948,8 +1031,8 @@
     "dogRisk": "safe",
     "exposureRoutes": ["Soothing pet shampoos", "Skin barrier creams"],
     "flags": ["vet_preferred", "soothing_safe"],
-    "summary": "Vet-recommended, gentle skin soother safe for both cats and dogs—ideal for dry, itchy, or allergy-prone skin.",
-    "whyItMatters": "Colloidal oatmeal forms a calming protective film on irritated skin without relying on fragrance oils or harsh detergents.",
+    "summary": "Finely ground oats, common in pet shampoos for dry or itchy skin. Considered low risk.",
+    "whyItMatters": "Oatmeal shampoos can still contain fragrance or essential oils, so check the rest of the label. Ask your vet if itching continues.",
     "saferAlternatives": [],
     "faq": []
   },
@@ -970,7 +1053,7 @@
     "faq": [
       {
         "q": "Why is aloe listed in pet shampoos if aloe plants are toxic to cats?",
-        "a": "The toxic saponins and aloin live in the yellow latex beneath the raw plant's skin. Purified inner-leaf gel used in reputable pet shampoos removes that latex."
+        "a": "The ASPCA lists the plant as toxic but says the gel is considered edible. Pet shampoos normally use the gel, but labels do not always say so."
       }
     ],
     "sources": [
@@ -992,8 +1075,8 @@
     "dogRisk": "safe",
     "exposureRoutes": ["Pet food preservative", "Paw balms & lotions"],
     "flags": ["pet_safe_antioxidant"],
-    "summary": "Safe antioxidant and natural preservative widely used in cat/dog food, paw balms, and gentle human moisturizers.",
-    "whyItMatters": "Despite ending in '-ol', tocopherol is Vitamin E—not a toxic disinfectant phenol.",
+    "summary": "An antioxidant used in pet food, balms and lotions. Considered low risk.",
+    "whyItMatters": "The name ends in ‘-ol’, but it is not a disinfectant phenol.",
     "saferAlternatives": [],
     "faq": []
   },
@@ -1024,10 +1107,17 @@
     "dogRisk": "safe",
     "exposureRoutes": ["Pet-safe cleaners", "Gentle pet shampoos", "Fragrance-free soaps"],
     "flags": ["pet_safe_surfactant"],
-    "summary": "Gentle, biodegradable sugar-derived cleansers widely favored in fragrance-free pet shampoos and pet-safe surface cleaners.",
-    "whyItMatters": "Unlike quats or harsh glycol ethers, mild glucosides lift grease without leaving corrosive chemical residue on paws.",
+    "summary": "Mild, plant-derived cleaning agents found in pet shampoos and fragrance-free cleaners.",
+    "whyItMatters": "Non-ionic cleaning agents like these usually cause only mild stomach or eye irritation. Rinse shampoo out fully before your cat grooms.",
     "saferAlternatives": [],
-    "faq": []
+    "faq": [],
+    "sources": [
+      {
+        "title": "Merck Veterinary Manual: Household Cleaners and Personal Care Products",
+        "url": "https://www.merckvetmanual.com/toxicology/toxicoses-from-household-hazards/toxicoses-from-household-cleaners-and-personal-care-products-in-animals"
+      }
+    ],
+    "sourcesCheckedAt": "2026-12-22"
   },
   {
     "slug": "sodium-hyaluronate-squalane",
@@ -1040,8 +1130,8 @@
     "dogRisk": "safe",
     "exposureRoutes": ["Basic fragrance-free human moisturizers & paw balms"],
     "flags": ["low_risk_skincare_base"],
-    "summary": "Gentle, non-toxic skincare base ingredients—generally safe around pets in standard fragrance-free moisturizers (still discourage heavy licking of human lotions).",
-    "whyItMatters": "If your cat likes to rub against your face, choosing minimalist moisturizers built on hyaluronic acid, ceramides, squalane, or shea butter avoids toxic actives and essential oils.",
+    "summary": "Common moisturizer ingredients considered low risk around pets.",
+    "whyItMatters": "The rest of the formula matters more, so scan the full label. Do not let pets lick large amounts of any lotion.",
     "saferAlternatives": [],
     "faq": []
   },
@@ -1258,7 +1348,7 @@
     "dogRisk": "toxic",
     "exposureRoutes": ["Licking treated skin", "Chewing a tube of psoriasis cream"],
     "flags": ["veterinary_emergency"],
-    "summary": "A psoriasis medicine related to vitamin D. Even a lick can cause severe electrolyte changes, kidney failure and death.",
+    "summary": "A psoriasis medicine that acts like vitamin D. Even a lick can lead to kidney failure and death.",
     "whyItMatters": "Small ingestions can lead to severe, long-lasting electrolyte disturbance and kidney failure in companion animals.",
     "saferAlternatives": ["Ask your doctor about options if a pet licks your skin", "Cover treated skin and keep tubes in a closed cabinet"],
     "faq": [

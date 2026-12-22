@@ -24,7 +24,7 @@ export async function generateMetadata({
 
   return pageMetadata({
     title: `Is ${brand.name} Safe for Cats & Dogs? (2026 Ingredient Check)`,
-    description: `${brand.summary} Check ${brand.name}'s cat safety, dog safety, watch-out SKUs, and fragrance-free alternatives.`,
+    description: `${brand.summary} See what to watch for and which versions suit homes with pets.`,
     path: `/brands/${brand.slug}/`,
   });
 }
@@ -131,7 +131,7 @@ export default async function BrandDetailPage({
           </div>
         </div>
 
-        <SourcesBlock unverifiedNote="These brand notes are our own reading of published product information. We have not matched them to a veterinary source or confirmed the current formula, so scan the ingredient list on your bottle." />
+        <SourcesBlock sources={brand.sources} checkedAt={brand.sourcesCheckedAt} unverifiedNote="These brand notes are our own reading of published product information. We have not matched them to a veterinary source or confirmed the current formula, so scan the ingredient list on your bottle." />
 
         {/* Scanner CTA */}
         <div className="mt-7 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-sage-200 bg-sage-50/70 p-5">

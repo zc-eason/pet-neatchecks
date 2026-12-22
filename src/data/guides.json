@@ -187,35 +187,47 @@
   },
   {
     "slug": "best-pet-safe-cleaners-candles-2026",
-    "title": "Pet-Safer Cleaners, Disinfectants & Household Switches (2026)",
-    "description": "Ditch tongue-burning quats, phenols, and toxic essential oil sprays. Compare cleaners made without them for homes with cats and dogs.",
+    "title": "Safer Cleaners for Homes With Cats and Dogs (2026)",
+    "description": "Four cleaners to compare for homes with cats and dogs, what we checked on each one, and how to clean safely around pets.",
     "publishedAt": "2026-12-22",
     "updatedAt": "2026-12-22",
     "readTimeMinutes": 6,
     "tag": "Buyer Guide",
     "sections": [
       {
-        "heading": "What Makes a Household Cleaner Truly Cat- and Dog-Safe?",
+        "heading": "What to Avoid in a Household Cleaner",
         "paragraphs": [
-          "Front-of-bottle claims like 'natural', 'plant-derived', or 'pet-friendly' are not strict veterinary standards. A genuinely pet-safe everyday cleaner avoids four major hazard groups: quaternary ammonium compounds (quats/benzalkonium chloride), phenols (o-phenylphenol, thymol, pine oil), essential oils/limonene, and harsh ammonia/glycol ethers."
-        ]
-      },
-      {
-        "heading": "4 Cleaning Systems to Compare",
-        "paragraphs": [
-          "Whether you need hospital-grade viral disinfection or simple unscented floor mopping, these four are made without quats, phenols or added fragrance. We chose them from published product information; no vet has reviewed or endorsed this list:"
+          "‘Natural’ and ‘pet-friendly’ are not strict veterinary standards, so check the ingredients. For homes with pets, and above all with cats, avoid these:"
         ],
         "bullets": [
-          "Force of Nature (Best Everyday Disinfectant): Generates gentle, rinse-free Hypochlorous Acid (HOCl) with zero fragrances or quats.",
-          "Rescue Disinfectant (Best for Disinfecting): Accelerated Hydrogen Peroxide marketed to clinics and shelters; kills tough pathogens like parvovirus and breaks down into water and oxygen.",
-          "Branch Basics Concentrate (Best Unscented Multi-Purpose & Floors): 100% fragrance-free plant surfactants with zero essential oils—ideal for floors where cats groom their paws.",
-          "Seventh Generation Free & Clear (Best Budget Supermarket Pick): Easy-to-find unscented dish, laundry, and surface formulas (just skip their scented or thymol botanical versions)."
+          "Quats, such as benzalkonium chloride: they can burn tissue, and cats are especially sensitive.",
+          "Phenols and pine oil: highly toxic to cats.",
+          "Essential oils, including citrus, peppermint, eucalyptus and tea tree.",
+          "Ammonia mixed with bleach: this makes a toxic gas."
         ]
       },
       {
-        "heading": "Safe Habits Even With Pet-Safe Products",
+        "heading": "Four Cleaners to Compare",
         "paragraphs": [
-          "Keep pets out of the room while spraying or mopping until surfaces are completely dry, store concentrated refills in closed cabinets, and always paste any new cleaner's full ingredient deck into PetCheck before switching brands."
+          "We chose these from published product information. We have not tested them, and no vet has reviewed this list:"
+        ],
+        "bullets": [
+          "Force of Nature: a hypochlorous acid disinfectant you make at home from water, salt and vinegar.",
+          "Rescue: a hydrogen peroxide disinfectant sold to vet clinics and shelters. The ready-to-use version is 0.5%.",
+          "Branch Basics Concentrate: seven listed ingredients and no fragrance. It cleans but does not disinfect.",
+          "Seventh Generation Free & Clear All-Purpose Cleaner: the easiest to find. It lists no fragrance or essential oils."
+        ]
+      },
+      {
+        "heading": "How to Clean Safely Around Pets",
+        "paragraphs": [
+          "Even a mild cleaner can upset a pet's stomach, so a few habits help:"
+        ],
+        "bullets": [
+          "Keep pets out of the room until surfaces are dry.",
+          "Empty mop buckets and put used wipes in a covered bin.",
+          "If you use bleach, dilute it, rinse well and air out the room.",
+          "Store concentrates in a closed cabinet."
         ]
       }
     ],
@@ -231,6 +243,26 @@
       {
         "title": "Merck Veterinary Manual: Phenols and Related Compounds",
         "url": "https://www.merckvetmanual.com/pharmacology/antiseptics-and-disinfectants/phenols-and-related-compounds-as-antiseptics-and-disinfectants-in-animal-care"
+      },
+      {
+        "title": "ASPCA: Household Products and Cleaning Agents",
+        "url": "https://www.aspca.org/news/pet-poisons-be-mindful-these-household-products-and-cleaning-agents"
+      },
+      {
+        "title": "Rescue Ready to Use: safety data sheet",
+        "url": "https://www.rescuedisinfectants.com/resources/rescue-ready-to-use-sds"
+      },
+      {
+        "title": "Branch Basics: The Concentrate ingredients",
+        "url": "https://branchbasics.com/products/the-concentrate"
+      },
+      {
+        "title": "Seventh Generation: Free & Clear All-Purpose Cleaner",
+        "url": "https://www.seventhgeneration.com/all-purpose-cleaner-free-clear"
+      },
+      {
+        "title": "Force of Nature: Is It Safe?",
+        "url": "https://www.forceofnatureclean.com/is-force-of-nature-safe"
       }
     ]
   }

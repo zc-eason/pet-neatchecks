@@ -18,22 +18,30 @@ function loadJson(relPath) {
 // Hazards still waiting for a matched source; their pages say "Not Verified".
 // Remove a slug once sources are added. Do not add new entries here.
 const UNSOURCED_HAZARDS = new Set([
-  "synthetic-fragrance-parfum",
   "glycol-ethers-butoxyethanol",
-  "ammonia",
-  "retinol-retinoids",
-  "hydrogen-peroxide-concentrated",
 ]);
 const SOURCE_HOSTS = new Set([
   "www.aspca.org",
   "www.fda.gov",
   "www.merckvetmanual.com",
   "www.petpoisonhelpline.com",
+  "vcahospitals.com",
+  "www.ecfr.gov",
+]);
+// Makers' own pages: fine for what a product contains, not for whether it is safe.
+const PRODUCT_SOURCE_HOSTS = new Set([
+  ...SOURCE_HOSTS,
+  "branchbasics.com",
+  "earthbath.com",
+  "www.cerave.com",
+  "www.forceofnatureclean.com",
+  "www.rescuedisinfectants.com",
+  "www.seventhgeneration.com",
 ]);
 
-function checkSources(label, sources) {
+function checkSources(label, sources, hosts = SOURCE_HOSTS) {
   for (const { title, url } of sources ?? []) {
-    if (!title?.trim() || !URL.canParse(url) || !SOURCE_HOSTS.has(new URL(url).hostname)) {
+    if (!title?.trim() || !URL.canParse(url) || !hosts.has(new URL(url).hostname)) {
       errors.push(`${label}: source must have a title and an approved https URL (${url})`);
     }
   }
@@ -91,6 +99,10 @@ for (const [idx, b] of brands.entries()) {
   if (!SAFETY_STATUSES.has(b.catStatus) || !SAFETY_STATUSES.has(b.dogStatus)) {
     errors.push(`${label}: invalid catStatus/dogStatus`);
   }
+  checkSources(label, b.sources, PRODUCT_SOURCE_HOSTS);
+  if (b.sources?.length && !/^\d{4}-\d{2}-\d{2}$/.test(b.sourcesCheckedAt || "")) {
+    errors.push(`${label}: sourcesCheckedAt must be YYYY-MM-DD`);
+  }
   if (!b.officialUrl?.startsWith("https://")) {
     errors.push(`${label}: officialUrl must start with https://`);
   }
@@ -112,7 +124,7 @@ for (const [idx, g] of guides.entries()) {
   if (!Array.isArray(g.sections) || g.sections.length === 0) {
     errors.push(`${label}: must contain at least 1 section`);
   }
-  checkSources(label, g.sources);
+  checkSources(label, g.sources, PRODUCT_SOURCE_HOSTS);
   if (!g.sources?.length) errors.push(`${label}: guide needs at least one source`);
 }
 

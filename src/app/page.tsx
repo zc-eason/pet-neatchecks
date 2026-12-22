@@ -17,7 +17,7 @@ export const metadata: Metadata = pageMetadata({
 const HOME_FAQS = [
   {
     q: "Why don't human skincare checkers (like INCIDecoder or Yuka) protect my cat or dog?",
-    a: "Human cosmetic apps only evaluate human skin irritation. They will not warn you that topical Minoxidil, Tea Tree Oil, Salicylic Acid, or Zinc Oxide can cause severe veterinary emergencies if your cat or dog licks your skin, hair, or pillowcase.",
+    a: "They rate risks to people. PetCheck looks for ingredients that can harm pets, such as minoxidil, tea tree oil, salicylic acid and zinc oxide.",
   },
   {
     q: "Does PetCheck catch hidden names like Birch Sugar for Xylitol?",
@@ -25,7 +25,7 @@ const HOME_FAQS = [
   },
   {
     q: "Why does PetCheck separate Cats vs. Dogs?",
-    a: "Cats lack key liver glucuronidation enzymes, making essential oils, phenols, permethrin (found in some dog flea drops), and true lilies uniquely lethal to cats. Meanwhile, Xylitol and grapes/tartaric acid are urgent canine hazards.",
+    a: "Their risks differ. Cats lack a liver enzyme that helps clear essential oils and phenols, and permethrin and lilies are especially dangerous to them. Xylitol and grapes are urgent hazards for dogs.",
   },
   {
     q: "Is my pasted ingredient list stored or uploaded?",

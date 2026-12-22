@@ -65,6 +65,8 @@ export interface PetBrandRecord {
   lastVerifiedDate: string;
   officialUrl: string;
   isRecommendedAlternative: boolean;
+  sources?: SourceLink[];
+  sourcesCheckedAt?: string;
 }
 
 export interface GuideSection {

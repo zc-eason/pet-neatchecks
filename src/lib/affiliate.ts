@@ -32,30 +32,30 @@ export interface FeaturedPetPick {
 export const FEATURED_PET_PICKS: FeaturedPetPick[] = [
   {
     brandSlug: "force-of-nature",
-    badge: "Best Everyday Cleaner",
+    badge: "Everyday Cleaner",
     highlight:
-      "EPA-registered hypochlorous acid (HOCl)—zero quats, phenols, or essential oils.",
+      "Hypochlorous acid made at home from water, salt and vinegar. No quats, phenols or fragrance.",
     preferAmazon: true,
   },
   {
     brandSlug: "rescue-disinfectant",
     badge: "Disinfectant Pick",
     highlight:
-      "Accelerated Hydrogen Peroxide kills tough viruses and breaks down to water & oxygen.",
+      "0.5% hydrogen peroxide is the only active ingredient in the ready-to-use spray.",
     preferAmazon: true,
   },
   {
     brandSlug: "seventh-generation-free-and-clear",
-    badge: "Best Budget Unscented",
+    badge: "Budget Unscented",
     highlight:
-      "Widely available Free & Clear dish, laundry, and surface range with zero fragrance.",
+      "The all-purpose cleaner lists no fragrance, essential oils, quats or phenols.",
     preferAmazon: true,
   },
   {
     brandSlug: "branch-basics",
     badge: "Zero-Fragrance Floors",
     highlight:
-      "Plant-based concentrate sold without added fragrance or essential oils.",
+      "Seven listed ingredients, with no fragrance or essential oils.",
     preferAmazon: false,
   },
 ];
