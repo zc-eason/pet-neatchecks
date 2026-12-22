@@ -33,6 +33,8 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  // Proves to Pinterest that we own this site.
+  other: { "p:domain_verify": "c0942d758e3a31df17f49300a3938836" },
 };
 
 export default function RootLayout({
