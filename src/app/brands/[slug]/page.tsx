@@ -8,6 +8,7 @@ import { BRANDS, getBrandBySlug } from "@/lib/data";
 import { PetStatusBadge } from "@/components/StatusBadges";
 import { SaferAlternativesBox } from "@/components/SaferAlternativesBox";
 import { getBrandAmazonUrl, getBrandShopLink } from "@/lib/affiliate";
+import { getNeighbors } from "@/lib/related";
 
 export function generateStaticParams() {
   return BRANDS.map((brand) => ({ slug: brand.slug }));
@@ -40,6 +41,7 @@ export default async function BrandDetailPage({
 
   const shopLink = getBrandShopLink(brand, false);
   const amazonUrl = getBrandAmazonUrl(brand);
+  const moreBrands = getNeighbors(BRANDS, brand.slug, (other) => other.productType);
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -203,6 +205,22 @@ export default async function BrandDetailPage({
           excludeSlug={brand.slug}
           maxItems={3}
         />
+      </section>
+
+      <section className="mt-10">
+        <h2 className="font-serif text-xl font-bold text-ink-900">More Product Checks</h2>
+        <div className="mt-4 grid gap-3 sm:grid-cols-2">
+          {moreBrands.map((other) => (
+            <Link
+              key={other.slug}
+              href={`/brands/${other.slug}/`}
+              className="soft-card rounded-2xl p-4 hover:border-sage-600 transition"
+            >
+              <span className="font-bold text-sm text-ink-900">{other.name}</span>
+              <p className="mt-1 text-xs text-ink-500 line-clamp-2">{other.summary}</p>
+            </Link>
+          ))}
+        </div>
       </section>
     </div>
   );

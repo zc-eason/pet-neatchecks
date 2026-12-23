@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, Sparkles } from "lucide-react";
 import type { PetIngredientRecord } from "@/types";
 import { INGREDIENTS, getIngredientBySlug } from "@/lib/data";
+import { getNeighbors } from "@/lib/related";
 import { RiskBadge } from "@/components/StatusBadges";
 import { EmergencyNotice } from "@/components/EmergencyNotice";
 import { SaferAlternativesBox } from "@/components/SaferAlternativesBox";
@@ -45,9 +46,7 @@ export default async function IngredientDetailPage({
   const item = getIngredientBySlug(slug);
   if (!item) notFound();
 
-  const related = INGREDIENTS.filter(
-    (other) => other.slug !== item.slug && other.category === item.category
-  ).slice(0, 4);
+  const related = getNeighbors(INGREDIENTS, item.slug, (other) => other.category);
 
   const faqJsonLd =
     item.faq.length > 0
@@ -210,7 +209,7 @@ export default async function IngredientDetailPage({
       {related.length > 0 && (
         <section className="mt-10">
           <h2 className="font-serif text-xl font-bold text-ink-900">
-            Related {item.category} Entries
+            Related Ingredients
           </h2>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             {related.map((rel) => (
