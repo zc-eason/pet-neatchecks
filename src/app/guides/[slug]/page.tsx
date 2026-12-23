@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AmazonProductList } from "@/components/AmazonProductList";
 import { EmergencyNotice } from "@/components/EmergencyNotice";
 import { PoisonTimeline } from "@/components/PoisonTimeline";
 import { SourcesBlock } from "@/components/SourcesBlock";
@@ -104,6 +105,18 @@ export default async function GuideDetailPage({
                 </ul>
               )}
               {section.timeline && <PoisonTimeline rows={section.timeline} />}
+              {section.shop && <AmazonProductList products={section.shop} />}
+              {section.links && (
+                <ul className="mt-3 space-y-2 text-sm sm:text-base">
+                  {section.links.map((l) => (
+                    <li key={l.path}>
+                      <Link href={l.path} className="font-semibold text-sage-700 underline underline-offset-2">
+                        {l.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
               {section.image && (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
@@ -138,13 +151,15 @@ export default async function GuideDetailPage({
         </div>
       </article>
 
-      <section className="mt-10">
-        <SaferAlternativesBox
-          eyebrow="Editor Picks"
-          heading="Fragrance-Free Household Cleaning Options"
-          maxItems={4}
-        />
-      </section>
+      {!guide.hidePicks && (
+        <section className="mt-10">
+          <SaferAlternativesBox
+            eyebrow="Editor Picks"
+            heading="Fragrance-Free Household Cleaning Options"
+            maxItems={4}
+          />
+        </section>
+      )}
     </div>
   );
 }

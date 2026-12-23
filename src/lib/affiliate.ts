@@ -68,6 +68,14 @@ export function buildAmazonSearchUrl(query: string): string {
   return `https://www.amazon.com/s?${params.toString()}`;
 }
 
+/** Adds our tag to an Amazon product page. Null when the URL is anything else. */
+export function getAmazonProductUrl(sourceUrl: string): string | null {
+  const url = new URL(sourceUrl);
+  if (url.hostname !== "www.amazon.com" || !url.pathname.startsWith("/dp/")) return null;
+  if (AMAZON_ASSOCIATE_TAG) url.searchParams.set("tag", AMAZON_ASSOCIATE_TAG);
+  return url.toString();
+}
+
 export function getBrandShopLink(
   brand: Pick<PetBrandRecord, "slug" | "name" | "officialUrl">,
   preferAmazon = true

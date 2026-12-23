@@ -76,6 +76,10 @@ export interface GuideSection {
   timeline?: { name: string; pet: string; time: string; then: string; path?: string }[];
   /** A Pin from public/pins, shown for readers to save. */
   image?: { src: string; alt: string };
+  /** Amazon product pages whose active ingredients we read. */
+  shop?: { name: string; note: string; url: string }[];
+  /** Pages on this site worth opening next. */
+  links?: { label: string; path: string }[];
 }
 
 export interface GuideRecord {
@@ -88,6 +92,8 @@ export interface GuideRecord {
   tag: string;
   /** Show the poison lines above the article text. */
   emergency?: boolean;
+  /** Leave out the cleaning picks when the guide has its own product list. */
+  hidePicks?: boolean;
   sections: GuideSection[];
   sources?: SourceLink[];
 }

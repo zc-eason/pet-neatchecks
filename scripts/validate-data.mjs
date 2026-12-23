@@ -27,6 +27,8 @@ const SOURCE_HOSTS = new Set([
   "www.petpoisonhelpline.com",
   "vcahospitals.com",
   "www.ecfr.gov",
+  "www.epa.gov",
+  "pubmed.ncbi.nlm.nih.gov",
 ]);
 // Makers' own pages: fine for what a product contains, not for whether it is safe.
 const PRODUCT_SOURCE_HOSTS = new Set([

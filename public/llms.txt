@@ -7,5 +7,6 @@ Detects pet-toxic ingredients in human skincare, hair treatments (Minoxidil), sc
 - Toxic & Safe Ingredients Dictionary: https://pet.neatchecks.com/ingredients/
 - Household & Skincare Brand Safety Directory: https://pet.neatchecks.com/brands/
 - Guides: https://pet.neatchecks.com/guides/
+- Why dog flea treatment with permethrin can kill cats, with sources: https://pet.neatchecks.com/guides/dog-flea-treatment-on-cats/
 - How long pet poisons can take to show signs, with sources: https://pet.neatchecks.com/guides/dog-ate-something-toxic-but-seems-fine/
 - Contact: hello@neatchecks.com
