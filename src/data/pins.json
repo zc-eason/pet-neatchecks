@@ -124,6 +124,23 @@
     "bytes": 149085
   },
   {
+    "slug": "dog-flea-tube-split-cat",
+    "publishAt": "2026-12-28T15:00:00Z",
+    "template": "tally",
+    "animal": "cat",
+    "headline": "Do not split a dog flea tube with your cat",
+    "items": [
+      "750|cats poisoned, reported by Australian vets over two years",
+      "166|of those cats died"
+    ],
+    "note": "Look for permethrin on the label. If it says dogs only, it means it.",
+    "source": "Malik et al., 2010",
+    "title": "Dog Flea Treatment on Cats: The Money Saver That Can Kill",
+    "description": "Splitting a dog flea tube between cats looks cheap, but permethrin can kill a cat. Australian vets reported 750 poisoned cats in two years, and 166 died. See what to check on the label and what to do if it happens.",
+    "path": "/guides/dog-flea-treatment-on-cats/",
+    "bytes": 161371
+  },
+  {
     "slug": "products-that-may-contain-xylitol",
     "publishAt": "2026-12-29T15:00:00Z",
     "template": "list",
@@ -172,23 +189,6 @@
     "description": "Grapes, raisins, chocolate, macadamia nuts, onion, garlic and more can poison dogs. Save this list for the kitchen. If your dog eats any of them, call your vet right away.",
     "path": "/ingredients/",
     "bytes": 153192
-  },
-  {
-    "slug": "dog-flea-tube-split-cat",
-    "publishAt": "2027-01-01T15:00:00Z",
-    "template": "tally",
-    "animal": "cat",
-    "headline": "Do not split a dog flea tube with your cat",
-    "items": [
-      "750|cats poisoned, reported by Australian vets over two years",
-      "166|of those cats died"
-    ],
-    "note": "Look for permethrin on the label. If it says dogs only, it means it.",
-    "source": "Malik et al., 2010",
-    "title": "Dog Flea Treatment on Cats: The Money Saver That Can Kill",
-    "description": "Splitting a dog flea tube between cats looks cheap, but permethrin can kill a cat. Australian vets reported 750 poisoned cats in two years, and 166 died. See what to check on the label and what to do if it happens.",
-    "path": "/guides/dog-flea-treatment-on-cats/",
-    "bytes": 161371
   },
   {
     "slug": "tylenol-is-dangerous-for-cats",
