@@ -8,6 +8,7 @@ import type { PetIngredientRecord } from "@/types";
 import { INGREDIENTS, getIngredientBySlug } from "@/lib/data";
 import { getNeighbors } from "@/lib/related";
 import { RiskBadge } from "@/components/StatusBadges";
+import { PetAudienceView } from "@/components/PetAudienceView";
 import { EmergencyNotice } from "@/components/EmergencyNotice";
 import { SaferAlternativesBox } from "@/components/SaferAlternativesBox";
 
@@ -30,9 +31,16 @@ export async function generateMetadata({
   const item = getIngredientBySlug(slug);
   if (!item) return {};
 
+  const riskLabel = (level: string) =>
+    level === "toxic" ? "Toxic" : level === "caution" ? "Caution" : "Safe";
+  const verdict =
+    item.catRisk === item.dogRisk
+      ? `${riskLabel(item.catRisk)} for Cats & Dogs`
+      : `Cats: ${riskLabel(item.catRisk)} · Dogs: ${riskLabel(item.dogRisk)}`;
+
   return pageMetadata({
-    title: `Is ${item.commonName} Safe for Cats & Dogs? (Toxicity & Hidden Names)`,
-    description: `${item.summary} Cat risk: ${item.catRisk}. Dog risk: ${item.dogRisk}.`,
+    title: `Is ${item.commonName} Safe for Cats & Dogs? ${verdict}`,
+    description: `${item.summary} Cat risk: ${item.catRisk}. Dog risk: ${item.dogRisk}. Check hidden label names and safer alternatives.`,
     path: `/ingredients/${item.slug}/`,
   });
 }
@@ -102,6 +110,13 @@ export default async function IngredientDetailPage({
         <p className="mt-5 text-base leading-relaxed text-ink-900 font-medium">
           {item.summary}
         </p>
+
+        <PetAudienceView
+          subjectName={item.commonName}
+          catLevel={item.catRisk}
+          dogLevel={item.dogRisk}
+          showShopJump={SHOW_CLEANERS_FOR.has(item.category)}
+        />
 
         {(item.catRisk === "toxic" || item.dogRisk === "toxic") && (
           <div className="mt-5">
@@ -196,7 +211,7 @@ export default async function IngredientDetailPage({
       </article>
 
       {SHOW_CLEANERS_FOR.has(item.category) && (
-        <section className="mt-10">
+        <section id="safer-alternatives" className="mt-10 scroll-mt-20">
           <SaferAlternativesBox
             eyebrow={`Avoiding ${item.commonName}?`}
             heading="Fragrance-Free Household Picks"

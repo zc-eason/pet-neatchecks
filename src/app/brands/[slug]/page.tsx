@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import { AlertCircle, ArrowLeft, ExternalLink, Sparkles } from "lucide-react";
 import { BRANDS, getBrandBySlug } from "@/lib/data";
 import { PetStatusBadge } from "@/components/StatusBadges";
+import { PetAudienceView } from "@/components/PetAudienceView";
 import { SaferAlternativesBox } from "@/components/SaferAlternativesBox";
 import { getBrandAmazonUrl, getBrandShopLink } from "@/lib/affiliate";
 import { getNeighbors } from "@/lib/related";
@@ -23,9 +24,20 @@ export async function generateMetadata({
   const brand = getBrandBySlug(slug);
   if (!brand) return {};
 
+  const verdictLabel =
+    brand.catStatus === "avoid" && brand.dogStatus === "avoid"
+      ? "Avoid for Cats & Dogs"
+      : brand.catStatus === "avoid"
+        ? "Avoid for Cats · Caution for Dogs"
+        : brand.catStatus === "safe" && brand.dogStatus === "safe"
+          ? "Yes — Pet-Safe Verdict"
+          : brand.catStatus === "varies" || brand.dogStatus === "varies"
+            ? "Safe vs. Avoid Formulas"
+            : "Use Caution — Check Scents";
+
   return pageMetadata({
-    title: `Is ${brand.name} Safe for Cats & Dogs? (2026 Ingredient Check)`,
-    description: `${brand.summary} See what to watch for and which versions suit homes with pets.`,
+    title: `Is ${brand.name} Safe for Cats & Dogs? ${verdictLabel} (2026)`,
+    description: `${brand.summary} See what to watch for, cat & dog safety verdict, and fragrance-free alternatives.`,
     path: `/brands/${brand.slug}/`,
   });
 }
@@ -100,6 +112,13 @@ export default async function BrandDetailPage({
         </div>
 
         <p className="mt-5 text-base leading-relaxed text-ink-700">{brand.summary}</p>
+
+        <PetAudienceView
+          subjectName={brand.name}
+          catLevel={brand.catStatus}
+          dogLevel={brand.dogStatus}
+          showShopJump={true}
+        />
 
         <div className="mt-6 rounded-2xl border border-[#e1ede6] bg-[#f7faf8] p-5">
           <h2 className="text-sm font-bold uppercase tracking-wider text-ink-900">
@@ -190,7 +209,7 @@ export default async function BrandDetailPage({
         </p>
       </article>
 
-      <section className="mt-10">
+      <section id="safer-alternatives" className="mt-10 scroll-mt-20">
         <SaferAlternativesBox
           eyebrow={
             brand.isRecommendedAlternative

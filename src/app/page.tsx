@@ -34,16 +34,20 @@ const HOME_FAQS = [
 ];
 
 export default function HomePage() {
-  const featuredBrands = BRANDS.filter((b) =>
-    [
-      "mrs-meyers",
-      "lysol",
-      "bath-and-body-works-candles",
-      "rogaine-minoxidil",
-      "dr-bronners",
-      "force-of-nature",
-    ].includes(b.slug)
-  );
+  const prioritySlugs = [
+    "bath-and-body-works-candles",
+    "mrs-meyers",
+    "vicks-vaporub",
+    "cerave",
+    "pura-smart-diffuser",
+    "rogaine-minoxidil",
+    "lysol",
+    "dr-bronners",
+    "force-of-nature",
+  ];
+  const featuredBrands = prioritySlugs
+    .map((slug) => BRANDS.find((b) => b.slug === slug))
+    .filter((b): b is NonNullable<typeof b> => Boolean(b));
   const topWatchlist = INGREDIENTS.filter(
     (i) => i.catRisk === "toxic" || i.dogRisk === "toxic"
   ).slice(0, 6);
@@ -120,6 +124,54 @@ export default function HomePage() {
       <div className="mx-auto max-w-5xl px-4 sm:px-6">
         <PetIngredientChecker />
       </div>
+
+      {/* Popular High-Intent Checks Strip */}
+      <section className="mx-auto max-w-5xl px-4 mt-8 sm:px-6" aria-label="Most checked pet safety lookups">
+        <div className="grid gap-3 sm:grid-cols-3">
+          <Link
+            href="/brands/bath-and-body-works-candles/"
+            className="soft-card rounded-2xl p-4 hover:border-sage-600 transition"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-rose-700">
+              Candle &amp; Plug-In Audit
+            </p>
+            <p className="mt-1 font-serif text-base font-bold text-ink-900">
+              Bath &amp; Body Works Around Pets →
+            </p>
+            <p className="mt-1 text-xs text-ink-500">
+              Wallflowers, 3-wick scents &amp; cat respiratory risks
+            </p>
+          </Link>
+          <Link
+            href="/brands/mrs-meyers/"
+            className="soft-card rounded-2xl p-4 hover:border-sage-600 transition"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-amber-700">
+              Cleaner Audit · 2026
+            </p>
+            <p className="mt-1 font-serif text-base font-bold text-ink-900">
+              Is Mrs. Meyer&apos;s Safe for Cats &amp; Dogs? →
+            </p>
+            <p className="mt-1 text-xs text-ink-500">
+              Essential oil scents to avoid vs. safer alternatives
+            </p>
+          </Link>
+          <Link
+            href="/ingredients/salicylic-acid/"
+            className="soft-card rounded-2xl p-4 hover:border-sage-600 transition"
+          >
+            <p className="text-[11px] font-bold uppercase tracking-wider text-sage-700">
+              Skincare Toxin Check
+            </p>
+            <p className="mt-1 font-serif text-base font-bold text-ink-900">
+              Salicylic Acid &amp; Skincare Around Cats →
+            </p>
+            <p className="mt-1 text-xs text-ink-500">
+              Why cats can&apos;t process salicylates from licking skin
+            </p>
+          </Link>
+        </div>
+      </section>
 
       {/* Top Watchlist */}
       <section className="mx-auto max-w-6xl px-4 mt-16 sm:px-6">
